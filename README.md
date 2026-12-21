@@ -5,7 +5,7 @@
 
 # Radio Subtitles | GTA VI
 
-![Radio Subtitles running in GTA VI](screenshots/RadioSubtitles_01.jpg)
+![Radio Subtitles](assets/banner.png)
 
 **Download:** get `RadioSubtitles_v1.0.zip` from the [Releases](../../releases/latest) page, extract it and run `Install_Mod.bat`. See [`screenshots/`](screenshots) for more images.
 
