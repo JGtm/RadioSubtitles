@@ -1,0 +1,17 @@
+# Deterministic line endings across platforms (repo is LF-first; Windows entry points get CRLF).
+* text=auto
+
+# Translated language packs (consumed byte-exact by radio_subtitles.asi): LF
+*.tsv text eol=lf
+
+# Runtime assets (loaded/produced with LF by the plugin and VISE): LF
+*.luau text eol=lf
+*.ini  text eol=lf
+*.cpp  text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+
+# Windows entry points and build scripts: CRLF
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.iss text eol=crlf
