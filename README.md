@@ -9,6 +9,10 @@
 
 **Download:** get `RadioSubtitles_v1.0.zip` from the [Releases](../../releases/latest) page, extract it and run `Install_Mod.bat`. See [`screenshots/`](screenshots) for more images.
 
+## Contributing
+
+Bug reports, ideas, translations and pull requests are welcome. Open an issue or a discussion, or read [CONTRIBUTING.md](CONTRIBUTING.md) to send a pull request.
+
 ## Screenshots
 
 | In-game subtitles | Settings menu |
