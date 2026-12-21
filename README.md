@@ -1,7 +1,7 @@
-﻿<!-- portwatch-verify-jdu4aahimxri -->
+<!-- portwatch-verify-jdu4aahimxri -->
 
-> **SubtÃ­tulos de radio policial para GTA VI 1.0.2.1 (VODKA / VISE) â€” v1.0**
-> Usa ventana o ventana sin bordes; el modo exclusivo puede ocultar los subtÃ­tulos. Solo para partidas locales.
+> **Subtítulos de radio policial para GTA VI 1.0.2.1 (VODKA / VISE) — v1.0**
+> Usa ventana o ventana sin bordes; el modo exclusivo puede ocultar los subtítulos. Solo para partidas locales.
 
 # Radio Subtitles | GTA VI
 
@@ -16,32 +16,32 @@
 | ![Subtitle over gameplay](screenshots/RadioSubtitles_05.jpg) | ![Settings menu General tab](screenshots/RadioSubtitles_07.jpg) |
 | ![Subtitle at gas station](screenshots/RadioSubtitles_02.jpg) | ![Settings menu Appearance tab](screenshots/RadioSubtitles_08.jpg) |
 
-## EspaÃ±ol
+## Español
 
-SubtÃ­tulos en tiempo real para la radio policial de GTA VI. El mod escucha los eventos de reproducciÃ³n del juego (sin micrÃ³fono, sin captura de audio y sin servicios externos) y muestra el texto traducido en pantalla.
+Subtítulos en tiempo real para la radio policial de GTA VI. El mod escucha los eventos de reproducción del juego (sin micrófono, sin captura de audio y sin servicios externos) y muestra el texto traducido en pantalla.
 
 **Requisitos**
 - Windows 10/11.
 - GTA VI build 1.0.2.1 ejecutado con VODKA (u otro runner VISE) con `vise-luau.asi` y el overlay DX12 activos.
-- No requiere ScriptHook, Python, permisos de administrador ni conexiÃ³n a internet.
+- No requiere ScriptHook, Python, permisos de administrador ni conexión a internet.
 
-**InstalaciÃ³n**
+**Instalación**
 1. Cierra el juego y el launcher. Guarda una copia de los archivos que vayas a reemplazar.
-2. Si ya tenÃ­as una versiÃ³n anterior, mueve `scripts\radio_subtitles.luau` fuera de `scripts` antes de instalar.
-3. Ejecuta `Install_Mod.bat` y elige la carpeta del runner (la que contiene `vise.ini`, `plugins` y `scripts`). Se copiarÃ¡n los archivos del mod sin tocar los demÃ¡s.
+2. Si ya tenías una versión anterior, mueve `scripts\radio_subtitles.luau` fuera de `scripts` antes de instalar.
+3. Ejecuta `Install_Mod.bat` y elige la carpeta del runner (la que contiene `vise.ini`, `plugins` y `scripts`). Se copiarán los archivos del mod sin tocar los demás.
 4. Abre el juego con normalidad.
 
 **Uso**
-- Pulsa `Insert` para abrir o cerrar el menÃº de ajustes.
-- Arriba/Abajo eligen la opciÃ³n; Izquierda/Derecha cambian el valor y lo guardan en `plugins\radio_subtitles.ini`.
-- `Language` cambia el idioma; `Enabled` activa o desactiva los subtÃ­tulos; `Size`, `X`, `Y`, `Color` y `Panel` ajustan la apariencia; `Prefix` aÃ±ade `[RADIO]`; `History` muestra el mensaje anterior mientras siga vigente; `Reset` restaura los valores predeterminados.
-- Idiomas incluidos: inglÃ©s original, espaÃ±ol de EspaÃ±a, francÃ©s, alemÃ¡n, italiano, portuguÃ©s de Brasil, ruso e hindi. `Auto` intenta detectar el idioma del juego y puede recurrir al espaÃ±ol.
-- El menÃº estÃ¡ en espaÃ±ol, inglÃ©s, francÃ©s, portuguÃ©s, alemÃ¡n e italiano; con el juego en ruso o hindi el menÃº usa inglÃ©s como respaldo.
-- Los subtÃ­tulos se muestran cuando el juego reproduce avisos de la central y respuestas de unidades. Algunas respuestas pregrabadas de agentes pueden no aparecer; las frases compuestas pueden contener errores o conservar palabras en inglÃ©s. La duraciÃ³n en pantalla se estima segÃºn el texto.
+- Pulsa `Insert` para abrir o cerrar el menú de ajustes.
+- Arriba/Abajo eligen la opción; Izquierda/Derecha cambian el valor y lo guardan en `plugins\radio_subtitles.ini`.
+- `Language` cambia el idioma; `Enabled` activa o desactiva los subtítulos; `Size`, `X`, `Y`, `Color` y `Panel` ajustan la apariencia; `Prefix` añade `[RADIO]`; `History` muestra el mensaje anterior mientras siga vigente; `Reset` restaura los valores predeterminados.
+- Idiomas incluidos: inglés original, español de España, francés, alemán, italiano, portugués de Brasil, ruso e hindi. `Auto` intenta detectar el idioma del juego y puede recurrir al español.
+- El menú está en español, inglés, francés, portugués, alemán e italiano; con el juego en ruso o hindi el menú usa inglés como respaldo.
+- Los subtítulos se muestran cuando el juego reproduce avisos de la central y respuestas de unidades. Algunas respuestas pregrabadas de agentes pueden no aparecer; las frases compuestas pueden contener errores o conservar palabras en inglés. La duración en pantalla se estima según el texto.
 
-**DesinstalaciÃ³n**
+**Desinstalación**
 1. Cierra el juego y el launcher.
-2. Ejecuta `Uninstall_Mod.bat` y elige la misma carpeta del runner. Se eliminarÃ¡n los archivos del mod, el registro `plugins\radio_subtitles_asi.log` y la configuraciÃ³n guardada del mod.
+2. Ejecuta `Uninstall_Mod.bat` y elige la misma carpeta del runner. Se eliminarán los archivos del mod, el registro `plugins\radio_subtitles_asi.log` y la configuración guardada del mod.
 3. Si quieres conservar tus ajustes, guarda antes `plugins\radio_subtitles.ini`. Los idiomas y la fuente compartidos solo se eliminan si no fueron modificados.
 
 ---
