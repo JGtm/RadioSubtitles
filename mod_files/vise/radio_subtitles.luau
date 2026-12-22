@@ -75,8 +75,8 @@ local last_audible_log: boolean? = nil
 local avail_langs: { string } = { "auto", "es-ES", "en-US" }
 local lang_idx = 1
 local color_preset_idx = 1
--- false: Insert / LB + D-pad down no longer open the settings page (it stays
--- reachable from the ui_kit Mods page).
+-- false: Insert / LB + D-pad down no longer open the settings page. Settings
+-- then come only from the "radio_subtitles.set" event.
 local menu_shortcut = true
 
 -- Keyboard navigation while INSERT menu is open (zero mouse needed, zero ImGui widget conflicts)
@@ -1129,9 +1129,8 @@ if UI_KIT ~= nil then
         end
     end
 
-    if type(UI_KIT.register) == "function" then
-        UI_KIT.register("Radio Subtitles", KIT.page, { desc = "Police-radio subtitles settings" })
-    end
+    -- Not listed on the kit's Mods page (UI.register): that page opens with
+    -- LB + RB, which the game uses to reach the items in the weapon wheel.
     UI_KIT.open_with(function()
         if menu_shortcut or UI_KIT.is_open(KIT.page) then
             UI_KIT.toggle_open(KIT.page)
