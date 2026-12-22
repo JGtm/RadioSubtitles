@@ -11071,10 +11071,10 @@ R	\b(?:in|en)\s+North\s+([A-Z][A-Za-z-]+)\s+County\b	$1 काउंटी क�
 R	\b(?:in|en)\s+South\s+([A-Z][A-Za-z-]+)\s+County\b	$1 में दक्षिणी काउंटी
 R	\b(?:in|en)\s+East\s+([A-Z][A-Za-z-]+)\s+County\b	$1 के पूर्वी में
 R	\b(?:in|en)\s+West\s+([A-Z][A-Za-z-]+)\s+County\b	$1 के पश्चिम में
-R	^\s*Copy,\s*	कॉपी किया गया,
-R	^\s*Copy\s+(?=\d)	कॉपी किया गया
+R	^\s*Copy,\s*	कॉपी किया गया, 
+R	^\s*Copy\s+(?=\d)	कॉपी किया गया 
 R	^\s*Copy\s*$	प्रतिलिपि
-R	^\s*Copy\s+	कॉपी किया गया
+R	^\s*Copy\s+	कॉपी किया गया 
 R	\bCopy\b	प्रतिलिपि
 R	\bRoger\b	प्राप्त
 R	\bAcknowledged\b	समझ में आया
@@ -11087,9 +11087,9 @@ R	\bLikely\b	शायद
 R	\bPossible\b	संभव
 R	\bShops\b	दुकानें
 R	\bUnits\b	इकाइयां
-R	\bUpdate,\s*	अद्यतन,
-R	\bConfirmed,\s*	पुष्टि की,
-R	\bConfirming,\s*	पुष्टि करते हुए,
+R	\bUpdate,\s*	अद्यतन, 
+R	\bConfirmed,\s*	पुष्टि की, 
+R	\bConfirming,\s*	पुष्टि करते हुए, 
 R	\bDispatching\b	भेज रहा है
 R	\bSay again\b	दोहराएं
 R	\bA caller just reported gunfire\b	एक कॉल करने वाले ने अभी गोलीबारी की सूचना दी है
@@ -11097,10 +11097,10 @@ R	\bA call came in from\b	एक कॉल आया
 R	\bA caller\b	एक बुलावा
 R	\bRadio to\b	रेडियो ए
 R	\bAll eyes on\b	सभी ध्यान से
-R	\bReminder to all units,\s*	सभी इकाइयों को यादगार,
-R	\bReminder,\s*	यादगार,
+R	\bReminder to all units,\s*	सभी इकाइयों को यादगार, 
+R	\bReminder,\s*	यादगार, 
 R	\bI hear you\b	मैं सुन रहा हूँ
-R	\bOk\s+	ठीक है,
+R	\bOk\s+	ठीक है, 
 R	\bStand down\b	पीछे हटें
 R	\bUnknown\b	अज्ञात
 R	\bCannot locate\b	पता नहीं लगा सकते
@@ -11190,7 +11190,7 @@ R	\bthe Lumber Yard Storage on\b	सिरेबाज के भंडार �
 R	\bthe Train Station in\b	रेलवे स्टेशन में
 R	\bthe Train Station on\b	रेलवे स्टेशन में
 R	\bthe Garage between\b	गारजेज के बीच
-R	\bbetween\s+([^.,;!?]+?)\s+and\s+	$1 और  के बीच
+R	\bbetween\s+([^.,;!?]+?)\s+and\s+	$1 और  के बीच 
 R	\bnext to\b	के साथ
 R	\bthe corner of\b	कोने में
 R	\bnear the corner of\b	के कोने के पास
@@ -13041,7 +13041,7 @@ RS	\boff\s+of\b	लगभग
 RS	\boff\s+de\b	लगभग
 R	\ba\s+posible\b	एक संभव
 R	\ba\s+alarma\b	एक अलार्म
-R	\bA\s+Posible\s+	एक संभव
+R	\bA\s+Posible\s+	एक संभव 
 R	\bun\s+call\b	एक कॉल
 R	\bPursuing\s+(?:units|Unidades|unidades)\b	पीछा करने वाली इकाइयां
 R	\bpursuing\s+(?:units|unidades)\b	पीछा करने वाली इकाइयां
@@ -13061,8 +13061,8 @@ R	\bthe\s+alley\s+off\s+of\b	सड़कों से बाहर निकल
 R	\balley\s+off\s+of\b	गलियारे से बाहर निकलने वाला
 R	\bthe\s+alley\b	गलियारे
 R	\balley\b	गलियारा
-R	\bSuspect\s+to\s+turn\s+off\s+of\s+	संदिग्ध को घूमने के लिए
-R	\bEl\s+sospechoso\s+a\s+turn\s+cerca\s+de\s+de\s+	संदिग्ध को घूमने के लिए
+R	\bSuspect\s+to\s+turn\s+off\s+of\s+	संदिग्ध को घूमने के लिए 
+R	\bEl\s+sospechoso\s+a\s+turn\s+cerca\s+de\s+de\s+	संदिग्ध को घूमने के लिए 
 R	\bEl\s+sospechoso\s+a\s+turn\s+cerca\s+de\b	संदिग्ध से घूम रहा है
 R	\bSuspect\s+is\s+turned\s+off\s+at\b	संदिग्ध ने घुमाया है
 R	\bEl\s+sospechoso\s+es\s+turned\s+cerca\s+de\s+en\b	संदिग्ध ने घुमाया है
@@ -13092,8 +13092,8 @@ R	\bEl\s+sospechoso\s+es\s+taking\s+control\s+de\b	संदिग्ध नि�
 R	\bLos\s+sospechosos\s+son\s+taking\s+control\s+del\b	संदिग्धों ने नियंत्रण में लिया है
 R	\bSospechosos\s+son\s+taking\s+control\s+del\b	संदिग्ध लोग नियंत्रण में हैं
 R	\bhan\s+girado\b	वे घूम गए
-R	\bLos\s+sospechosos\s+ha\s+	संदिग्धों ने
-R	\bSospechosos\s+ha\s+	संदिग्धों ने
+R	\bLos\s+sospechosos\s+ha\s+	संदिग्धों ने 
+R	\bSospechosos\s+ha\s+	संदिग्धों ने 
 R	\boficiales\s+implicado\b	शामिल अधिकारी
 R	\bhan\s+sido\s+avistado\b	वे देखे गए हैं
 R	\bfueron\s+avistado\b	वे देखा गया
@@ -13751,7 +13751,7 @@ R	\b10-4,?\s+arrival\.?	10-4, जगह पर।
 R	\bCopy,?\s+arrival\.?	कॉपी, जगह पर।
 R	\bCopy,?\s+(\d[\d-]*)\.?\s+Arrival\.?	$1 का प्रतिलिपि।
 R	\bCopy,?\s+(\d[\d-]*)\.?\s+Please advise\.?	$1 का कॉपी करें।
-R	^Copy,\s*	कॉपी किया गया,
+R	^Copy,\s*	कॉपी किया गया, 
 R	^Copy\s+(\d[\d-]*)	$1 का प्रतिलिपि
 R	\bArrival\.	जगह पर।
 R	\bPlease advise\.	रिपोर्ट करें।
@@ -14223,7 +14223,7 @@ RS	\bEl\s+sospechoso\s+es\s+armed\s+with\b	संदिग्ध के सा�
 RS	\bEl\s+sospechoso\s+es\s+armed\b	संदिग्ध हथियारबंद है
 RS	\bEl\s+sospechoso\s+es\s+heavily\s+armed\b	संदिग्ध सशस्त्र है
 RS	\bEl\s+sospechoso\s+es\s+bald\b	संदिग्ध बालवाला है
-RS	\b(?:his|her|their)\s+(?=[a-z])	अपने
+RS	\b(?:his|her|their)\s+(?=[a-z])	अपने 
 RS	\bOfficer\b	अधिकारी
 RS	\bSubject\b	विषय
 RS	\bSubjects\b	विषय
@@ -14247,8 +14247,8 @@ RS	\bEl sospechoso es (?:una )?mujer,? corpulento\b	संदिग्ध एक
 RS	\boff\s+of\s+(?=\d)	नज़दीक 
 RS	\boff\s+(?=\d)	नज़दीक 
 RS	\bon\s+(?=\d)	पर 
-RS	\boff\s+of\s+	लगभग
-RS	\boff\s+	लगभग
+RS	\boff\s+of\s+	लगभग 
+RS	\boff\s+	लगभग 
 RS	\bin\s+	में 
 RS	\bon\s+	पर 
 RS	\bat\s+	पर 
@@ -14386,7 +14386,7 @@ R	\byendo\s+justo\b	दाईं ओर जा रहा है
 R	\ben\s+claro\b	ट्रैफिक लाइट पर
 R	\b(?:El|La)\s+zona\s+es\s+claro\b	क्षेत्र खाली है
 R	\bClaro\s+el\s+zona\b	क्षेत्र खाली करें
-R	\b(derecha|izquierda)\s+(?=\d)	$1 में
+R	\b(derecha|izquierda)\s+(?=\d)	$1 में 
 RS	(?!(?:El|La|Los|Las|Un|Una|Su|Sus|Mi|Tu|Nuestro|Nuestra)\s)([A-Z][A-Za-z'-]+)\s+islas\b	$1 द्वीपसमूह
 RS	(?!(?:El|La|Los|Las|Un|Una|Su|Sus|Mi|Tu|Nuestro|Nuestra)\s)([A-Z][A-Za-z'-]+)\s+isla\b	$1 द्वीप
 RS	(?!(?:El|La|Los|Las|Un|Una|Su|Sus|Mi|Tu|Nuestro|Nuestra)\s)([A-Z][A-Za-z'-]+)\s+lago\b	$1 झील

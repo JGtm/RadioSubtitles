@@ -11071,10 +11071,10 @@ R	\b(?:in|en)\s+North\s+([A-Z][A-Za-z-]+)\s+County\b	в северной час�
 R	\b(?:in|en)\s+South\s+([A-Z][A-Za-z-]+)\s+County\b	в южной части округа $1
 R	\b(?:in|en)\s+East\s+([A-Z][A-Za-z-]+)\s+County\b	восточно от округа $1
 R	\b(?:in|en)\s+West\s+([A-Z][A-Za-z-]+)\s+County\b	в западной части округа $1
-R	^\s*Copy,\s*	Копировано,
-R	^\s*Copy\s+(?=\d)	Копировано
+R	^\s*Copy,\s*	Копировано, 
+R	^\s*Copy\s+(?=\d)	Копировано 
 R	^\s*Copy\s*$	Копировано
-R	^\s*Copy\s+	Копировано
+R	^\s*Copy\s+	Копировано 
 R	\bCopy\b	Копировано
 R	\bRoger\b	Принято
 R	\bAcknowledged\b	Понятно
@@ -11087,9 +11087,9 @@ R	\bLikely\b	Возможно
 R	\bPossible\b	Возможно
 R	\bShops\b	Магазины
 R	\bUnits\b	Объединения
-R	\bUpdate,\s*	Обновление,
-R	\bConfirmed,\s*	Подтвержденный,
-R	\bConfirming,\s*	Подтверждая,
+R	\bUpdate,\s*	Обновление, 
+R	\bConfirmed,\s*	Подтвержденный, 
+R	\bConfirming,\s*	Подтверждая, 
 R	\bDispatching\b	Посылаю
 R	\bSay again\b	Повторяю
 R	\bA caller just reported gunfire\b	Звонок только что сообщил о стрельбе.
@@ -11097,10 +11097,10 @@ R	\bA call came in from\b	Пришел звонок от
 R	\bA caller\b	Звонка
 R	\bRadio to\b	Радио "А"
 R	\bAll eyes on\b	Все внимательно
-R	\bReminder to all units,\s*	Пособие для всех подразделений,
-R	\bReminder,\s*	Памятник,
+R	\bReminder to all units,\s*	Пособие для всех подразделений, 
+R	\bReminder,\s*	Памятник, 
 R	\bI hear you\b	Я тебя слышу.
-R	\bOk\s+	Хорошо,
+R	\bOk\s+	Хорошо, 
 R	\bStand down\b	Отступите.
 R	\bUnknown\b	Неизвестный
 R	\bCannot locate\b	Не удается найти
@@ -11190,7 +11190,7 @@ R	\bthe Lumber Yard Storage on\b	в цепочке в
 R	\bthe Train Station in\b	на железнодорожном вокзале в
 R	\bthe Train Station on\b	на железнодорожном вокзале в
 R	\bthe Garage between\b	гараж между
-R	\bbetween\s+([^.,;!?]+?)\s+and\s+	между $1 и
+R	\bbetween\s+([^.,;!?]+?)\s+and\s+	между $1 и 
 R	\bnext to\b	в сопровождении
 R	\bthe corner of\b	угол
 R	\bnear the corner of\b	близко к углу
@@ -11348,7 +11348,7 @@ RS	\b(?:a|an)\s+((?:Albany|Annis|Ascot|Benefactor|Bravado|Buckingham|Canis|Class
 R	\b(?:in|en)\s+([A-Z][A-Za-z-]+(?:\s+[A-Z][A-Za-z-]+)*)\s+County\b	в округе $1
 R	\b([A-Z][A-Za-z-]+(?:\s+[A-Z][A-Za-z-]+)*)\s+County\b	округ $1
 RS	\bon\s+the\s+Rialto\s+Islands\b	на островах Риалто
-RS	\b(?:in|on|at)\s+the\s+(?=[A-Z0-9])	в
+RS	\b(?:in|on|at)\s+the\s+(?=[A-Z0-9])	в 
 RS	\ba\s+private\s+road\b	частная дорога
 RS	\bthe\s+golf\s+course\b	гольф-стол
 RS	\bthe\s+train\s+station\b	железнодорожный вокзал
@@ -13041,7 +13041,7 @@ RS	\boff\s+of\b	около
 RS	\boff\s+de\b	около
 R	\ba\s+posible\b	возможный
 R	\ba\s+alarma\b	тревога
-R	\bA\s+Posible\s+	Возможное
+R	\bA\s+Posible\s+	Возможное 
 R	\bun\s+call\b	Позвонок
 R	\bPursuing\s+(?:units|Unidades|unidades)\b	Подразделения в преследовании
 R	\bpursuing\s+(?:units|unidades)\b	Подразделения в погоне
@@ -13061,8 +13061,8 @@ R	\bthe\s+alley\s+off\s+of\b	выходящий из
 R	\balley\s+off\s+of\b	выходящий из
 R	\bthe\s+alley\b	проспект
 R	\balley\b	проспект
-R	\bSuspect\s+to\s+turn\s+off\s+of\s+	Субъект будет вращаться с
-R	\bEl\s+sospechoso\s+a\s+turn\s+cerca\s+de\s+de\s+	Субъект будет вращаться с
+R	\bSuspect\s+to\s+turn\s+off\s+of\s+	Субъект будет вращаться с 
+R	\bEl\s+sospechoso\s+a\s+turn\s+cerca\s+de\s+de\s+	Субъект будет вращаться с 
 R	\bEl\s+sospechoso\s+a\s+turn\s+cerca\s+de\b	Субъект будет вращаться с
 R	\bSuspect\s+is\s+turned\s+off\s+at\b	Субъект повернулся в
 R	\bEl\s+sospechoso\s+es\s+turned\s+cerca\s+de\s+en\b	Субъект повернулся в
@@ -13092,8 +13092,8 @@ R	\bEl\s+sospechoso\s+es\s+taking\s+control\s+de\b	Субъект принима
 R	\bLos\s+sospechosos\s+son\s+taking\s+control\s+del\b	Подозреваемые берут контроль над
 R	\bSospechosos\s+son\s+taking\s+control\s+del\b	Подозреваемые берут контроль над
 R	\bhan\s+girado\b	Они повернулись.
-R	\bLos\s+sospechosos\s+ha\s+	Судя по всему , подозреваемые были
-R	\bSospechosos\s+ha\s+	Подозреваемые были
+R	\bLos\s+sospechosos\s+ha\s+	Судя по всему , подозреваемые были 
+R	\bSospechosos\s+ha\s+	Подозреваемые были 
 R	\boficiales\s+implicado\b	Официальные лица, участвующие
 R	\bhan\s+sido\s+avistado\b	Они были замечены.
 R	\bfueron\s+avistado\b	Они были замечены.
@@ -13751,7 +13751,7 @@ R	\b10-4,?\s+arrival\.?	10-4, на месте.
 R	\bCopy,?\s+arrival\.?	Копировано, на месте.
 R	\bCopy,?\s+(\d[\d-]*)\.?\s+Arrival\.?	Копия $1. В месте.
 R	\bCopy,?\s+(\d[\d-]*)\.?\s+Please advise\.?	Копия $1.
-R	^Copy,\s*	Копировано,
+R	^Copy,\s*	Копировано, 
 R	^Copy\s+(\d[\d-]*)	Копия $1
 R	\bArrival\.	В месте.
 R	\bPlease advise\.	Сообщите.
@@ -14223,7 +14223,7 @@ RS	\bEl\s+sospechoso\s+es\s+armed\s+with\b	Субъект вооружен
 RS	\bEl\s+sospechoso\s+es\s+armed\b	Субъект вооружен.
 RS	\bEl\s+sospechoso\s+es\s+heavily\s+armed\b	Субъект сильно вооружен.
 RS	\bEl\s+sospechoso\s+es\s+bald\b	Субъект голый.
-RS	\b(?:his|her|their)\s+(?=[a-z])	его
+RS	\b(?:his|her|their)\s+(?=[a-z])	его 
 RS	\bOfficer\b	Официальный
 RS	\bSubject\b	Тема
 RS	\bSubjects\b	Темы
@@ -14244,15 +14244,15 @@ RS	\bLa sospechosa es una mujer,? (joven|mayor|de mediana edad)\b	Подозре
 RS	\bEl sospechoso es (?:un hombre )?corpulento, (?:una )?mujer\b	Субъективная женщина - это жирная женщина.
 RS	\bEl sospechoso es (?:un hombre )?(joven|mayor|de mediana edad), (?:una )?mujer\b	Подозреваемая — женщина $1
 RS	\bEl sospechoso es (?:una )?mujer,? corpulento\b	Субъективная женщина - это жирная женщина.
-RS	\boff\s+of\s+(?=\d)	Вблизи
-RS	\boff\s+(?=\d)	Вблизи
-RS	\bon\s+(?=\d)	в
-RS	\boff\s+of\s+	около
-RS	\boff\s+	около
-RS	\bin\s+	в
-RS	\bon\s+	в
-RS	\bat\s+	в
-RS	\bof\s+	от
+RS	\boff\s+of\s+(?=\d)	Вблизи 
+RS	\boff\s+(?=\d)	Вблизи 
+RS	\bon\s+(?=\d)	в 
+RS	\boff\s+of\s+	около 
+RS	\boff\s+	около 
+RS	\bin\s+	в 
+RS	\bon\s+	в 
+RS	\bat\s+	в 
+RS	\bof\s+	от 
 R	\ben\s+el\s+el\b	в
 R	\ben\s+la\s+la\b	в
 R	\ben\s+los\s+los\b	в
@@ -14386,7 +14386,7 @@ R	\byendo\s+justo\b	Он идет вправо.
 R	\ben\s+claro\b	на светофоре
 R	\b(?:El|La)\s+zona\s+es\s+claro\b	Зона свободна.
 R	\bClaro\s+el\s+zona\b	Освободите зону.
-R	\b(derecha|izquierda)\s+(?=\d)	$1 в
+R	\b(derecha|izquierda)\s+(?=\d)	$1 в 
 RS	(?!(?:El|La|Los|Las|Un|Una|Su|Sus|Mi|Tu|Nuestro|Nuestra)\s)([A-Z][A-Za-z'-]+)\s+islas\b	$1 Islands
 RS	(?!(?:El|La|Los|Las|Un|Una|Su|Sus|Mi|Tu|Nuestro|Nuestra)\s)([A-Z][A-Za-z'-]+)\s+isla\b	$1 Island
 RS	(?!(?:El|La|Los|Las|Un|Una|Su|Sus|Mi|Tu|Nuestro|Nuestra)\s)([A-Z][A-Za-z'-]+)\s+lago\b	$1 Lake

@@ -2,7 +2,7 @@ T	Coastguard now on scene.	Les garde-côtes sont maintenant sur place.
 T	Coastguard units arriving on scene.	Unités des garde-côtes en approche sur les lieux.
 T	We have coastguard units arriving on scene.	Nous avons des unités des garde-côtes qui arrivent sur les lieux.
 T	All units, coastguard is now on scene.	Toutes les unités, les garde-côtes sont maintenant sur place.
-T	Units be advised, suspect is carrying 	Unités, avis : le suspect porte 
+T	Units be advised, suspect is carrying 	À toutes les unités : le suspect porte 
 T	All units, proceed with caution. Suspect is armed with 	Toutes les unités, progressez avec prudence. Le suspect est armé de 
 T	Suspect is armed. 	Le suspect est armé. 
 T	Update to suspect description, 	Mise à jour du signalement du suspect, 
@@ -23,7 +23,7 @@ T	 evaded responding units, be on the lookout.	 a échappé aux unités interven
 T	Officers lost visual, keep eyes open 	Les agents ont perdu le contact visuel, gardez les yeux ouverts 
 T	Available units 	Unités disponibles 
 T	Officers lost visual, nearby units be on the lookout for our 	Les agents ont perdu le contact visuel, les unités à proximité restent à l'affût de notre 
-T	Units be advised, 	Unités, avis : 
+T	Units be advised, 	À toutes les unités : 
 T	 evaded pursuit.	 a échappé à la poursuite.
 T	, units have no visual.	, les unités n'ont aucun contact visuel.
 T	Pursuing units have lost visual on 	Les unités en poursuite ont perdu le contact visuel sur 
@@ -63,14 +63,14 @@ T	K9 units dispatched.	Unités K9 envoyées.
 T	K9 team dispatched.	Équipe K9 envoyée.
 T	 hiding out under the bridge. Units have no current visual.	 se cache sous le pont. Les unités n'ont aucun contact visuel actuellement.
 T	 last seen under the bridge. Units working to regain visual.	 vu pour la dernière fois sous le pont. Les unités tentent de rétablir le contact visuel.
-T	We're receiving reports of a suspicious individual near 	Nous recevons des rapports sur un individu suspect près de 
+T	We're receiving reports of a suspicious individual near 	On nous signale : un individu suspect près de 
 T	Any units near 	Des unités près de 
 T	, we're receiving reports of a suspicious individual in the area. Please investigate.	, nous recevons des rapports sur un individu suspect dans le secteur. Veuillez enquêter.
 T	Units be on the lookout, we've got reports of a suspicious subject near 	Unités, restez à l'affût, nous avons des rapports sur un sujet suspect près de 
 T	Any units nearby, we're receiving reports of a suspicious individual hanging around 	Des unités à proximité, nous recevons des rapports sur un individu suspect qui traîne 
 T	No visual on driver. Cannot ID at this time.	Aucun contact visuel sur le conducteur. Identification impossible pour le moment.
 T	, reports of a serious incident on 	, rapports d'un incident grave sur 
-T	Units be advised, receiving reports of a major incident on 	Unités, avis : nous recevons des rapports d'un incident majeur sur 
+T	Units be advised, receiving reports of a major incident on 	À toutes les unités : nous recevons des rapports d'un incident majeur sur 
 T	, all nearby units please respond.	, toutes les unités à proximité, veuillez répondre.
 T	We have an incident on 	Nous avons un incident sur 
 T	, reports of a serious incident on the bridge.	, rapports d'un incident grave sur le pont.
@@ -83,13 +83,13 @@ T	 driving a furry vehicle.	 conduit un véhicule furry.
 T	 driving a furry-associated vehicle.	 conduit un véhicule associé aux furries.
 T	Please be advised suspects have evaded all responding units.	Avis : les suspects ont échappé à toutes les unités intervenantes.
 T	Subjects have evaded responding units.	Les sujets ont échappé aux unités intervenantes.
-T	All units be advised, subjects have evaded responding officers.	Unités, avis : les sujets ont échappé aux agents intervenants.
+T	All units be advised, subjects have evaded responding officers.	À toutes les unités : les sujets ont échappé aux agents intervenants.
 T	Subjects have evaded all units. Be advised their location is unknown.	Les sujets ont échappé à toutes les unités. Avis : leur position est inconnue.
 T	All units, the 	Toutes les unités, le 
 T	Suspect's vehicle found on 	Véhicule du suspect trouvé sur 
 T	, no sign of suspect.	, aucune trace du suspect.
 T	 vehicle has been found, no sign of suspect.	 véhicule a été trouvé, aucune trace du suspect.
-T	All units be advised, suspect's vehicle has been located but 	Unités, avis : le véhicule du suspect a été localisé mais 
+T	All units be advised, suspect's vehicle has been located but 	À toutes les unités : le véhicule du suspect a été localisé mais 
 T	Vehicle of interest has been located, 	Véhicule d'intérêt localisé, 
 T	Suspect's vehicle has been located but they are still at large.	Le véhicule du suspect a été localisé mais il est toujours en fuite.
 T	Vehicle of interest has been located, but no sign of suspect. Presumed to have fled on foot.	Véhicule d'intérêt localisé, mais aucune trace du suspect. Présumé en fuite à pied.
@@ -120,7 +120,7 @@ T	Officers maintain visual and pressure, 	Les agents maintiennent le contact vis
 T	All available units, we have a potential terrorism incident 	Toutes les unités disponibles, nous avons un incident terroriste potentiel 
 T	All units near 	Toutes les unités près de 
 T	, we're receiving reports of potential terrorist activity. Use caution and investigate immediately.	, nous recevons des rapports d'activité terroriste potentielle. Prudence et enquêtez immédiatement.
-T	Units be advised, we have reports of potential terrorist activity 	Unités, avis : nous avons des rapports d'activité terroriste potentielle 
+T	Units be advised, we have reports of potential terrorist activity 	À toutes les unités : nous avons des rapports d'activité terroriste potentielle 
 T	We're receiving reports of potential terrorist activity 	Nous recevons des rapports d'activité terroriste potentielle 
 T	. Nearby units Please respond.	. Les unités à proximité, veuillez répondre.
 T	Receiving reports of furry activity 	Réception de rapports d'activité furry 
@@ -203,12 +203,12 @@ T	 you're clear to PIT.	 vous êtes autorisé à effectuer un PIT.
 T	 clear for PIT.	 autorisé pour PIT.
 T	. Clear to PIT 	. Autorisé pour PIT 
 T	An officer in the area has gone silent.	Un agent du secteur ne répond plus.
-T	We are receiving reports of a potentially armed suspect.	Nous recevons des rapports sur un suspect potentiellement armé.
-T	We are receiving reports of a potentially armed suspect 	Nous recevons des rapports sur un suspect potentiellement armé 
+T	We are receiving reports of a potentially armed suspect.	On nous signale : un suspect potentiellement armé.
+T	We are receiving reports of a potentially armed suspect 	On nous signale : un suspect potentiellement armé 
 T	We are getting calls about an armed suspect.	Nous recevons des appels concernant un suspect armé.
 T	We are getting calls about an armed suspect 	Nous recevons des appels concernant un suspect armé 
-T	We are receiving reports of an armed suspect brandishing a weapon.	Nous recevons des rapports sur un suspect armé brandissant une arme.
-T	We are receiving reports of an armed suspect brandishing a weapon 	Nous recevons des rapports sur un suspect armé brandissant une arme 
+T	We are receiving reports of an armed suspect brandishing a weapon.	On nous signale : un suspect armé brandissant une arme.
+T	We are receiving reports of an armed suspect brandishing a weapon 	On nous signale : un suspect armé brandissant une arme 
 T	Officer involved shooting, all available units please respond.	Fusillade impliquant un agent, toutes les unités disponibles, veuillez répondre.
 T	, nearby units please respond.	, les unités à proximité, veuillez répondre.
 T	Officer down, gunshot wound, non-fatal. All available units please respond.	Agent à terre, blessure par balle, non mortelle. Toutes les unités disponibles, veuillez répondre.
@@ -239,13 +239,13 @@ T	All units, be on the lookout for a group of suspects. Hold for descriptions...
 T	 grappling with officers.	 en lutte avec les agents.
 T	 physically resisting officers.	 oppose une résistance physique aux agents.
 T	 getting physical with officers.	 en vient aux mains avec les agents.
-T	All units be advised, we have a possible bank robbery in progress.	Unités, avis : nous avons un braquage de banque possible en cours.
+T	All units be advised, we have a possible bank robbery in progress.	À toutes les unités : nous avons un braquage de banque possible en cours.
 T	All units, we are receiving reports of a potential bank robbery in progress 	Toutes les unités, nous recevons des rapports d'un braquage de banque potentiel en cours 
 T	We have a possible robbery in progress at 	Nous avons un braquage possible en cours à 
 T	All available units, please respond to a potential robbery in progress at 	Toutes les unités disponibles, veuillez répondre à un braquage potentiel en cours à 
 T	Available units, please respond to 	Unités disponibles, veuillez répondre à 
 T	, we have a possible robbery in progress.	, nous avons un braquage possible en cours.
-T	Units be advised, furry sighting confirmed 	Unités, avis : observation de furry confirmée 
+T	Units be advised, furry sighting confirmed 	À toutes les unités : observation de furry confirmée 
 T	. Visual on furry confirmed.	. Contact visuel avec un furry confirmé.
 T	Update to description of suspects.	Mise à jour du signalement des suspects.
 T	Update, suspects have changed appearance.	Mise à jour, les suspects ont changé d'apparence.
@@ -272,9 +272,9 @@ T	a construction vehicle	un véhicule de chantier
 T	an offroad vehicle	un véhicule tout-terrain
 T	All available units, we have a potential terrorism incident at 	Toutes les unités disponibles, nous avons un incident terroriste potentiel à 
 T	. We're receiving reports of potential terrorist activity. Use caution and investigate immediately.	. Nous recevons des rapports d'activité terroriste potentielle. Prudence et enquêtez immédiatement.
-T	Units be advised, we have reports of potential terrorist activity near 	Unités, avis : nous avons des rapports d'activité terroriste potentielle près de 
+T	Units be advised, we have reports of potential terrorist activity near 	À toutes les unités : nous avons des rapports d'activité terroriste potentielle près de 
 T	We're receiving reports of potential terrorist activity near 	Nous recevons des rapports d'activité terroriste potentielle près de 
-T	Units be advised, we have reports of potential terrorist activity at 	Unités, avis : nous avons des rapports d'activité terroriste potentielle à 
+T	Units be advised, we have reports of potential terrorist activity at 	À toutes les unités : nous avons des rapports d'activité terroriste potentielle à 
 T	an electric vehicle	un véhicule électrique
 T	a luxury vehicle	un véhicule de luxe
 T	a utility vehicle	un véhicule utilitaire
@@ -287,7 +287,7 @@ T	Potential robbery spree in progress, local shops have been alerted.	Série de 
 T	, check-in with nearby businesses, we have a possible robbery spree.	, prenez contact avec les commerces à proximité, nous avons une série de braquages possible.
 T	. Available units nearby, canvas shopfronts in the area.	. Unités disponibles à proximité, ratissez les devantures du secteur.
 T	Potential robbery spree in progress. Units 	Série de braquages potentielle en cours. Unités 
-T	We're receiving reports of an incident near 	Nous recevons des rapports sur un incident près de 
+T	We're receiving reports of an incident near 	On nous signale : un incident près de 
 T	Attention all units, we're receiving reports of an incident near 	Attention toutes les unités, nous recevons des rapports sur un incident près de 
 T	, we're receiving reports of an incident in the area, please respond.	, nous recevons des rapports sur un incident dans le secteur, veuillez répondre.
 T	There's been an incident reported near 	Un incident a été signalé près de 
@@ -296,7 +296,7 @@ T	. All units, stay on high alert.	. Toutes les unités, restez en alerte maxima
 T	Attention all units, we're receiving reports of multiple incidents near 	Attention toutes les unités, nous recevons des rapports de plusieurs incidents près de 
 T	. Respond and use caution.	. Répondez et soyez prudents.
 T	, we're receiving reports of multiple disturbances. Please respond.	, nous recevons des rapports de plusieurs troubles. Veuillez répondre.
-T	Units be advised, we have eyes on 	Unités, avis : nous avons le contact visuel sur 
+T	Units be advised, we have eyes on 	À toutes les unités : nous avons le contact visuel sur 
 T	. Dispatching nearest available units.	. Envoi des unités disponibles les plus proches.
 T	, available nearby units, please re-engage.	, unités disponibles à proximité, veuillez reprendre l'intervention.
 T	Attention all units.	Attention toutes les unités.
@@ -346,7 +346,7 @@ T	Subjects are armed, presumed deadly. Repeat: subjects are armed.	Les sujets so
 T	Possible suspect seen leaving the scene 	Suspect éventuel vu quittant les lieux 
 T	Caller reports seeing a suspicious individual leaving the crime scene 	L'appelant signale un individu suspect quittant la scène de crime 
 T	Potential suspect spotted fleeing the scene, standby for further details.	Suspect potentiel aperçu fuyant les lieux, restez en attente pour plus de détails.
-T	We have reports of a suspicious 	Nous avons des rapports sur un suspect 
+T	We have reports of a suspicious 	On nous signale : un suspect 
 T	 drinking a beer, may be inebriated. Approach with caution.	 boit une bière, pourrait être en état d'ébriété. Approchez avec prudence.
 T	dispach: copy unit requests air support	répartition : demande de soutien aérien d'une unité reçue
 T	Units are requesting air support.	Les unités demandent un soutien aérien.
@@ -376,13 +376,13 @@ T	Available units near 	Unités disponibles près de
 T	, respond and assist on scene.	, répondez et assistez sur place.
 T	10-4, air falling back.	10-4, l'aérien se replie.
 T	Units exercise caution, we are receiving reports of sniper activity near 	Unités, prudence, nous recevons des rapports d'activité de tireur d'élite près de 
-T	We are receiving reports of an unidentified sniper at 	Nous recevons des rapports sur un tireur d'élite non identifié à 
+T	We are receiving reports of an unidentified sniper at 	On nous signale : un tireur d'élite non identifié à 
 T	Units proceed with caution, we have sniper activity reported 	Unités, progressez avec prudence, activité de tireur d'élite signalée 
 T	Reports of sniper fire 	Rapports de tirs de tireur d'élite 
 T	, responding units use extreme caution.	, les unités intervenantes font preuve d'une extrême prudence.
 T	 be advised, we have reports of an assault. Victim is 	 avis : nous avons des rapports d'agression. La victime est 
 T	. Suspect still at large.	. Le suspect est toujours en fuite.
-T	We have reports of an assault. Sending EMS to the scene, victim is reported to be 	Nous avons des rapports d'agression. Envoi des EMS sur place, la victime serait 
+T	We have reports of an assault. Sending EMS to the scene, victim is reported to be 	Nous avons des rapports d'agression. Envoi des secours sur place, la victime serait 
 T	Reports of an assault 	Rapports d'agression 
 T	Update, we're now receiving reports that the 	Mise à jour, nous recevons maintenant des rapports selon lesquels le 
 T	 just been reported committing 	 vient d'être signalé commettant 
@@ -390,8 +390,8 @@ T	Update to all units, our 	Mise à jour à toutes les unités, notre
 T	Receiving reports that our suspect is now additionally suspected of 	Réception de rapports selon lesquels notre suspect est désormais également soupçonné de 
 T	All units, we got a ping on a presumed stolen 	Toutes les unités, nous avons reçu un ping sur un véhicule présumé volé 
 T	All units, we just got a ping on what may be a stolen 	Toutes les unités, nous venons de recevoir un ping sur ce qui pourrait être un véhicule volé 
-T	We have reports of an incident near 	Nous avons des rapports sur un incident près de 
-T	We're getting reports of an incident involving military servicemen near the base, nearby units please respond.	Nous recevons des rapports sur un incident impliquant des militaires près de la base, unités à proximité, veuillez répondre.
+T	We have reports of an incident near 	On nous signale : un incident près de 
+T	We're getting reports of an incident involving military servicemen near the base, nearby units please respond.	On nous signale : un incident impliquant des militaires près de la base, unités à proximité, veuillez répondre.
 T	All units near the military base, we're receiving reports of a disturbance involving servicemen. Please respond.	Toutes les unités près de la base militaire, nous recevons des rapports sur un trouble impliquant des militaires. Veuillez répondre.
 T	All units near Mile Zero Airbase, we're receiving reports of an incident involving military servicemen. Please respond.	Toutes les unités près de la base aérienne Mile Zero, nous recevons des rapports sur un incident impliquant des militaires. Veuillez répondre.
 T	Police presence needed near Mile Zero Airbase, reports of an incident involving military servicemen.	Présence policière nécessaire près de la base aérienne Mile Zero, rapports d'un incident impliquant des militaires.
@@ -626,16 +626,16 @@ T	All units, we have a 	Toutes les unités, nous avons un
 T	Requesting immediate assistance, we have a downed 	Demande d'assistance immédiate, nous avons un 
 T	We have a caller reporting a fare dodger 	Un appelant signale un fraudeur qui ne paie pas son titre de transport 
 T	. Any units wanna take this?	. Une unité pour prendre l'appel ?
-T	We have reports of an individual evading the transit fare 	Nous avons des rapports sur un individu qui fraudule les transports 
+T	We have reports of an individual evading the transit fare 	On nous signale : un individu qui fraudule les transports 
 T	. Any available units able to check that out?	. Des unités disponibles pour vérifier ?
-T	Getting reports of a fare dodger 	Réception de rapports sur un fraudeur 
+T	Getting reports of a fare dodger 	On nous signale : un fraudeur 
 T	We have no additional reports of vehicle theft.	Nous n'avons aucun rapport supplémentaire de vol de véhicule.
 T	Currently no new reports of a stolen vehicle… suspect may be on foot.	Actuellement aucun nouveau rapport de véhicule volé… le suspect pourrait être à pied.
 T	At this time, we have no new calls reporting vehicle theft.	Pour le moment, nous n'avons aucun nouvel appel signalant un vol de véhicule.
 T	Update, no additional reports of vehicle theft, suspect may be on foot.	Mise à jour, aucun rapport supplémentaire de vol de véhicule, le suspect pourrait être à pied.
-T	 reported, victim is 	 signalé, la victime est 
-T	Getting reports of 	Réception de rapports sur 
-T	 reported, victim still at the scene. Sending EMS.	 signalé, la victime est toujours sur place. Envoi des EMS.
+T	 reported, victim is 	 : la victime est 
+T	Getting reports of 	On nous signale : 
+T	 reported, victim still at the scene. Sending EMS.	 : la victime est toujours sur place. Envoi des secours.
 T	 unable to pursue, vehicle is down.	 incapable de poursuivre, véhicule immobilisé.
 T	 reporting their vehicle disabled.	 signale son véhicule immobilisé.
 T	 vehicle disabled, unable to pursue.	 véhicule immobilisé, incapable de poursuivre.
@@ -648,10 +648,10 @@ T	All units, standby for updates.	Toutes les unités, restez en attente de mises
 T	All units, standby for additional information.	Toutes les unités, restez en attente d'informations supplémentaires.
 T	All units, hold the air, we have new information.	Toutes les unités, gardez la fréquence libre, nous avons de nouvelles informations.
 T	Hold the air, we have an update coming in.	Gardez la fréquence libre, une mise à jour arrive.
-T	We are receiving reports of 	Nous recevons des rapports sur 
-T	We have reports of 	Nous avons des rapports sur 
+T	We are receiving reports of 	On nous signale : 
+T	We have reports of 	On nous signale : 
 T	. Respond with caution.	. Répondez avec prudence.
-T	All units be advised, visual ID established of our 	Unités, avis : identification visuelle établie de notre 
+T	All units be advised, visual ID established of our 	À toutes les unités : identification visuelle établie de notre 
 T	. Available units, proceed with caution.	. Unités disponibles, progressez avec prudence.
 T	Suspect is a Caucasian male, covered in high visibility ink from a dye pack.	Le suspect est un homme caucasien, couvert d'encre très visible d'un marqueur de teinture.
 T	Our suspect has tripped a dye pack, all units be on the lookout. He is a Caucasian male, around six feet.	Notre suspect a déclenché un marqueur de teinture, toutes les unités restent à l'affût. C'est un homme caucasien, d'environ un mètre quatre-vingts.
@@ -669,7 +669,7 @@ T	. Units in the area, mobilize immediately.	. Unités du secteur, mobilisez-vou
 T	, dispatching all available resources to 	, envoi de tous les moyens disponibles à 
 T	We have visual on our 	Nous avons le contact visuel sur notre 
 T	. All units please respond, military support en route.	. Toutes les unités, veuillez répondre, soutien militaire en route.
-T	All units be advised, we have visual on our 	Unités, avis : nous avons le contact visuel sur notre 
+T	All units be advised, we have visual on our 	À toutes les unités : nous avons le contact visuel sur notre 
 T	a vehicle adjective	un adjectif de véhicule
 T	All units, we're looking for two suspects, standby for descriptions...	Toutes les unités, nous recherchons deux suspects, restez en attente des signalements...
 T	We have partial descriptions on two suspects, standby...	Nous avons des signalements partiels de deux suspects, restez en attente...
@@ -690,7 +690,7 @@ T	Remaining subject in custody.	Le dernier sujet est en garde à vue.
 T	Units have the last suspect in custody.	Les unités ont le dernier suspect en garde à vue.
 T	Officers have the remaining subject in custody.	Les agents ont le dernier sujet en garde à vue.
 T	Responding units have the remaining suspect in custody.	Les unités intervenantes ont le dernier suspect en garde à vue.
-T	We have reports of a trespasser 	Nous avons des rapports sur un intrus 
+T	We have reports of a trespasser 	On nous signale : un intrus 
 T	Trespasser reported 	Intrus signalé 
 T	Trespassing reported 	Violation de propriété signalée 
 T	Receiving reports of trespassing in a restricted area. Units near 	Réception de rapports d'intrusion dans une zone restreinte. Unités près de 
@@ -735,14 +735,14 @@ T	shooting suspect	suspect de fusillade
 T	hijacking suspect	suspect de détournement
 T	, available units please respond.	, unités disponibles, veuillez répondre.
 T	 be advised, we have reports of a shooting. Victim is 	 avis : nous avons des rapports de fusillade. La victime est 
-T	We have reports of a shooting. EMS en route to the scene, victim is reported to be 	Nous avons des rapports de fusillade. EMS en route vers les lieux, la victime serait 
+T	We have reports of a shooting. EMS en route to the scene, victim is reported to be 	Nous avons des rapports de fusillade. Secours en route, la victime serait 
 T	Reports of a shooting 	Rapports de fusillade 
 T	Watson Bay Community Bank	Banque communautaire Watson Bay
 T	All units we have an officer down, repeat, officer down.	Toutes les unités, nous avons un agent à terre, je répète, agent à terre.
 T	All units, reports of an officer down 	Toutes les unités, rapports d'un agent à terre 
 T	, please respond, we have an officer down.	, veuillez répondre, nous avons un agent à terre.
 T	Units please respond, officer down 	Unités, veuillez répondre, agent à terre 
-T	All units be advised, we have a confirmed officer fatality 	Unités, avis : nous avons un décès d'agent confirmé 
+T	All units be advised, we have a confirmed officer fatality 	À toutes les unités : nous avons un décès d'agent confirmé 
 T	All units, we have an officer down 	Toutes les unités, nous avons un agent à terre 
 T	. Scene remains active, proceed with caution.	. La scène reste active, progressez avec prudence.
 T	Officer down, repeat, officer down.	Agent à terre, je répète, agent à terre.
@@ -764,10 +764,10 @@ T	All units proceed with extreme caution, 	Toutes les unités, prudence extrême
 T	 now in a military vehicle.	 maintenant dans un véhicule militaire.
 T	 stolen a military vehicle, repeat, 	 a volé un véhicule militaire, je répète, 
 T	 stolen a military vehicle.	 a volé un véhicule militaire.
-T	All units be advised, 	Unités, avis : 
+T	All units be advised, 	À toutes les unités : 
 T	 taken a military-grade vehicle. Adjust pursuit protocols immediately.	 a pris un véhicule de qualité militaire. Adaptez immédiatement les protocoles de poursuite.
 T	 spotted, nearby units move to intercept	 repéré, unités à proximité, déplacez-vous pour intercepter
-T	All units be advised, our 	Unités, avis : notre 
+T	All units be advised, our 	À toutes les unités : notre 
 T	We're getting reports of a minor incident on public transit, please head to 	Nous recevons des rapports d'un incident mineur dans les transports en commun, veuillez vous rendre à 
 T	There is a disturbance reported on public transit in 	Un trouble est signalé dans les transports en commun à 
 T	. Units respond.	. Unités, répondez.
@@ -803,10 +803,10 @@ T	Multiple units unresponsive.	Plusieurs unités ne répondent pas.
 T	Multiple units not responding to radio.	Plusieurs unités ne répondent pas à la radio.
 T	Multiple units on scene not responding.	Plusieurs unités sur place ne répondent pas.
 T	Update, we have several officers not responding to radio.	Mise à jour, plusieurs agents ne répondent pas à la radio.
-T	Copy, EMS en route.	Reçu, EMS en route.
-T	10-4, EMS en route.	10-4, EMS en route.
-T	. EMS en route.	. EMS en route.
-T	Copy, EMS dispatched to your location.	Reçu, EMS envoyés vers votre position.
+T	Copy, EMS en route.	Reçu, secours en route.
+T	10-4, EMS en route.	10-4, secours en route.
+T	. EMS en route.	. Secours en route.
+T	Copy, EMS dispatched to your location.	Reçu, secours envoyés vers votre position.
 T	 carrying multiple bags, contents unclear.	 porte plusieurs sacs, contenu incertain.
 T	Reminder on description, suspect is 	Rappel du signalement, le suspect est 
 T	For units just coming on, our suspect is a 	Pour les unités qui prennent le service, notre suspect est un 
@@ -820,7 +820,7 @@ T	We've lost tracker signal.	Nous avons perdu le signal du traceur.
 T	Be advised, we've lost tracker signal on the stolen vehicle.	Avis : nous avons perdu le signal du traceur du véhicule volé.
 T	Suspect vehicle is no longer updating location.	Le véhicule du suspect ne met plus à jour sa position.
 T	We've lost the signal on suspect's vehicle.	Nous avons perdu le signal du véhicule du suspect.
-T	Units be advised, reports of gunshots 	Unités, avis : rapports de coups de feu 
+T	Units be advised, reports of gunshots 	À toutes les unités : rapports de coups de feu 
 T	Reports of gunshots 	Rapports de coups de feu 
 T	. Nearby units please be advised.	. Unités à proximité, veuillez noter.
 T	Reports of gunfire on 	Rapports de tirs sur 
@@ -829,7 +829,7 @@ T	, please respond to reports of gunfire.	, veuillez répondre à des rapports d
 T	Reports of gunfire near the 	Rapports de tirs près de 
 T	. Nearby units proceed with caution.	. Unités à proximité, progressez avec prudence.
 T	Getting reports of gunshots near the 	Réception de rapports de coups de feu près de 
-T	Units be advised, caller reports gun shots on 	Unités, avis : l'appelant signale des tirs sur 
+T	Units be advised, caller reports gun shots on 	À toutes les unités : l'appelant signale des tirs sur 
 T	Active gunfire reported. Units responding now.	Tirs actifs signalés. Unités en intervention maintenant.
 T	Getting reports of gunfire.	Réception de rapports de tirs.
 T	Ascot luxury vehicle	véhicule de luxe Ascot
@@ -844,7 +844,7 @@ T	Mer-Can utility vehicle	véhicule utilitaire Mer-Can
 T	Mer-Can offroad vehicle	véhicule tout-terrain Mer-Can
 T	Pfister electric vehicle	véhicule électrique Pfister
 T	Vapid offroad vehicle	véhicule tout-terrain Vapid
-T	Receiving reports of 	Réception de rapports sur 
+T	Receiving reports of 	On nous signale : 
 T	Reports incoming from 	Rapports en provenance de 
 T	All units, description consistent with known 	Toutes les unités, signalement correspondant à un 
 T	Reported description matches our 	Le signalement correspond à notre 
@@ -867,11 +867,11 @@ T	We have a white male in custody. Last name: Duval, First name: Jason.	Nous avo
 T	White male in custody.	Homme blanc en garde à vue.
 T	Jason Duval is in custody.	Jason Duval est en garde à vue.
 T	 carrying a bag, contents unclear.	 porte un sac, contenu incertain.
-T	Dispatching EMS to 	Envoi des EMS à 
-T	EMS being dispatched to 	EMS envoyés à 
-T	EMS en route to the scene.	EMS en route vers les lieux.
-T	Available EMS units please report to 	Unités EMS disponibles, veuillez vous présenter à 
-T	EMS dispatch to 	EMS, rendez-vous à 
+T	Dispatching EMS to 	Envoi des secours à 
+T	EMS being dispatched to 	Secours envoyés à 
+T	EMS en route to the scene.	Secours en route vers les lieux.
+T	Available EMS units please report to 	Unités de secours disponibles, veuillez vous présenter à 
+T	EMS dispatch to 	Secours, rendez-vous à 
 T	Medical en route.	Médical en route.
 T	Dispatching medical.	Envoi du médical.
 T	All units, suspect returns as Lucia Caminos. Several priors on record.	Toutes les unités, le suspect ressort comme Lucia Caminos. Plusieurs antécédents au dossier.
@@ -879,7 +879,7 @@ T	Suspect has been ID'd as Lucia Caminos. Multiple prior arrests.	Le suspect a �
 T	ID confirmed, our suspect is Lucia Caminos. History of prior offenses.	Identité confirmée, notre suspect est Lucia Caminos. Antécédents d'infractions.
 T	All units, suspect ID'd as Lucia Caminos, repeat offender.	Toutes les unités, suspect identifié comme Lucia Caminos, récidiviste.
 T	Suspect ID confirmed. Lucia Caminos, known subject, multiple priors.	Identité du suspect confirmée. Lucia Caminos, individu connu, plusieurs antécédents.
-T	Units be advised, still trying to get a description of our 	Unités, avis : toujours en train d'obtenir un signalement de notre 
+T	Units be advised, still trying to get a description of our 	À toutes les unités : toujours en train d'obtenir un signalement de notre 
 T	We currently have no suspect description, will update if information comes in.	Nous n'avons actuellement aucun signalement du suspect, mise à jour si des informations arrivent.
 T	second suspect is	le deuxième suspect est
 T	Second suspect is	Le deuxième suspect est
@@ -891,7 +891,7 @@ T	All units we have multiple officers down, repeat, multiple officers down.	Tout
 T	All units, we have multiple officers down 	Toutes les unités, nous avons plusieurs agents à terre 
 T	, please respond, we have multiple officers down.	, veuillez répondre, nous avons plusieurs agents à terre.
 T	Units please respond, multiple officers down 	Unités, veuillez répondre, plusieurs agents à terre 
-T	All units be advised, we have multiple officers down, proceed with caution	Unités, avis : nous avons plusieurs agents à terre, progressez avec prudence
+T	All units be advised, we have multiple officers down, proceed with caution	À toutes les unités : nous avons plusieurs agents à terre, progressez avec prudence
 T	Receiving reports of multiple officer fatalities, all units please respond immediately.	Réception de rapports de plusieurs agents tués, toutes les unités, veuillez répondre immédiatement.
 T	Multiple officers down, all units please respond.	Plusieurs agents à terre, toutes les unités, veuillez répondre.
 T	Requesting immediate assistance 	Demande d'assistance immédiate 
@@ -901,10 +901,10 @@ T	Officers down, repeat, multiple officers down 	Agents à terre, je répète, p
 T	Received report of multiple officers downed 	Rapport reçu de plusieurs agents abattus 
 T	, receiving reports of 	, réception de rapports sur 
 T	Reports of gang activity 	Rapports d'activité de gangs 
-T	Units be advised, reports of 	Unités, avis : rapports de 
+T	Units be advised, reports of 	À toutes les unités : rapports de 
 T	 activity, proceed with caution.	 activité, progressez avec prudence.
 T	Reports of gang-related activity 	Rapports d'activité liée aux gangs 
-T	Getting reports of a disturbance 	Réception de rapports sur un trouble 
+T	Getting reports of a disturbance 	On nous signale : un trouble 
 T	road vehicle class	catégorie de véhicule routier
 T	a road vehicle class	une catégorie de véhicule routier
 T	police unit name	nom d'unité de police
@@ -929,11 +929,11 @@ T	 armed, units use caution.	 armé, unités, prudence.
 T	 confirmed armed. Use caution on approach.	 confirmé armé. Prudence à l'approche.
 T	Please be advised suspect has evaded all responding units.	Avis : le suspect a échappé à toutes les unités intervenantes.
 T	Subject has evaded all responding units.	Le sujet a échappé à toutes les unités intervenantes.
-T	All units be advised, subject has evaded responding officers.	Unités, avis : le sujet a échappé aux agents intervenants.
+T	All units be advised, subject has evaded responding officers.	À toutes les unités : le sujet a échappé aux agents intervenants.
 T	Suspect has evaded units. Be advised their location is currently unknown.	Le suspect a échappé aux unités. Avis : sa position est actuellement inconnue.
 T	. We have a robbery in progress 	. Nous avons un braquage en cours 
 T	. Robbery in progress 	. Braquage en cours 
-T	Copy. All units be advised, we have a robbery in progress 	Reçu. Unités, avis : nous avons un braquage en cours 
+T	Copy. All units be advised, we have a robbery in progress 	Reçu. À toutes les unités : nous avons un braquage en cours 
 T	. Additional units near 	. Unités supplémentaires près de 
 T	, robbery in progress, please respond.	, braquage en cours, veuillez répondre.
 T	Air support, dispatch to 	Soutien aérien, rendez-vous à 
@@ -971,7 +971,7 @@ T	 just struck an officer with their vehicle.	 vient de percuter un agent avec s
 T	We have an officer struck by suspect vehicle.	Un agent a été percuté par le véhicule du suspect.
 T	 just ran down an officer.	 vient de renverser un agent.
 T	We have a vehicular assault on an officer.	Nous avons une agression au véhicule contre un agent.
-T	 struck an officer with their vehicle, dispatching EMS to the scene.	 a percuté un agent avec son véhicule, envoi des EMS sur les lieux.
+T	 struck an officer with their vehicle, dispatching EMS to the scene.	 a percuté un agent avec son véhicule, envoi des secours sur les lieux.
 T	SWAT units, immediately respond to the scene 	Unités SWAT, répondez immédiatement sur les lieux 
 T	Requesting SWAT officers to the scene immediately.	Demande d'officiers SWAT sur les lieux immédiatement.
 T	SWAT assistance requested, report to the scene immediately.	Assistance SWAT demandée, présentez-vous sur les lieux immédiatement.
@@ -1047,17 +1047,17 @@ T	We've received a call regarding a subject firing a weapon 	Nous avons reçu un
 T	A caller just reported gunfire 	Un appelant vient de signaler des tirs 
 T	We have a caller reporting shots fired near 	Un appelant signale des coups de feu près de 
 T	 just reported hearing gunfire. Standby for further details.	 vient de signaler avoir entendu des tirs. Restez en attente pour plus de détails.
-T	Units be advised, a caller just reported shots fired 	Unités, avis : un appelant vient de signaler des coups de feu 
+T	Units be advised, a caller just reported shots fired 	À toutes les unités : un appelant vient de signaler des coups de feu 
 T	Just received a call from a bystander reporting gunfire 	Nous venons de recevoir un appel d'un témoin signalant des tirs 
 T	Suspect vehicle has crashed.	Le véhicule du suspect a eu un accident.
 T	 crashed their vehicle.	 a eu un accident avec son véhicule.
 T	 airborne. Weapons free for aerial units.	 en vol. Autorisation de tir pour les unités aériennes.
-T	We're receiving reports of an incident at a military checkpoint.	Nous recevons des rapports sur un incident à un poste de contrôle militaire.
+T	We're receiving reports of an incident at a military checkpoint.	On nous signale : un incident à un poste de contrôle militaire.
 T	Nearby units, we're receiving reports of an incident at a military checkpoint 	Unités à proximité, nous recevons des rapports sur un incident à un poste de contrôle militaire 
 T	, we're receiving reports of a disturbance at a military checkpoint, please respond.	, nous recevons des rapports sur un trouble à un poste de contrôle militaire, veuillez répondre.
-T	We have reports of a disturbance at a military checkpoint 	Nous avons des rapports sur un trouble à un poste de contrôle militaire 
-T	Units be advised, we're getting reports of an incident at a military checkpoint near 	Unités, avis : nous recevons des rapports sur un incident à un poste de contrôle militaire près de 
-T	Receiving reports of an individual causing a disturbance at a military checkpoint near 	Réception de rapports sur un individu causant un trouble à un poste de contrôle militaire près de 
+T	We have reports of a disturbance at a military checkpoint 	On nous signale : un trouble à un poste de contrôle militaire 
+T	Units be advised, we're getting reports of an incident at a military checkpoint near 	À toutes les unités : nous recevons des rapports sur un incident à un poste de contrôle militaire près de 
+T	Receiving reports of an individual causing a disturbance at a military checkpoint near 	On nous signale : un individu causant un trouble à un poste de contrôle militaire près de 
 T	Units have the suspects in custody.	Les unités ont les suspects en garde à vue.
 T	Suspects are in custody.	Les suspects sont en garde à vue.
 T	Officers have all suspects in custody.	Les agents ont tous les suspects en garde à vue.
@@ -1072,7 +1072,7 @@ T	 officers are requesting additional assistance.	 agents demandent une assistan
 T	Radio to any units near 	Message radio à toute unité près de 
 T	Please be advised air unit is currently refueling and is not available at this time.	Avis : l'unité aérienne est actuellement en ravitaillement et n'est pas disponible pour le moment.
 T	Air unit returning to base for refuel.	Unité aérienne retourne à la base pour ravitaillement.
-T	Units be advised, air support is currently refueling.	Unités, avis : le soutien aérien est actuellement en ravitaillement.
+T	Units be advised, air support is currently refueling.	À toutes les unités : le soutien aérien est actuellement en ravitaillement.
 T	Attention all units, air support is currently refueling.	Attention toutes les unités, le soutien aérien est actuellement en ravitaillement.
 T	Receiving additional reports regarding 	Réception de rapports supplémentaires concernant 
 T	Witness reports last seeing our 	Un témoin déclare avoir vu notre 
@@ -1082,7 +1082,7 @@ T	Witness reports put our 	Les témoins situent notre
 T	, nearby units, prepare to assist in search.	, unités à proximité, préparez-vous à aider aux recherches.
 T	Witness reports have our 	Des témoins indiquent notre 
 T	, nearby units, prepare to assist.	, unités à proximité, préparez-vous à assister.
-T	Units, be advised, our suspect's last known location is 	Unités, avis : la dernière position connue de notre suspect est 
+T	Units, be advised, our suspect's last known location is 	À toutes les unités : la dernière position connue de notre suspect est 
 T	, requesting additional units to the area.	, demande d'unités supplémentaires dans le secteur.
 T	Last reported suspect sighting 	Dernière observation signalée du suspect 
 T	Attention all units, we're receiving reports of gang activity 	Attention toutes les unités, nous recevons des rapports d'activité de gangs 
@@ -1107,12 +1107,12 @@ T	We've got a visual on our 	Nous avons le contact visuel sur notre
 T	Nearby units, our 	Unités à proximité, notre 
 T	Suspect spotted. Units near 	Suspect repéré. Unités près de 
 T	Police vehicle destroyed, requesting immediate support.	Véhicule de police détruit, demande de soutien immédiat.
-T	Police vehicle destroyed, EMS en route to the scene.	Véhicule de police détruit, EMS en route vers les lieux.
+T	Police vehicle destroyed, EMS en route to the scene.	Véhicule de police détruit, secours en route vers les lieux.
 T	Police vehicle destroyed, repeat, police vehicle destroyed.	Véhicule de police détruit, je répète, véhicule de police détruit.
 T	Police vehicle destroyed 	Véhicule de police détruit 
 T	, requesting immediate assistance	, demande d'assistance immédiate
 T	Police vehicle destroyed, occupant status unconfirmed. Additional units en route.	Véhicule de police détruit, état des occupants non confirmé. Unités supplémentaires en route.
-T	Police vehicle destroyed, requesting EMS to the scene immediately.	Véhicule de police détruit, demande des EMS sur les lieux immédiatement.
+T	Police vehicle destroyed, requesting EMS to the scene immediately.	Véhicule de police détruit, demande des secours sur les lieux immédiatement.
 T	 carrying a box, contents unclear.	 porte une boîte, contenu incertain.
 T	Two suspects reported.	Deux suspects signalés.
 T	Information suggests two suspects.	Les informations suggèrent deux suspects.
@@ -1167,7 +1167,7 @@ T	, aiming it at the officers.	, la pointe sur les agents.
 T	Report mid-air collision, 	Rapport de collision en vol, 
 T	 struck an officer with their vehicle.	 a percuté un agent avec son véhicule.
 T	 just hit an officer.	 vient de percuter un agent.
-T	 struck an officer, need EMS to location.	 a percuté un agent, besoin des EMS sur place.
+T	 struck an officer, need EMS to location.	 a percuté un agent, besoin des secours sur place.
 T	Officer struck by suspect vehicle.	Agent percuté par le véhicule du suspect.
 T	 entered a private residence, lost visual.	 est entré dans une résidence privée, contact visuel perdu.
 T	Lost visual on 	Contact visuel perdu sur 
@@ -1284,7 +1284,7 @@ T	 driving recklessly, pursuing units use caution.	 conduit dangereusement, unit
 T	 driving recklessly and endangering others on the road, use caution during pursuit.	 conduit dangereusement et met en danger les autres usagers de la route, prudence durant la poursuite.
 T	 hitting a dead end, pursuing units have the advantage.	 arrive dans une impasse, les unités en poursuite ont l'avantage.
 T	 eating something, unclear from here.	 mange quelque chose, impossible à préciser d'ici.
-T	Units be advised, weather's getting bad, we have to adhere to safety protocols up here.	Unités, avis : le temps se dégrade, nous devons respecter les protocoles de sécurité ici.
+T	Units be advised, weather's getting bad, we have to adhere to safety protocols up here.	À toutes les unités : le temps se dégrade, nous devons respecter les protocoles de sécurité ici.
 T	Direct fighter jets to intercept suspect.	Dirigez les chasseurs pour intercepter le suspect.
 T	Suspect just put on sunglasses.	Le suspect vient de mettre des lunettes de soleil.
 T	Lost visual on the 	Contact visuel perdu sur le 
@@ -1395,13 +1395,13 @@ T	Conduct a sweep around the vehicle, see what turns up.	Effectuez un ratissage 
 T	Kamar Devon Community Center	Centre communautaire Kamar Devon
 T	Superprecios Market	Superprecios Market
 T	The Lost Mines of Wonder Island Souvenir Store	Boutique de souvenirs The Lost Mines of Wonder Island
-T	Units be advised, receiving reports of a disturbance near 	Unités, avis : réception de rapports sur un trouble près de 
+T	Units be advised, receiving reports of a disturbance near 	À toutes les unités : réception de rapports sur un trouble près de 
 T	All available units 	Toutes les unités disponibles 
 T	, receiving reports of gunfire.	, réception de rapports de tirs.
 T	Reports of gunfire at 	Rapports de tirs à 
 T	Reports of criminal 	Rapports d'activité criminelle 
-T	Units be advised, receiving multiple reports of gunfire at 	Unités, avis : réception de plusieurs rapports de tirs à 
-T	Suspect is 	Le suspect est 
+T	Units be advised, receiving multiple reports of gunfire at 	À toutes les unités : réception de plusieurs rapports de tirs à 
+T	Suspect is 	Signalement : 
 T	Be advised, 	Avis : 
 T	a swat vehicle	un véhicule SWAT
 E	Robbery 	Braquage 
@@ -1439,7 +1439,7 @@ T	Officer down, 	Agent à terre,
 T	DUI suspect	conducteur en état d'ivresse
 T	suspects have	les suspects ont
 T	Reports of 	Rapports de 
-T	EMS en route.	EMS en route.
+T	EMS en route.	Secours en route.
 T	Suspect has deployed a parachute.	Le suspect a déployé un parachute.
 T	Suspect has deployed a parachute. Ground units standby for landing location.	Le suspect a déployé un parachute. Unités au sol, restez en attente du point d'atterrissage.
 T	Suspect now using a parachute.	Le suspect utilise maintenant un parachute.
@@ -1762,10 +1762,10 @@ T	Confirmed 10-51.	Confirmé 10-51.
 T	10-4, upon arrival there please provide any additional 43.	10-4, à votre arrivée sur place, veuillez fournir tout 43 supplémentaire.
 T	 using heavy weaponry.	 utilise des armes lourdes.
 T	 using heavy weaponry	 utilise des armes lourdes
-T	We appear to have 	Nous semblons avoir 
-T	They're wearing 	Ils portent 
+T	We appear to have 	On nous signale : 
+T	They're wearing 	Tenue : 
 E	 approximately 	 environ 
-T	They're wearing a 	Ils portent un 
+T	They're wearing a 	Tenue : 
 T	They were last seen wearing 	Ils ont été vus pour la dernière fois portant 
 T	 team prepared to breach.	 équipe prête à l'assaut.
 T	 are ready to breach.	 sont prêts à l'assaut.
@@ -1811,14 +1811,14 @@ T	We need air intercept 	Nous avons besoin d'une interception aérienne
 T	Direct fighter jets to intercept 	Dirigez les chasseurs pour intercepter 
 T	We need jets airborne and intercepting 	Nous avons besoin de chasseurs en vol pour intercepter 
 T	Scramble fighters to 	Faites décoller les chasseurs vers 
-T	Copy, sending EMS your way.	Reçu, envoi des EMS vers vous.
-T	10-4, EMS incoming.	10-4, EMS en approche.
-T	Sending EMS to your location now.	Envoi des EMS vers votre position maintenant.
-T	. EMS incoming.	. EMS en approche.
-T	Sending EMS now.	Envoi des EMS maintenant.
-T	. EMS headed to you.	. EMS se dirigent vers vous.
-T	. EMS on the way.	. EMS en route.
-T	Copy, EMS headed your way.	Reçu, EMS se dirigent vers vous.
+T	Copy, sending EMS your way.	Reçu, envoi des secours vers vous.
+T	10-4, EMS incoming.	10-4, secours en approche.
+T	Sending EMS to your location now.	Envoi des secours vers votre position maintenant.
+T	. EMS incoming.	. Secours en approche.
+T	Sending EMS now.	Envoi des secours maintenant.
+T	. EMS headed to you.	. Secours se dirigent vers vous.
+T	. EMS on the way.	. Secours en route.
+T	Copy, EMS headed your way.	Reçu, secours se dirigent vers vous.
 T	 carrying multiple bags.	 porte plusieurs sacs.
 T	 carrying multiple bags, no confirmation on contents.	 porte plusieurs sacs, contenu non confirmé.
 T	, approximately 	, environ 
@@ -1832,10 +1832,10 @@ T	Standby, water support inbound to the scene.	Restez en attente, soutien nautiq
 T	First name: Jason, Last name: Duval.	Prénom : Jason, nom : Duval.
 T	 carrying a bag.	 porte un sac.
 T	 carrying a bag, no confirmation on contents.	 porte un sac, contenu non confirmé.
-T	EMS headed your way.	EMS se dirigent vers vous.
-T	EMS required at 	EMS requis à 
-T	EMS please respond to 	EMS, veuillez répondre à 
-T	We need EMS on the scene, please respond.	Nous avons besoin des EMS sur place, veuillez répondre.
+T	EMS headed your way.	Secours se dirigent vers vous.
+T	EMS required at 	Secours requis à 
+T	EMS please respond to 	Secours, veuillez répondre à 
+T	We need EMS on the scene, please respond.	Nous avons besoin des secours sur place, veuillez répondre.
 T	We need medical 	Nous avons besoin du médical 
 T	 jumped the fence.	 a sauté par-dessus la clôture.
 T	 hopped the fence.	 a franchi la clôture.
@@ -2384,7 +2384,7 @@ T	 on the move.	 en mouvement.
 E	Shops 	Les commerces 
 T	, standby.	, restez en attente.
 E	 spotted 	 repéré 
-E	Copy.	Reçu.
+E	Copy.	Bien reçu.
 T	10-4.	10-4.
 T	10-4, copy.	10-4, reçu.
 T	Our 	Notre 
@@ -2432,7 +2432,7 @@ T	 I have 	 J'ai
 T	Confirmed, 	Confirmé, 
 E	Roger 	Bien reçu 
 E	Understood 	Compris 
-E	Copy. 	Reçu. 
+E	Copy. 	Bien reçu. 
 T	 position now.	 position maintenant.
 T	 a crowbar.	 un pied-de-biche.
 T	 go ahead.	 allez-y.
@@ -2444,8 +2444,8 @@ E	 driving 	 conduit
 T	. 10-51.	. 10-51.
 E	Possible 	Possible 
 T	 at the 	 au 
-E	 wearing 	 portant 
-T	 and wearing 	 et portant 
+E	 wearing 	 avec 
+T	 and wearing 	, tenue : 
 T	 spotted, 	 repéré, 
 E	 headed 	 se dirige vers 
 T	We have a 	Nous avons un 
@@ -3774,7 +3774,7 @@ C	Don't worry about it.	Ne t'en fais pas.
 C	You're going to have to clear the rooftop before we can even consider landing.	Vous allez devoir dégager le toit avant même d'envisager d'atterrir.
 C	Got somebody here in a mask.	Il y a quelqu'un ici en masque.
 C	Do not have eyes on! Goddamn it...	N'ayez pas d'yeux! Bon sang...
-C	Dispatch, we've got multiple wounded on the scene, we're gonna need EMS out here!	Dispatch, nous avons plusieurs blessés sur place, nous allons avoir besoin de EMS ici !
+C	Dispatch, we've got multiple wounded on the scene, we're gonna need EMS out here!	Dispatch, nous avons plusieurs blessés sur place, nous allons avoir besoin des secours ici !
 C	We gotta set the box!	On doit mettre la boîte !
 C	Because nothing says apocalypse like skeletons rising from their grave... I guess.	Parce que rien ne dit l'apocalypse comme des squelettes qui se lèvent de leur tombe... je suppose.
 C	Move up, move up!	Montez, montez !
@@ -6134,7 +6134,7 @@ C	Mmm.	Je suis là.
 C	Geared up!	Je suis prêt !
 C	You are breaching the design of torment itself.	Vous violez le plan du châtiment lui-même.
 C	They ain't gettin' it, bruh.	Ils ne l'ont pas compris, mon frère.
-C	Dispatch, we have multiple injuries here! Send EMS.	Dispatch, nous avons plusieurs blessés ici ! Envoyez EMS.
+C	Dispatch, we have multiple injuries here! Send EMS.	Dispatch, nous avons plusieurs blessés ici ! Envoyez les secours.
 C	I have to go.	Je dois y aller.
 C	214, we're about done.	214, on est presque terminés.
 C	Give me some fucking cover!	Donne-moi une couverture !
@@ -7370,7 +7370,7 @@ C	They got through, but suspect vehicle is pretty messed up!	Ils ont réussi, ma
 C	Whoa! Whoa! Drop the gun! Drop that fucking gun!	Jette le pistolet, la putain de pistolet !
 C	Would've given you a warning, but you got an attitude that only a ticket can fix.	Je t'aurais prévenu, mais tu as une attitude que seul un billet peut corriger.
 C	Catching feels and catching prey; that's what hunting is all about!	Prendre des sensations et prendre des proies, c'est tout ce que la chasse est !
-C	Dispatch, we have wounded on scene, need EMS right now!	Dispatch, nous avons des blessés sur place, nous avons besoin de EMS maintenant !
+C	Dispatch, we have wounded on scene, need EMS right now!	Dispatch, nous avons des blessés sur place, nous avons besoin des secours maintenant !
 C	Yo! Yo!	Je suis là.
 C	Shit! Shit! Shit!	C'est une merde !
 C	NOOSE'll get in there, we just need to wait.	NOOSE arrivera là-dedans, on doit juste attendre.
@@ -9830,7 +9830,7 @@ C	846, I have multiple persons down, I need rescue.	846, j'ai plusieurs personne
 C	Motherfucker, whatever you took, don't take that shit no more. You tweakin'...	Enfoiré, peu importe ce que tu as pris, ne prends plus cette merde. Vous peaufinez...
 C	214, I'm here. Eyes on subject.	Je suis là, les yeux sur le sujet.
 C	Ay, bitch, don't fuck with my shit!	Ne me fais pas chier, espèce de pute !
-C	913, we have multiple wounded on the scene, gonna need EMS down here!	913, nous avons plusieurs blessés sur place, il va falloir un EMS ici !
+C	913, we have multiple wounded on the scene, gonna need EMS down here!	913, nous avons plusieurs blessés sur place, il va falloir des secours ici !
 C	Smart...	C'est très intelligent.
 C	Stop now! I will shoot!	Arrêtez maintenant ! Je vais tirer !
 C	Come over here!	Viens ici !
@@ -10163,6 +10163,71 @@ C	615, I got a person here refusing to cooperate.	615, j'ai une personne ici qui
 C	846, subject has taken an armored vehicle.	846, le sujet a pris un véhicule blindé.
 C	Alright, I need some volunteers, who's on parade duty with me?	J'ai besoin de volontaires, qui sont en défilé avec moi ?
 C	There, there, take 'em!	Ça, là, prends-les !
+R	\b(?:an?\s+)?black\s+(classic\s+sports\s+car|electric\s+motorcycle|riding\s+lawnmower|cocktail\s+dress|hospital\s+gown|bondage\s+suit|biker\s+jacket|denim\s+jacket|pencil\s+skirt|baseball\s+cap|baseball\s+hat|flight\s+suit|dress\s+shirt|sports\s+bike|scuba\s+suit|mini\s+dress|wrap\s+dress|sports\s+car|muscle\s+car|convertible|super\s+car|dirt\s+bike|golf\s+cart|tow\s+truck|flightsuit|mini-dress|army\s+cap|race\s+car|motorcycle|nightgown|hatchback|kit\s+car|motorbike|superbike|lawnmower|powerboat|speedboat|jumpsuit|overalls|sundress|hypercar|jacket|scrubs|fleece|digger|shirt|tunic|dress|skirt|visor|sedan|tie|cap|van)\b	$1 noire
+R	\b(?:an?\s+)?white\s+(classic\s+sports\s+car|electric\s+motorcycle|riding\s+lawnmower|cocktail\s+dress|hospital\s+gown|bondage\s+suit|biker\s+jacket|denim\s+jacket|pencil\s+skirt|baseball\s+cap|baseball\s+hat|flight\s+suit|dress\s+shirt|sports\s+bike|scuba\s+suit|mini\s+dress|wrap\s+dress|sports\s+car|muscle\s+car|convertible|super\s+car|dirt\s+bike|golf\s+cart|tow\s+truck|flightsuit|mini-dress|army\s+cap|race\s+car|motorcycle|nightgown|hatchback|kit\s+car|motorbike|superbike|lawnmower|powerboat|speedboat|jumpsuit|overalls|sundress|hypercar|jacket|scrubs|fleece|digger|shirt|tunic|dress|skirt|visor|sedan|tie|cap|van)\b	$1 blanche
+R	\b(?:an?\s+)?green\s+(classic\s+sports\s+car|electric\s+motorcycle|riding\s+lawnmower|cocktail\s+dress|hospital\s+gown|bondage\s+suit|biker\s+jacket|denim\s+jacket|pencil\s+skirt|baseball\s+cap|baseball\s+hat|flight\s+suit|dress\s+shirt|sports\s+bike|scuba\s+suit|mini\s+dress|wrap\s+dress|sports\s+car|muscle\s+car|convertible|super\s+car|dirt\s+bike|golf\s+cart|tow\s+truck|flightsuit|mini-dress|army\s+cap|race\s+car|motorcycle|nightgown|hatchback|kit\s+car|motorbike|superbike|lawnmower|powerboat|speedboat|jumpsuit|overalls|sundress|hypercar|jacket|scrubs|fleece|digger|shirt|tunic|dress|skirt|visor|sedan|tie|cap|van)\b	$1 verte
+R	\b(?:an?\s+)?purple\s+(classic\s+sports\s+car|electric\s+motorcycle|riding\s+lawnmower|cocktail\s+dress|hospital\s+gown|bondage\s+suit|biker\s+jacket|denim\s+jacket|pencil\s+skirt|baseball\s+cap|baseball\s+hat|flight\s+suit|dress\s+shirt|sports\s+bike|scuba\s+suit|mini\s+dress|wrap\s+dress|sports\s+car|muscle\s+car|convertible|super\s+car|dirt\s+bike|golf\s+cart|tow\s+truck|flightsuit|mini-dress|army\s+cap|race\s+car|motorcycle|nightgown|hatchback|kit\s+car|motorbike|superbike|lawnmower|powerboat|speedboat|jumpsuit|overalls|sundress|hypercar|jacket|scrubs|fleece|digger|shirt|tunic|dress|skirt|visor|sedan|tie|cap|van)\b	$1 violette
+R	\b(?:an?\s+)?blue\s+(classic\s+sports\s+car|electric\s+motorcycle|riding\s+lawnmower|cocktail\s+dress|hospital\s+gown|bondage\s+suit|biker\s+jacket|denim\s+jacket|pencil\s+skirt|baseball\s+cap|baseball\s+hat|flight\s+suit|dress\s+shirt|sports\s+bike|scuba\s+suit|mini\s+dress|wrap\s+dress|sports\s+car|muscle\s+car|convertible|super\s+car|dirt\s+bike|golf\s+cart|tow\s+truck|flightsuit|mini-dress|army\s+cap|race\s+car|motorcycle|nightgown|hatchback|kit\s+car|motorbike|superbike|lawnmower|powerboat|speedboat|jumpsuit|overalls|sundress|hypercar|jacket|scrubs|fleece|digger|shirt|tunic|dress|skirt|visor|sedan|tie|cap|van)\b	$1 bleue
+R	\b(?:an?\s+)?gray\s+(classic\s+sports\s+car|electric\s+motorcycle|riding\s+lawnmower|cocktail\s+dress|hospital\s+gown|bondage\s+suit|biker\s+jacket|denim\s+jacket|pencil\s+skirt|baseball\s+cap|baseball\s+hat|flight\s+suit|dress\s+shirt|sports\s+bike|scuba\s+suit|mini\s+dress|wrap\s+dress|sports\s+car|muscle\s+car|convertible|super\s+car|dirt\s+bike|golf\s+cart|tow\s+truck|flightsuit|mini-dress|army\s+cap|race\s+car|motorcycle|nightgown|hatchback|kit\s+car|motorbike|superbike|lawnmower|powerboat|speedboat|jumpsuit|overalls|sundress|hypercar|jacket|scrubs|fleece|digger|shirt|tunic|dress|skirt|visor|sedan|tie|cap|van)\b	$1 grise
+R	\b(?:an?\s+)?grey\s+(classic\s+sports\s+car|electric\s+motorcycle|riding\s+lawnmower|cocktail\s+dress|hospital\s+gown|bondage\s+suit|biker\s+jacket|denim\s+jacket|pencil\s+skirt|baseball\s+cap|baseball\s+hat|flight\s+suit|dress\s+shirt|sports\s+bike|scuba\s+suit|mini\s+dress|wrap\s+dress|sports\s+car|muscle\s+car|convertible|super\s+car|dirt\s+bike|golf\s+cart|tow\s+truck|flightsuit|mini-dress|army\s+cap|race\s+car|motorcycle|nightgown|hatchback|kit\s+car|motorbike|superbike|lawnmower|powerboat|speedboat|jumpsuit|overalls|sundress|hypercar|jacket|scrubs|fleece|digger|shirt|tunic|dress|skirt|visor|sedan|tie|cap|van)\b	$1 grise
+R	\b(?:an?\s+)?silver\s+(classic\s+sports\s+car|electric\s+motorcycle|riding\s+lawnmower|cocktail\s+dress|hospital\s+gown|bondage\s+suit|biker\s+jacket|denim\s+jacket|pencil\s+skirt|baseball\s+cap|baseball\s+hat|flight\s+suit|dress\s+shirt|sports\s+bike|scuba\s+suit|mini\s+dress|wrap\s+dress|sports\s+car|muscle\s+car|convertible|super\s+car|dirt\s+bike|golf\s+cart|tow\s+truck|flightsuit|mini-dress|army\s+cap|race\s+car|motorcycle|nightgown|hatchback|kit\s+car|motorbike|superbike|lawnmower|powerboat|speedboat|jumpsuit|overalls|sundress|hypercar|jacket|scrubs|fleece|digger|shirt|tunic|dress|skirt|visor|sedan|tie|cap|van)\b	$1 argentée
+R	\b(?:an?\s+)?black\s+(sunglasses|glasses)\b	$1 noires
+R	\b(?:an?\s+)?white\s+(sunglasses|glasses)\b	$1 blanches
+R	\b(?:an?\s+)?green\s+(sunglasses|glasses)\b	$1 vertes
+R	\b(?:an?\s+)?purple\s+(sunglasses|glasses)\b	$1 violettes
+R	\b(?:an?\s+)?blue\s+(sunglasses|glasses)\b	$1 bleues
+R	\b(?:an?\s+)?gray\s+(sunglasses|glasses)\b	$1 grises
+R	\b(?:an?\s+)?grey\s+(sunglasses|glasses)\b	$1 grises
+R	\b(?:an?\s+)?silver\s+(sunglasses|glasses)\b	$1 argentées
+R	\b(?:an?\s+)?black\s+(underwear|jewelry|tights)\b	$1 noirs
+R	\b(?:an?\s+)?white\s+(underwear|jewelry|tights)\b	$1 blancs
+R	\b(?:an?\s+)?green\s+(underwear|jewelry|tights)\b	$1 verts
+R	\b(?:an?\s+)?purple\s+(underwear|jewelry|tights)\b	$1 violets
+R	\b(?:an?\s+)?blue\s+(underwear|jewelry|tights)\b	$1 bleus
+R	\b(?:an?\s+)?gray\s+(underwear|jewelry|tights)\b	$1 gris
+R	\b(?:an?\s+)?grey\s+(underwear|jewelry|tights)\b	$1 gris
+R	\b(?:an?\s+)?silver\s+(underwear|jewelry|tights)\b	$1 argentés
+R	\b(?:an?\s+)?(brightly\s+colored|bright\s+orange|bright\s+yellow|light\s+colored|bright\s+green|heather\s+gray|heather\s+grey|light\s+silver|dark\s+colored|dark\s+orange|bright\s+blue|dark\s+purple|bright\s+pink|dark\s+silver|multi-colored|bleach\s+wash|bright\s+red|dark\s+green|light\s+blue|dark\s+brown|light\s+gray|light\s+grey|multicolored|stone\s+wash|dark\s+blue|dark\s+gray|dark\s+grey|acid\s+wash|dark\s+red|multicolor|distressed|patterned|tactical|bleached|graphic|striped|branded|vintage|orange|yellow|purple|silver|blonde|green|brown|black|white|beige|khaki|denim|blue|pink|gray|grey|gold|red)\s+(high\s+visibility\s+vest|classic\s+sports\s+car|electric\s+motorcycle|personal\s+watercraft|ice\s+cream\s+truck|firefighter\s+coat|mobility\s+scooter|riding\s+lawnmower|swimming\s+shorts|masquerade\s+mask|tractor\s+trailer|offroad\s+vehicle|cocktail\s+dress|delivery\s+truck|luxury\s+vehicle|tactical\s+vest|bomber\s+jacket|sports\s+jersey|hospital\s+gown|surgical\s+mask|face\s+covering|station\s+wagon|garbage\s+truck|armored\s+truck|monster\s+truck|fishing\s+vest|bondage\s+suit|board\s+shorts|cargo\s+shorts|track\s+shorts|biker\s+jacket|denim\s+jacket|pencil\s+skirt|baseball\s+cap|baseball\s+hat|campaign\s+hat|novelty\s+mask|four\s+wheeler|hi-vis\s+vest|life\s+jacket|flight\s+suit|swim\s+shorts|trench\s+coat|dress\s+pants|cargo\s+pants|sweat\s+pants|dress\s+shirt|novelty\s+hat|diving\s+mask|sports\s+bike|tractor\s+cab|crop\s+duster|biker\s+vest|hivis\s+vest|pajama\s+top|pajama\s+cap|scuba\s+suit|mini\s+dress|wrap\s+dress|bucket\s+hat|cowboy\s+hat|pirate\s+hat|shower\s+cap|camper\s+van|sports\s+car|muscle\s+car|dump\s+truck|fire\s+truck|life\s+vest|rain\s+coat|crew\s+neck|convertible|super\s+car|dirt\s+bike|golf\s+cart|box\s+truck|tow\s+truck|crop\s+top|tank\s+top|flightsuit|trenchcoat|sweatpants|sweatshirt|mini-dress|boat\s+hat|army\s+cap|respirator|sunglasses|race\s+car|motorcycle|superyacht|underwear|crew-neck|nightgown|parachute|hatchback|kit\s+car|motorbike|superbike|lawnmower|big\s+rig|bulldozer|powerboat|speedboat|jumpsuit|bodysuit|g-string|raincoat|leggings|overalls|cardigan|crewneck|sundress|swimsuit|headband|headgear|backpack|hypercar|forklift|sailboat|tanktop|pajamas|gstring|joggers|t-shirt|sweater|uniform|costume|bandana|glasses|jewelry|minivan|bicycle|scooter|airboat|chopper|bikini|pajama|romper|shorts|boxers|briefs|jacket|blazer|chinos|khakis|tights|scrubs|tshirt|hoodie|fleece|blouse|corset|beanie|fedora|tophat|pickup|digger|hearse|thong|pants|jeans|shirt|tunic|dress|skirt|shawl|visor|sedan|coupe|trike|truck|coach|yacht|vest|suit|coat|polo|robe|mask|semi|tank|boat|top|bra|tie|hat|cap|bag|van|bmx|atv|pwc|jet|suv|rv)\b	$2 $1
+R	\b(athletic|muscular|young|heavyset|heavy-set|slender|elderly|middle[- ]aged|(?:bigger|heavy|large|small|slim|thin|medium|average)\s+build),\s+((?:(?:mixed\s+ethnicity|caucasian|hispanic|latino|latina|asian|black|white)\s+)?(?:fe)?male)\b	$2, $1
+RS	\bon\s+(?=[A-Z][a-z]+\s+Key\b)	à 
+R	\ban?\s+caucasian\s+male\b	un homme blanc
+R	\bcaucasian\s+male\b	homme blanc
+R	\ban?\s+asian\s+male\b	un homme asiatique
+R	\basian\s+male\b	homme asiatique
+R	\ban?\s+black\s+male\b	un homme noir
+R	\bblack\s+male\b	homme noir
+R	\ban?\s+white\s+male\b	un homme blanc
+R	\bwhite\s+male\b	homme blanc
+R	\ban?\s+hispanic\s+male\b	un homme hispanique
+R	\bhispanic\s+male\b	homme hispanique
+R	\ban?\s+latino\s+male\b	un homme latino
+R	\blatino\s+male\b	homme latino
+R	\ban?\s+latina\s+male\b	un homme latino
+R	\blatina\s+male\b	homme latino
+R	\ban?\s+mixed\s+ethnicity\s+male\b	un homme métis
+R	\bmixed\s+ethnicity\s+male\b	homme métis
+R	\ban?\s+male\b	un homme
+R	\bmale\b	homme
+R	\ban?\s+caucasian\s+female\b	une femme blanche
+R	\bcaucasian\s+female\b	femme blanche
+R	\ban?\s+asian\s+female\b	une femme asiatique
+R	\basian\s+female\b	femme asiatique
+R	\ban?\s+black\s+female\b	une femme noire
+R	\bblack\s+female\b	femme noire
+R	\ban?\s+white\s+female\b	une femme blanche
+R	\bwhite\s+female\b	femme blanche
+R	\ban?\s+hispanic\s+female\b	une femme hispanique
+R	\bhispanic\s+female\b	femme hispanique
+R	\ban?\s+latino\s+female\b	une femme latina
+R	\blatino\s+female\b	femme latina
+R	\ban?\s+latina\s+female\b	une femme latina
+R	\blatina\s+female\b	femme latina
+R	\ban?\s+mixed\s+ethnicity\s+female\b	une femme métisse
+R	\bmixed\s+ethnicity\s+female\b	femme métisse
+R	\ban?\s+female\b	une femme
+R	\bfemale\b	femme
+R	\ban?\s+(high\s+visibility\s+vest|personal\s+watercraft|aircraft\s+hijacking|ice\s+cream\s+truck|grenade\s+launcher|firefighter\s+coat|mobility\s+scooter|reckless\s+driver|sub-machine\s+gun|swimming\s+shorts|masquerade\s+mask|tractor\s+trailer|offroad\s+vehicle|stolen\s+vehicle|delivery\s+truck|luxury\s+vehicle|armed\s+robbery|major\s+robbery|vehicle\s+theft|hit\s+and\s+run|assault\s+rifle|tactical\s+vest|bomber\s+jacket|sports\s+jersey|surgical\s+mask|face\s+covering|station\s+wagon|garbage\s+truck|armored\s+truck|monster\s+truck|bank\s+robbery|vehicle\s+fire|drunk\s+driver|blunt\s+object|sniper\s+rifle|fishing\s+vest|board\s+shorts|cargo\s+shorts|track\s+shorts|campaign\s+hat|novelty\s+mask|four\s+wheeler|car\s+jacking|grand\s+theft|hi-vis\s+vest|life\s+jacket|swim\s+shorts|trench\s+coat|dress\s+pants|cargo\s+pants|sweat\s+pants|novelty\s+hat|diving\s+mask|tractor\s+cab|crop\s+duster|biker\s+vest|hivis\s+vest|pajama\s+top|pajama\s+cap|bucket\s+hat|cowboy\s+hat|pirate\s+hat|shower\s+cap|camper\s+van|dump\s+truck|fire\s+truck|disturbance|golf\s+club|life\s+vest|rain\s+coat|crew\s+neck|box\s+truck|carjacking|kidnapping|crop\s+top|tank\s+top|trenchcoat|sweatpants|sweatshirt|boat\s+hat|respirator|superyacht|hijacking|vandalism|crew-neck|parachute|big\s+rig|bulldozer|burglary|homicide|fugitive|bodysuit|g-string|raincoat|leggings|cardigan|crewneck|swimsuit|headband|headgear|backpack|forklift|sailboat|robbery|looting|crowbar|shotgun|handgun|tanktop|pajamas|gstring|joggers|t-shirt|sweater|uniform|costume|bandana|minivan|bicycle|scooter|airboat|chopper|hammer|mallet|pistol|bikini|pajama|romper|shorts|boxers|briefs|blazer|chinos|khakis|tshirt|hoodie|blouse|corset|beanie|fedora|tophat|pickup|hearse|theft|arson|knife|phone|thong|pants|jeans|shawl|coupe|trike|truck|coach|yacht|pipe|vest|suit|coat|polo|robe|mask|semi|tank|boat|top|bra|hat|bag|bmx|atv|pwc|jet|suv|rv)\b	un $1
+R	\ban?\s+(property\s+destruction|classic\s+sports\s+car|vehicle\s+destruction|heavy\s+machine\s+gun|electric\s+motorcycle|reckless\s+driving|riding\s+lawnmower|unarmed\s+assault|cocktail\s+dress|armed\s+assault|drunk\s+driving|hospital\s+gown|silent\s+alarm|bondage\s+suit|biker\s+jacket|denim\s+jacket|pencil\s+skirt|baseball\s+cap|baseball\s+hat|machine\s+gun|flight\s+suit|dress\s+shirt|sports\s+bike|sledgehammer|scuba\s+suit|mini\s+dress|wrap\s+dress|sports\s+car|muscle\s+car|trespassing|convertible|super\s+car|dirt\s+bike|golf\s+cart|tow\s+truck|pool\s+cue|flightsuit|mini-dress|army\s+cap|race\s+car|motorcycle|explosion|cigarette|nightgown|hatchback|kit\s+car|motorbike|superbike|lawnmower|powerboat|speedboat|shooting|jumpsuit|overalls|sundress|hypercar|assault|firearm|shovel|wrench|bottle|jacket|scrubs|fleece|digger|fight|shirt|tunic|dress|skirt|visor|sedan|bat|tie|cap|van)\b	une $1
 R	\ba\s+lot\s+of\b	beaucoup de
 R	\bblood\s+all\s+over\s+him\b	Il y a du sang partout.
 R	\bblood\s+all\s+over\b	Il y a du sang partout.
@@ -10188,21 +10253,21 @@ R	\bare\s+nearby\b	Ils sont proches
 R	\bnearby\s+officers?\b	officiers proches
 RS	\b([A-Z][A-Za-z]+)\s+Island\s+Bridge\b	Le pont $1 Island
 RS	\b([A-Z][A-Za-z]+)\s+Bridge\b	Le pont $1
-RS	\bNorth\s+([A-Z][A-Za-z']+)\s+Key\b	Cayo $1 du nord
-RS	\b((?!(?:Use|Clone|Master|Spare|House|Car|Hex|Basement|Bond|Key|Hotel|Room|Ignition|Find|Take|Grab|Get|The|A|An|This|That|Your|My|His|Her|Their|North)\b)[A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)\s+Key\b	Le casque $1
+RS	\bNorth\s+([A-Z][A-Za-z']+)\s+Key\b	North $1 Key
+RS	\b((?!(?:Use|Clone|Master|Spare|House|Car|Hex|Basement|Bond|Key|Hotel|Room|Ignition|Find|Take|Grab|Get|The|A|An|This|That|Your|My|His|Her|Their|North)\b)[A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)\s+Key\b	$1 Key
 R	\bserious\s+incident\b	grave incident
 R	\bserious\b	sérieux
 R	\bright\s+lane\b	ligne droite
 R	\bleft\s+lane\b	ligne gauche
 R	\bSWAT\s+team\b	équipe SWAT
-RS	\bEMS\b	services d'urgence EMS
+RS	\bEMS\b	secours
 R	\bsending\b	En envoyant
 R	\bis\s+on\s+fire\b	Il est en feu.
 R	\bare\s+on\s+fire\b	Ils sont en feu.
 R	\b(?:was|were)\s+on\s+fire\b	Il était en feu.
 R	\bon\s+fire\b	dans les flammes
 RS	\b([A-Z][A-Za-z]+(?:\s+[A-Z][A-Za-z]+)*)\s+Police\s+headquarters\b	quartier de police de $1
-RS	\bPolice\s+headquarters\b	quartier de police
+RS	\bPolice\s+headquarters\b	quartier général de la police
 R	\bheadquarters\b	quartier
 R	\bthe\s+suspect's\s+(?:vehicle|car|truck)\b	le véhicule du suspect
 R	\bsuspect's\s+(?:vehicle|car|truck)\b	le véhicule du suspect
@@ -10210,8 +10275,8 @@ R	\bthe\s+subject's\s+(?:vehicle|car|truck)\b	le véhicule du sujet
 R	\bsubject's\s+(?:vehicle|car|truck)\b	le véhicule du sujet
 RS	\ba\s+problem\b	Un problème
 RS	\ban\s+problem\b	Un problème
-RS	\ban\b	Un
-RS	\bAn\b	Une
+RS	\ban\b(?!é|è|ê|ë|à|â|î|ï|ô|œ|û|ù|ç)	Un
+RS	\bAn\b(?!é|è|ê|ë|à|â|î|ï|ô|œ|û|ù|ç)	Une
 R	\bdon't\s+fuckin'\s+move\b	Ne bougez pas
 R	\bthink\s+i'm\s+hit\b	Je pense qu'on m'a donné
 R	\bi'm\s+fucking\s+hit\b	Ils m'ont donné
@@ -10240,7 +10305,7 @@ R	\bK-?9\s+teams?\b	équipement canin
 R	\bK-?9s\b	Unités canines
 R	\b(?:a|an)\s+K-?9\b	une unité canine
 R	\bthe\s+K-?9\b	l'unité canine
-R	\bK-?9\b	Unité canine
+R	\bK-?9\b	K9
 R	\bhas\s+a\s+suspect\b	Il a un suspect.
 R	\bmatches\s+the\s+suspects\b	Il est d'accord avec les suspects.
 R	\bmatches\b	Il est le même.
@@ -10302,7 +10367,7 @@ R	\bfuck\b	Je suis un peu dégoûté.
 R	\bshit\b	Je suis un peu dégoûté.
 R	\basshole\b	Je suis un idiot
 R	\bassholes\b	Vous êtes des idiots
-R	\bchrist\b	Je suis le Christ.
+RS	\bchrist\b	Je suis le Christ.
 R	\bjesus\b	Jésus !
 R	\bhell\b	Je suis désolé.
 R	\bdang\b	Je suis désolé.
@@ -10322,7 +10387,7 @@ R	\bthanks\b	Merci
 R	\bum\b	Je suis là.
 R	\buh\b	Je suis là.
 R	\bhmm\b	Je suis là.
-R	\bman\b	homme
+R	\bman\b(?!é|è|ê|ë|à|â|î|ï|ô|œ|û|ù|ç)	homme
 R	\bi'm\s+hit\b	Ils m'ont donné
 R	\bi'm\s+shot\b	Ils m'ont tiré dessus.
 R	\bi\s+got\s+hit\b	Ils m'ont donné
@@ -10529,11 +10594,11 @@ R	\bpull\s+(?:him|her|it|them)\s+over\b	Arrêtez !
 R	\bis\s+set\b	Il est en train de se mettre
 R	\btry\s+to\b	essayer
 R	\btry\b	essayer
-R	\bconfirm(?:\s+(?:sighting|in|repeat|dispatch))?\b	confirment
+R	\bconfirm(?:\s+(?:sighting|in|repeat|dispatch))?\b(?!é|è|ê|ë|à|â|î|ï|ô|œ|û|ù|ç)	confirment
 R	\bmoving\s+in\b	Je m'approche
 R	\bmoving\s+to\b	s'approchant de
 R	\bmoving\b	s'approchant
-R	\bstation\b	poste de police
+R	\bstation\b	station
 R	\brepeat\b	répétent
 R	\bsend\s+all\s+available\s+units\b	envoyer toutes les unités disponibles
 R	\bsighted\b	détecté
@@ -10562,7 +10627,7 @@ R	\bnothing\b	Rien de tout ça
 R	\beverything\b	Tout
 R	\banyone\b	Personne
 R	\bnowhere\b	nulle part
-R	\beast\b	Ce
+RS	\beast\b	Ce
 R	\beast\s+directions?\b	adresses
 R	\ball\s+right\b	Bien
 R	\ball\s+right\?	Je vous en prie.
@@ -10597,7 +10662,7 @@ R	\bcarved\b	à la main
 R	\bface\b	Je suis un homme
 R	\bspanish\b	espagnol
 R	\bproblem\b	problème
-R	\bcats?\b	chat
+R	\bcats?\b(?!é|è|ê|ë|à|â|î|ï|ô|œ|û|ù|ç)	chat
 R	\bfunny\b	C'est drôle
 R	\bhaha\b	Ça va
 R	\blater\b	plus tard
@@ -10612,7 +10677,7 @@ R	\bthing\b	quoi
 R	\bwhen's\b	quand est
 R	\bmore\s+officers\b	plus d'officiers
 R	\bofficers\b	officiers
-R	\btheft\b	Le vol
+R	\btheft\b	vol
 R	\bsigns\s+of\b	Signes de
 R	\barmed\b	à main armée
 R	\bhostages\b	Les otages
@@ -10653,13 +10718,13 @@ R	\bbullshit\b	Je suis un peu dégoûté.
 R	\bfuckers\b	Vous êtes des idiots
 R	\bnut\b	noix de coco
 R	\bbreak\s+a\s+leg\b	rompre une jambe
-R	\barm\b	bras
+R	\barm\b(?!é|è|ê|ë|à|â|î|ï|ô|œ|û|ù|ç)	bras
 R	\bmug\s+shot\b	photo de la police
 R	\bshow\b	montrer
 R	\bremember\s+to\b	Vous souvenez-vous ?
 R	\bremember\b	Vous souvenez-vous ?
 R	\btalkin'?\b	parlant
-R	\blittle\b	petit
+RS	\blittle\b	petit
 R	\bwound\s+up\b	modifié
 R	\bcm\s+down\b	Vous calmez-vous ?
 R	\bcalm\s+down\b	Vous calmez !
@@ -10685,7 +10750,7 @@ R	\baround\b	autour
 R	\bon\s+scene\b	au lieu
 R	\bscene\b	Scène
 R	\bcops\b	Les policiers
-R	\bpolice\b	La police
+RS	\bpolice\b	police
 R	\bcall\s+the\s+police\b	Appelez la police
 R	\bhello\b	Je vous salue
 R	\bcovered\s+in\b	couvert de
@@ -10696,17 +10761,17 @@ R	\bchasing\b	en poursuivant
 R	\bon\s+foot\b	à pied
 R	\bdamaged\b	endommagé
 R	\bgood\s+hit\b	bon impact
-R	\btires\b	pneus
-R	\btire\b	pneus
+RS	\btires\b	pneus
+R	\btire\b	tire
 R	\bfront\b	avant
 R	\bback\s+tires\b	roues arrière
 R	\bmanage\s+to\b	réaliser
 R	\bguys\b	Les gars
 R	\bcaused\b	causé
-R	\btrouble\b	problèmes
+R	\btrouble\b	trouble
 R	\btoday\b	Aujourd'hui
 R	\bhow\s+about\s+you\b	- Et vous ?
-R	\bnoose\b	neose
+R	\bnoose\b	NOOSE
 R	\bget\s+in\s+there\b	Allez dans le coin.
 R	\bneed\s+to\s+wait\b	Ils ont besoin d'attendre
 R	\bwait\s+for\b	attendre
@@ -10727,7 +10792,7 @@ R	\blike\b	comme
 R	\blook\s+at\b	Regardez
 R	\bdown\s+here\b	Par ici
 R	\bhere\b	Je suis ici
-R	\bthere\b	Il y a une
+R	\bthere\b	il y a
 R	\bnow\b	maintenant
 R	\bsoon\b	bientôt
 R	\bcuffs\b	femmes
@@ -10742,7 +10807,7 @@ R	\bjust\s+drop\s+it\b	Laissez-le juste
 R	\bdrop\s+it\b	Laissez-le aller
 R	\bdrop\b	tirer
 R	\bwhat\s+now\b	Que faire maintenant
-R	\bgo\b	aller
+R	\bgo\b(?!é|è|ê|ë|à|â|î|ï|ô|œ|û|ù|ç)	aller
 R	\bliterally\b	littéralement
 R	\bdumpster\b	contenant
 R	\bfire\b	feu
@@ -10754,7 +10819,7 @@ R	\bcan't\s+be\b	Il ne peut pas être
 R	\bright\b	à droite
 R	\benjoy\b	jouir
 R	\bswinging\b	balançant
-R	\bpoint\b	à la pointe
+R	\bpoint\b	point
 R	\bstop\s+running\b	Arrêtez de courir
 R	\bstop\b	Arrêtez
 R	\bable\b	capable
@@ -10782,9 +10847,9 @@ R	\bspoken\b	parlé
 R	\bclosing\b	en fermant
 R	\bcut\b	couper
 R	\bbridge\b	pont
-R	\brusty\b	oxydé
+RS	\brusty\b	oxydé
 R	\banchor\b	à l'ancrage
-R	\bkey\b	clé
+RS	\bkey\b	clé
 R	\bsigned\s+up\b	à la main
 R	\btoo\s+bad\b	Une peine
 R	\banyway\b	En tout cas
@@ -10792,7 +10857,7 @@ R	\blandlord\b	maison
 R	\bsquatters\b	occupants
 R	\bsquatter\b	occupant
 R	\bswap\b	changer
-R	\bassistance\b	aide
+R	\bassistance\b	assistance
 R	\bneed\s+to\s+call\b	il faut appeler
 R	\bcall\b	appeler
 R	\bdeveloping\b	se développant
@@ -10800,7 +10865,7 @@ R	\bcross\s+town\b	Il traverse le village
 R	\bthinking\b	Je pense
 R	\bthought\s+i'd\b	Je pensais que
 R	\bdid\b	Il a fait
-R	\bbut\b	Mais
+R	(^|\s)but\b	$1mais
 R	\bwithout\b	sans
 R	\bpay\s+me\b	Je me suis payé
 R	\bsnakes\b	serpents
@@ -10838,8 +10903,8 @@ R	\bpiss\w*\s+off\b	être en colère
 R	\baccidentally\b	accidentellement
 R	\brun\s+over\b	à rouler
 R	\bdumb\b	Je suis bête
-R	\bhit\s+(?:and|y)\s+run\b	atrocité avec fuite
-R	\bhit[- ]and[- ]run\b	atrocité avec fuite
+R	\bhit\s+(?:and|y)\s+run\b	délit de fuite
+R	\bhit[- ]and[- ]run\b	délit de fuite
 R	\bhit\s+you\b	Ils t'atteignent
 R	\bhit\s+(?:him|her|them|it)\b	atteindre
 R	\bhit\b	l'impact
@@ -10859,9 +10924,9 @@ R	\bquits\b	démission
 R	\bdies\b	Il meurt
 R	\bweek\b	semaine
 R	\bstomp\b	Ils piétinent
-R	\bforce\b	obliger
+R	\bforce\b	force
 R	\bwe\s+find\b	Nous avons trouvé
-R	\bin\s+(?:their|his|her|the)\s+(?:late\s+)?teens\b	l'adolescent
+R	\bin\s+(?:their|his|her|the)\s+(?:late\s+)?teens\b	adolescent
 R	\bin\s+(?:their|his|her|the)\s+20s\b	d'environ 20 ans
 R	\bin\s+(?:their|his|her|the)\s+30s\b	d'environ 30 ans
 R	\bin\s+(?:their|his|her|the)\s+40s\b	d'environ 40 ans
@@ -10914,7 +10979,7 @@ R	\bEl\s+sospechoso\s+pronoun\s+is\b	le pronom du suspect est
 R	\bEl\s+sospechoso\s+pronoun\s+was\b	Le prénom du suspect était
 R	\bEl\s+sospechoso\s+pronoun\s+has\b	le pronom du suspect a
 R	\bEl\s+sospechoso\s+pronoun\b	le prénom du suspect
-R	\bhospital\s+gown\b	manteau d'hôpital
+R	\bhospital\s+gown\b	blouse d'hôpital
 R	^\s*(?:the\s+)?suspect\s+fled\s+in\b	Le suspect s'est enfui en
 R	^\s*(?:the\s+)?suspect\s+fled\s+on\s+foot\b	Le suspect s'est enfui à pied.
 R	^\s*(?:the\s+)?suspect\s+fled\b	Le suspect s'est enfui.
@@ -11071,11 +11136,11 @@ R	\b(?:in|en)\s+North\s+([A-Z][A-Za-z-]+)\s+County\b	dans le nord du comté de $
 R	\b(?:in|en)\s+South\s+([A-Z][A-Za-z-]+)\s+County\b	dans le sud du comté de $1
 R	\b(?:in|en)\s+East\s+([A-Z][A-Za-z-]+)\s+County\b	dans l'est du comté de $1
 R	\b(?:in|en)\s+West\s+([A-Z][A-Za-z-]+)\s+County\b	dans l'ouest du comté de $1
-R	^\s*Copy,\s*	Copié,
-R	^\s*Copy\s+(?=\d)	Copié
-R	^\s*Copy\s*$	Copié
-R	^\s*Copy\s+	Copié
-R	\bCopy\b	Copié
+R	^\s*Copy,\s*	Bien reçu, 
+R	^\s*Copy\s+(?=\d)	Reçu 
+R	^\s*Copy\s*$	Bien reçu
+R	^\s*Copy\s+	Reçu 
+R	\bCopy\b	Reçu
 R	\bRoger\b	Résumé
 R	\bAcknowledged\b	Je comprends
 R	\bUnderstood\b	Je comprends
@@ -11084,12 +11149,12 @@ R	\bAffirmative\b	Affichage
 R	\bHostile\b	Hostile
 R	\bPossibly\b	Peut-être
 R	\bLikely\b	Je pense que c'est vrai.
-R	\bPossible\b	Possible
+R	\bPossible\b	possible
 R	\bShops\b	Les magasins
 R	\bUnits\b	Unités
-R	\bUpdate,\s*	Mise à jour,
-R	\bConfirmed,\s*	Confirmé,
-R	\bConfirming,\s*	Confirmant que
+R	\bUpdate,\s*	Mise à jour, 
+R	\bConfirmed,\s*	Confirmé, 
+R	\bConfirming,\s*	Confirmant que 
 R	\bDispatching\b	Envoyer
 R	\bSay again\b	Répétez
 R	\bA caller just reported gunfire\b	Un appelant vient de signaler des coups de feu.
@@ -11097,10 +11162,10 @@ R	\bA call came in from\b	Il est arrivé un appel de
 R	\bA caller\b	Un appel
 R	\bRadio to\b	La radio a
 R	\bAll eyes on\b	Attention à tous
-R	\bReminder to all units,\s*	Remémorateur à toutes les unités,
-R	\bReminder,\s*	Le mémorial,
+R	\bReminder to all units,\s*	Rappel à toutes les unités, 
+R	\bReminder,\s*	Rappel, 
 R	\bI hear you\b	Je t'écoute
-R	\bOk\s+	- Ça va.
+R	\bOk\s+	D'accord, 
 R	\bStand down\b	Retirez-vous
 R	\bUnknown\b	Un inconnu
 R	\bCannot locate\b	Il ne peut pas être localisé.
@@ -11126,7 +11191,7 @@ R	\b(?:he|she)\s+is\s+(?:wearing|carrying)\s+an?\b	Elle porte
 R	\bthey\s+are\s+(?:wearing|carrying)\s+an?\b	Ils le portent.
 R	\b(?:he|she)\s+is\s+(?:wearing|carrying)\b	Elle porte
 R	\bthey\s+are\s+(?:wearing|carrying)\b	Ils le portent.
-RS	\bUnit\b	Unité
+RS	\bUnit\b(?!é|è|ê|ë|à|â|î|ï|ô|œ|û|ù|ç)	Unité
 R	\bfemale\s+shot\b	femme blessée par balle
 R	\bmale\s+shot\b	homme blessé par balle
 R	\ban\s+assault\s+on\s+a\s+corpse\s+reported\b	une agression sur un cadavre signalée
@@ -11171,7 +11236,7 @@ R	\bEl sospechoso tiene corto\s+pelo\b	Le suspect a les cheveux courts.
 R	\bEl sospechoso tiene el pelo corto\s*\.	Le suspect a les cheveux courts.
 R	\boff of\s+(\d+)\b	près de la $1
 R	\boff\s+(\d+)\b	près de la $1
-R	\bon\s+(\d+)\b	dans la $1
+R	\bon\s+(\d+)\b	sur la $1
 R	\b([A-Za-z0-9])th\s+St\b	$1th St
 R	\bthe house off\b	la maison près de
 R	\bthe house at the end of\b	la maison à la fin de
@@ -11190,7 +11255,7 @@ R	\bthe Lumber Yard Storage on\b	le magasin de la serrure à
 R	\bthe Train Station in\b	la gare de
 R	\bthe Train Station on\b	la gare de
 R	\bthe Garage between\b	le garage entre
-R	\bbetween\s+([^.,;!?]+?)\s+and\s+	entre $1 et
+R	\bbetween\s+([^.,;!?]+?)\s+and\s+	entre $1 et 
 R	\bnext to\b	à côté de
 R	\bthe corner of\b	le coin de
 R	\bnear the corner of\b	près du coin de
@@ -11199,7 +11264,7 @@ R	\bin area\b	dans la zone
 R	\bat location\b	à l'emplacement
 R	\bin location\b	à l'emplacement
 R	\bnear location\b	près de l'emplacement
-R	\bcentral\b	centrale
+R	\bcentral\b	central
 R	\bthe Abandoned Factory\b	l'usine abandonnée
 R	\bthe Alleyway\b	l'allée
 R	\bthe Beach Shelter\b	le refuge de la plage
@@ -11208,7 +11273,7 @@ R	\bthe Communal Pool Area\b	la zone de la piscine communautaire
 R	\bthe Courtyard Bar\b	le bar de la cour
 R	\bthe Dragon Mural\b	Le mur du dragon
 R	\bthe Forested Area\b	la zone boisée
-R	\bthe Gas Station\b	la station de gaz
+R	\bthe Gas Station\b	la station-service
 R	\bthe Hen Coop Shed\b	la cocotte des poules
 R	\bthe Industrial Area\b	la zone industrielle
 R	\bthe Industrial Dock\b	le quai industriel
@@ -11235,26 +11300,26 @@ RS	\bofficer\s+involved\s+kidnapping\b	Enlèvement avec un officier impliqué
 RS	\bofficer\s+involved\s+shooting\b	fusillade avec un officier impliqué
 RS	\bgrand\s+theft\s+auto\s+suspect\b	suspecté de vol de véhicules
 RS	\ba\s+silent\s+hold\s+up\s+alarm\b	une alarme silencieuse d'assaut
-RS	\ban\s+aircraft\s+hijacking\b	un kidnapping d'avion
-RS	\bproperty\s+destruction\b	destruction de propriété
+RS	\ban\s+aircraft\s+hijacking\b	un détournement d'avion
+RS	\bproperty\s+destruction\b	destruction de biens
 RS	\bsilent\s+hold\s+up\s+alarm\b	Alarme silencieuse d'assaut
 RS	\ba\s+heavy\s+machine\s+gun\b	une mitrailleuse lourde
 RS	\ban\s+additional\s+crime\b	un délit supplémentaire
 RS	\bhit\s+and\s+run\s+suspect\b	Suspect de heurts avec fuite
 RS	\btrespassing\s+suspect\b	suspect de cambriolage
 RS	\bvehicle\s+destruction\b	destruction de véhicule
-RS	\ba\s+grenade\s+launcher\b	une grenade lancée
+RS	\ba\s+grenade\s+launcher\b	un lance-grenades
 RS	\ba\s+six\s+pack\s+of\s+beer\b	Un paquet de six bières
-RS	\baircraft\s+hijacking\b	enlèvement d'avion
+RS	\baircraft\s+hijacking\b	détournement d'avion
 RS	\ban\s+officer\s+assault\b	une agression contre un officier
-RS	\ban\s+unarmed\s+assault\b	une agression sans arme
+RS	\ban\s+unarmed\s+assault\b	une agression à mains nues
 RS	\bcarjacking\s+suspect\b	suspecté de vol de véhicule
 RS	\bkidnapping\s+suspect\b	suspect de détournement
 RS	\bsuspected\s+arsonist\b	présumé incendie
-RS	\ba\s+reckless\s+driver\b	un conducteur réticent
+RS	\ba\s+reckless\s+driver\b	un conducteur dangereux
 RS	\ba\s+security\s+system\b	un système de sécurité
-RS	\ba\s+sub\-machine\s+gun\b	un subfusil
-RS	\bheavy\s+machine\s+gun\b	machine-à-machine à grande capacité
+RS	\ba\s+sub\-machine\s+gun\b	un pistolet-mitrailleur
+RS	\bheavy\s+machine\s+gun\b	mitrailleuse lourde
 RS	\bhijacking\s+suspect\b	suspect de détournement
 RS	\bvandalism\s+suspect\b	suspecté de vandalisme
 RS	\ba\s+security\s+guard\b	un garde de sécurité
@@ -11265,80 +11330,80 @@ RS	\ban\s+armed\s+assault\b	une agression armée
 RS	\ban\s+assault\s+rifle\b	un fusil d'assaut
 RS	\bburglary\s+suspect\b	suspect de cambriolage
 R	\bgrand\s+theft\s+auto\b	Le vol de véhicules
-RS	\bgrenade\s+launcher\b	grenades lancées
+RS	\bgrenade\s+launcher\b	lance-grenades
 RS	\bhomicide\s+suspect\b	suspecté d'homicide
-R	\breckless\s+driving\b	conduite réfractaire
+R	\breckless\s+driving\b	conduite dangereuse
 RS	\bshooting\s+suspect\b	suspect de fusillade
 RS	\bsix\s+pack\s+of\s+beer\b	un paquet de six bières
-RS	\ba\s+major\s+robbery\b	un grand vol
+RS	\ba\s+major\s+robbery\b	un braquage majeur
 RS	\ba\s+vehicle\s+arson\b	un incendie de véhicule
 RS	\bassault\s+suspect\b	suspecté d'agression
 RS	\bautomated\s+alarm\b	une alarme automatique
 RS	\bexcessive\s+noise\b	bruit excessif
 RS	\blooting\s+suspect\b	suspect de pillage
 RS	\bofficer\s+assault\b	agression contre un officier
-RS	\bproperty\s+damage\b	dommages à la propriété
-RS	\breckless\s+driver\b	conducteur réticent
+RS	\bproperty\s+damage\b	dégâts matériels
+RS	\breckless\s+driver\b	conducteur dangereux
 RS	\brobbery\s+suspect\b	suspecté de vol
 RS	\bsecurity\s+system\b	système de sécurité
-RS	\bsub\-machine\s+gun\b	fusil de guerre
-RS	\bunarmed\s+assault\b	agression sans arme
+RS	\bsub\-machine\s+gun\b	pistolet-mitrailleur
+RS	\bunarmed\s+assault\b	agression à mains nues
 RS	\bvehicular\s+arson\b	incendie de véhicule provoqué
-RS	\ba\s+bank\s+robbery\b	un cambriolage de banque
-RS	\ba\s+blunt\s+object\b	un objet fort
+RS	\ba\s+bank\s+robbery\b	un braquage de banque
+RS	\ba\s+blunt\s+object\b	un objet contondant
 RS	\ba\s+drunk\s+driver\b	un conducteur ivre
 RS	\ba\s+silent\s+alarm\b	une alarme silencieuse
-RS	\ba\s+sledgehammer\b	une canne
-RS	\ba\s+sniper\s+rifle\b	un fusil de tir
+RS	\ba\s+sledgehammer\b	une masse
+RS	\ba\s+sniper\s+rifle\b	un fusil de précision
 RS	\ba\s+vehicle\s+fire\b	un véhicule en feu
 RS	\bsecurity\s+guard\b	Garde de sécurité
 RS	\bstolen\s+vehicle\b	véhicule volé
-RS	\bvehicle\s+damage\b	dommages à un véhicule
-RS	\ba\s+disturbance\b	une perturbation
-RS	\ba\s+hit\s+and\s+run\b	Une atterrissage en fuite
+RS	\bvehicle\s+damage\b	dégâts sur un véhicule
+RS	\ba\s+disturbance\b	un trouble à l'ordre public
+RS	\ba\s+hit\s+and\s+run\b	un délit de fuite
 RS	\ba\s+machine\s+gun\b	une mitrailleuse
 RS	\barmed\s+assault\b	agression armée
 RS	\bassault\s+rifle\b	fusil d'assaut
-RS	\bdrunk\s+driving\b	conduite en état d'ébriété
-RS	\bmajor\s+robbery\b	Le vol important
+RS	\bdrunk\s+driving\b	conduite en état d'ivresse
+RS	\bmajor\s+robbery\b	braquage majeur
 RS	\bvehicle\s+theft\b	vol de véhicule
-RS	\ba\s+carjacking\b	un vol de véhicule
-RS	\ba\s+kidnapping\b	Un enlèvement
+RS	\ba\s+carjacking\b	un vol de véhicule avec violence
+RS	\ba\s+kidnapping\b	un enlèvement
 RS	\ban\s+explosion\b	une explosion
-RS	\bbank\s+robbery\b	Le vol d'une banque
-RS	\bblunt\s+object\b	objet fort
+RS	\bbank\s+robbery\b	braquage de banque
+RS	\bblunt\s+object\b	objet contondant
 RS	\bdrunk\s+driver\b	conducteur ivre
-RS	\bsilent\s+alarm\b	une alarme silencieuse
-RS	\bsniper\s+rifle\b	fusil de tir
+RS	\bsilent\s+alarm\b	alarme silencieuse
+RS	\bsniper\s+rifle\b	fusil de précision
 RS	\bvehicle\s+fire\b	véhicule en feu
-RS	\ba\s+golf\s+club\b	un bâton de golf
-RS	\bhit\s+and\s+run\b	atrocité avec fuite
-RS	\bmachine\s+gun\b	machine-à-machine
-RS	\ba\s+burglary\b	une intrusion
-RS	\ba\s+fugitive\b	Un fugitif
+RS	\ba\s+golf\s+club\b	un club de golf
+RS	\bhit\s+and\s+run\b	délit de fuite
+RS	\bmachine\s+gun\b	mitrailleuse
+RS	\ba\s+burglary\b	un cambriolage
+RS	\ba\s+fugitive\b	un fugitif
 RS	\ba\s+homicide\b	un homicide
-RS	\ba\s+pool\s+cue\b	un billard à billard
-RS	\ba\s+shooting\b	un coup de feu
+RS	\ba\s+pool\s+cue\b	une queue de billard
+RS	\ba\s+shooting\b	une fusillade
 RS	\ba\s+six\s+pack\b	Un paquet de six
 RS	\ban\s+assault\b	une agression
-RS	\ba\s+crowbar\b	une levure
-RS	\ba\s+handgun\b	Une arme à feu
-RS	\ba\s+robbery\b	un vol
-RS	\ba\s+shotgun\b	une fusillade
-RS	\bgolf\s+club\b	Joueur de golf
-RS	\ba\s+mallet\b	un mazout
-RS	\ba\s+shovel\b	une paille
+RS	\ba\s+crowbar\b	un pied-de-biche
+RS	\ba\s+handgun\b	un pistolet
+RS	\ba\s+robbery\b	un braquage
+RS	\ba\s+shotgun\b	un fusil à pompe
+RS	\bgolf\s+club\b	club de golf
+RS	\ba\s+mallet\b	un maillet
+RS	\ba\s+shovel\b	une pelle
 RS	\ba\s+wrench\b	une clé anglaise
 RS	\ban\s+alarm\b	une alarme
-RS	\bpool\s+cue\b	taco de billard
+RS	\bpool\s+cue\b	queue de billard
 RS	\bsix\s+pack\b	Package de six
-RS	\ba\s+fight\b	Une bataille
+RS	\ba\s+fight\b	une bagarre
 RS	\ba\s+knife\b	un couteau
 RS	\ba\s+rifle\b	Un fusil
 RS	\ba\s+theft\b	un vol
 RS	\ba\s+pipe\b	un tuyau
 RS	\ban\s+RPG\b	Un jeu de rôle
-RS	\ba\s+bat\b	Un bâton
+RS	\ba\s+bat\b	une batte
 RS	\ba\s+a\s+([A-Z])	une $1
 RS	\ba\s+an\s+([A-Z])	une $1
 RS	\ban\s+a\s+([A-Z])	une $1
@@ -11348,16 +11413,16 @@ RS	\b(?:a|an)\s+((?:Albany|Annis|Ascot|Benefactor|Bravado|Buckingham|Canis|Class
 R	\b(?:in|en)\s+([A-Z][A-Za-z-]+(?:\s+[A-Z][A-Za-z-]+)*)\s+County\b	dans le comté de $1
 R	\b([A-Z][A-Za-z-]+(?:\s+[A-Z][A-Za-z-]+)*)\s+County\b	comté de $1
 RS	\bon\s+the\s+Rialto\s+Islands\b	dans les îles Rialto
-RS	\b(?:in|on|at)\s+the\s+(?=[A-Z0-9])	en
+RS	\b(?:in|on|at)\s+the\s+(?=[A-Z0-9])	à 
 RS	\ba\s+private\s+road\b	une route privée
 RS	\bthe\s+golf\s+course\b	le terrain de golf
 RS	\bthe\s+train\s+station\b	la gare
 R	\banimal\s+assault\s+reportado\b	agression contre un animal déclaré
-RS	\ban?\s+SUV\b	Un SUV
-RS	\ban?\s+RV\b	une caravane
-RS	\ban?\s+PWC\b	une moto aquatique
-RS	\ban?\s+ATV\b	une ATV
-RS	\ban?\s+BMX\b	une BMX
+RS	\ban?\s+SUV\b	un SUV
+RS	\ban?\s+RV\b	un camping-car
+RS	\ban?\s+PWC\b	un jet-ski
+RS	\ban?\s+ATV\b	un quad
+RS	\ban?\s+BMX\b	un BMX
 RS	\ba\s+van\b	une camionnette
 RS	\bthe\s+van\b	la camionnette
 R	\b(?:a|an)\s+(?=(?:(?:bright\s+orange|bright\s+yellow|bright\s+green|light\s+silver|bright\s+blue|bright\s+pink|dark\s+orange|dark\s+purple|dark\s+silver|bright\s+red|dark\s+brown|light\s+blue|light\s+grey|dark\s+blue|dark\s+grey|turquoise|dark\s+red|maroon|orange|purple|silver|yellow|beige|black|brown|green|khaki|white|blue|gold|gray|grey|navy|pink|teal|red|tan))\s+(?:(?:firefighter\s+helmet|motorcycle\s+helmet|firefighter\s+coat|football\s+helmet|masquerade\s+mask|swimming\s+shorts|bicycle\s+helmet|cocktail\s+dress|bomber\s+jacket|face\s+covering|hospital\s+gown|surgical\s+mask|tactical\s+vest|baseball\s+cap|baseball\s+hat|biker\s+jacket|board\s+shorts|bondage\s+suit|campaign\s+hat|cargo\s+shorts|denim\s+jacket|fishing\s+vest|novelty\s+mask|pencil\s+skirt|track\s+shorts|cargo\s+pants|diving\s+mask|dress\s+pants|dress\s+shirt|novelty\s+hat|biker\s+vest|bucket\s+hat|cowboy\s+hat|flightsuit|hivis\s+vest|mini\s+dress|pajama\s+top|pirate\s+hat|respirator|scuba\s+suit|shower\s+cap|sunglasses|sweatpants|sweatshirt|trenchcoat|wrap\s+dress|life\s+vest|nightgown|rain\s+coat|underwear|army\s+cap|backpack|boat\s+hat|bodysuit|cardigan|crewneck|crop\s+top|g\-string|headband|jumpsuit|leggings|overalls|sundress|swimsuit|bandana|costume|glasses|joggers|tanktop|uniform|beanie|bikini|blazer|blouse|boxers|briefs|chinos|corset|fedora|fleece|helmet|hoodie|jacket|khakis|romper|scrubs|shorts|tights|tophat|tshirt|dress|jeans|pants|shawl|shirt|skirt|teddy|thong|tunic|visor|coat|mask|polo|robe|suit|vest|bra|hat|tie|top))\b)	
@@ -11374,23 +11439,23 @@ RS	\ba\s+abandoned\s+farm\s+building\b	un bâtiment agricole abandonné
 RS	\ba\s+fire\s+department\s+vehicle\b	un véhicule de pompiers
 RS	\bthe\s+abandoned\s+warehouse\b	le magasin abandonné
 RS	\bthe\s+electric\s+motorcycle\b	la moto électrique
-RS	\bthe\s+personal\s+watercraft\b	la moto d'eau
+RS	\bthe\s+personal\s+watercraft\b	le jet-ski
 RS	\ban\s+abandoned\s+warehouse\b	un entrepôt abandonné
 RS	\ban\s+electric\s+motorcycle\b	une moto électrique
-RS	\ban\s+personal\s+watercraft\b	une moto aquatique
+RS	\ban\s+personal\s+watercraft\b	un jet-ski
 RS	\bthe\s+abandoned\s+building\b	le bâtiment abandonné
 RS	\bthe\s+abandoned\s+property\b	la propriété abandonnée
 RS	\bthe\s+apartment\s+building\b	le bâtiment d'appartements
-RS	\bthe\s+classic\s+sports\s+car\b	le sport classique
+RS	\bthe\s+classic\s+sports\s+car\b	la voiture de sport classique
 RS	\bthe\s+firefighter\s+helmet\b	le casque de pompier
 RS	\bthe\s+military\s+transport\b	le transport militaire
 RS	\ba\s+abandoned\s+warehouse\b	un entrepôt abandonné
 RS	\ba\s+electric\s+motorcycle\b	une moto électrique
-RS	\ba\s+personal\s+watercraft\b	une moto aquatique
+RS	\ba\s+personal\s+watercraft\b	un jet-ski
 RS	\ban\s+abandoned\s+building\b	un bâtiment abandonné
 RS	\ban\s+abandoned\s+property\b	une propriété abandonnée
 RS	\ban\s+apartment\s+building\b	un bâtiment d'appartements
-RS	\ban\s+classic\s+sports\s+car\b	un sport classique
+RS	\ban\s+classic\s+sports\s+car\b	une voiture de sport classique
 RS	\ban\s+firefighter\s+helmet\b	un casque de pompier
 RS	\ban\s+military\s+transport\b	un transport militaire
 RS	\bthe\s+abandoned\s+factory\b	l'usine abandonnée
@@ -11408,7 +11473,7 @@ RS	\bthe\s+private\s+residence\b	la résidence privée
 RS	\ba\s+abandoned\s+building\b	un bâtiment abandonné
 RS	\ba\s+abandoned\s+property\b	une propriété abandonnée
 RS	\ba\s+apartment\s+building\b	un bâtiment d'appartements
-RS	\ba\s+classic\s+sports\s+car\b	un sport classique
+RS	\ba\s+classic\s+sports\s+car\b	une voiture de sport classique
 RS	\ba\s+firefighter\s+helmet\b	un casque de pompier
 RS	\ba\s+military\s+transport\b	un transport militaire
 RS	\ban\s+abandoned\s+factory\b	une usine abandonnée
@@ -11424,11 +11489,11 @@ RS	\ban\s+parking\s+structure\b	une structure de stationnement
 RS	\ban\s+prescription\s+card\b	une carte de recette
 RS	\ban\s+private\s+residence\b	une résidence privée
 RS	\bthe\s+firefighter\s+coat\b	le manteau de pompier
-RS	\bthe\s+grenade\s+launcher\b	le lance-granades
+RS	\bthe\s+grenade\s+launcher\b	le lance-grenades
 RS	\bthe\s+military\s+chopper\b	l'hélicoptère militaire
-RS	\bthe\s+mobility\s+scooter\b	le scooter de mobilité
+RS	\bthe\s+mobility\s+scooter\b	le scooter électrique
 RS	\bthe\s+prison\s+transport\b	le transport pénitentiaire
-RS	\bthe\s+riding\s+lawnmower\b	le gazon
+RS	\bthe\s+riding\s+lawnmower\b	la tondeuse
 RS	\ba\s+abandoned\s+factory\b	une usine abandonnée
 RS	\ba\s+abandoned\s+vehicle\b	un véhicule abandonné
 RS	\ba\s+basketball\s+courts\b	une piste de basket-ball
@@ -11440,41 +11505,41 @@ RS	\ba\s+motorcycle\s+helmet\b	un casque de moto
 RS	\ba\s+parking\s+structure\b	une structure de stationnement
 RS	\ba\s+private\s+residence\b	une résidence privée
 RS	\ban\s+firefighter\s+coat\b	un manteau de pompier
-RS	\ban\s+grenade\s+launcher\b	une grenade lancée
+RS	\ban\s+grenade\s+launcher\b	un lance-grenades
 RS	\ban\s+military\s+chopper\b	un hélicoptère militaire
-RS	\ban\s+mobility\s+scooter\b	un scooter de mobilité
+RS	\ban\s+mobility\s+scooter\b	un scooter électrique
 RS	\ban\s+prison\s+transport\b	un transport pénitentiaire
-RS	\ban\s+riding\s+lawnmower\b	une gaine
+RS	\ban\s+riding\s+lawnmower\b	une tondeuse
 RS	\bthe\s+abandoned\s+store\b	la boutique abandonnée
 RS	\bthe\s+deceased\s+victim\b	la victime décédée
 RS	\bthe\s+football\s+helmet\b	le casque de football américain
-RS	\bthe\s+ice\s+cream\s+truck\b	le camion de glace
+RS	\bthe\s+ice\s+cream\s+truck\b	le camion de glaces
 RS	\bthe\s+industrial\s+unit\b	l'unité industrielle
-RS	\bthe\s+masquerade\s+mask\b	Le masque de carnaval
+RS	\bthe\s+masquerade\s+mask\b	le masque de carnaval
 RS	\bthe\s+military\s+vessel\b	le navire militaire
 RS	\bthe\s+street\s+crossing\b	le carrefour des rues
-RS	\bthe\s+sub\-machine\s+gun\b	le subfusil
-RS	\bthe\s+swimming\s+shorts\b	le bain
-RS	\bthe\s+tractor\s+trailer\b	Le trailer
+RS	\bthe\s+sub\-machine\s+gun\b	le pistolet-mitrailleur
+RS	\bthe\s+swimming\s+shorts\b	le short de bain
+RS	\bthe\s+tractor\s+trailer\b	le semi-remorque
 RS	\ba\s+firefighter\s+coat\b	un manteau de pompier
 RS	\ba\s+military\s+chopper\b	un hélicoptère militaire
-RS	\ba\s+mobility\s+scooter\b	un scooter de mobilité
+RS	\ba\s+mobility\s+scooter\b	un scooter électrique
 RS	\ba\s+prison\s+transport\b	un transport pénitentiaire
-RS	\ba\s+riding\s+lawnmower\b	une gaine
+RS	\ba\s+riding\s+lawnmower\b	une tondeuse
 RS	\ban\s+abandoned\s+store\b	une boutique abandonnée
 RS	\ban\s+deceased\s+victim\b	une victime décédée
 RS	\ban\s+football\s+helmet\b	un casque de football américain
-RS	\ban\s+ice\s+cream\s+truck\b	un camion de glace
+RS	\ban\s+ice\s+cream\s+truck\b	un camion de glaces
 RS	\ban\s+industrial\s+unit\b	une unité industrielle
-RS	\ban\s+masquerade\s+mask\b	Un masque de carnaval
+RS	\ban\s+masquerade\s+mask\b	un masque de carnaval
 RS	\ban\s+military\s+vessel\b	un navire militaire
 RS	\ban\s+street\s+crossing\b	un carrefour de rues
-RS	\ban\s+sub\-machine\s+gun\b	un subfusil
-RS	\ban\s+swimming\s+shorts\b	un bain
-RS	\ban\s+tractor\s+trailer\b	Une remorque
+RS	\ban\s+sub\-machine\s+gun\b	un pistolet-mitrailleur
+RS	\ban\s+swimming\s+shorts\b	un short de bain
+RS	\ban\s+tractor\s+trailer\b	un semi-remorque
 RS	\bthe\s+bicycle\s+helmet\b	le casque de vélo
 RS	\bthe\s+cocktail\s+dress\b	la robe de cocktail
-RS	\bthe\s+delivery\s+truck\b	le camion de distribution
+RS	\bthe\s+delivery\s+truck\b	le camion de livraison
 RS	\bthe\s+luxury\s+vehicle\b	le véhicule de luxe
 RS	\bthe\s+parking\s+garage\b	le parking
 RS	\bthe\s+police\s+station\b	la police
@@ -11482,642 +11547,642 @@ RS	\bthe\s+police\s+vehicle\b	le véhicule policier
 RS	\bthe\s+semi\-automatic\b	la pistolette semi-automatique
 RS	\ba\s+abandoned\s+store\b	une boutique abandonnée
 RS	\ba\s+football\s+helmet\b	un casque de football américain
-RS	\ba\s+ice\s+cream\s+truck\b	un camion de glace
+RS	\ba\s+ice\s+cream\s+truck\b	un camion de glaces
 RS	\ba\s+industrial\s+unit\b	une unité industrielle
-RS	\ba\s+masquerade\s+mask\b	Un masque de carnaval
+RS	\ba\s+masquerade\s+mask\b	un masque de carnaval
 RS	\ba\s+military\s+vessel\b	un navire militaire
 RS	\ba\s+street\s+crossing\b	un carrefour de rues
-RS	\ba\s+swimming\s+shorts\b	un bain
-RS	\ba\s+tractor\s+trailer\b	Une remorque
+RS	\ba\s+swimming\s+shorts\b	un short de bain
+RS	\ba\s+tractor\s+trailer\b	un semi-remorque
 RS	\ban\s+bicycle\s+helmet\b	un casque de vélo
-RS	\ban\s+cocktail\s+dress\b	Une robe de cocktail
-RS	\ban\s+delivery\s+truck\b	un camion de distribution
+RS	\ban\s+cocktail\s+dress\b	une robe de cocktail
+RS	\ban\s+delivery\s+truck\b	un camion de livraison
 RS	\ban\s+luxury\s+vehicle\b	un véhicule de luxe
 RS	\ban\s+parking\s+garage\b	un parking
 RS	\ban\s+police\s+station\b	un poste de police
 RS	\ban\s+police\s+vehicle\b	un véhicule policier
 RS	\ban\s+semi\-automatic\b	une arme semi-automatique
-RS	\bthe\s+armored\s+truck\b	le camion blindé
-RS	\bthe\s+assault\s+rifle\b	Le fusil d'assaut
-RS	\bthe\s+bomber\s+jacket\b	la chasseuse-pompière
-RS	\bthe\s+face\s+covering\b	le couvercle facial
-RS	\bthe\s+garbage\s+truck\b	le camion de déchets
-RS	\bthe\s+hospital\s+gown\b	la veste de l'hôpital
+RS	\bthe\s+armored\s+truck\b	le fourgon blindé
+RS	\bthe\s+assault\s+rifle\b	le fusil d'assaut
+RS	\bthe\s+bomber\s+jacket\b	le blouson
+RS	\bthe\s+face\s+covering\b	le cache-visage
+RS	\bthe\s+garbage\s+truck\b	le camion-poubelle
+RS	\bthe\s+hospital\s+gown\b	la blouse d'hôpital
 RS	\bthe\s+military\s+boat\b	le navire militaire
-RS	\bthe\s+monster\s+truck\b	Le camion monstre
+RS	\bthe\s+monster\s+truck\b	le monster truck
 RS	\bthe\s+mountain\s+bike\b	le vélo de montagne
-RS	\bthe\s+station\s+wagon\b	le membre de la famille
+RS	\bthe\s+station\s+wagon\b	le break
 RS	\bthe\s+surgical\s+mask\b	le masque chirurgical
 RS	\bthe\s+tactical\s+vest\b	le gilet tactique
 RS	\bthe\s+tennis\s+courts\b	les pistes de tennis
 RS	\ba\s+bicycle\s+helmet\b	un casque de vélo
-RS	\ba\s+cocktail\s+dress\b	Une robe de cocktail
-RS	\ba\s+delivery\s+truck\b	un camion de distribution
+RS	\ba\s+cocktail\s+dress\b	une robe de cocktail
+RS	\ba\s+delivery\s+truck\b	un camion de livraison
 RS	\ba\s+luxury\s+vehicle\b	un véhicule de luxe
 RS	\ba\s+parking\s+garage\b	un parking
 RS	\ba\s+police\s+station\b	un poste de police
 RS	\ba\s+police\s+vehicle\b	un véhicule policier
-RS	\ban\s+armored\s+truck\b	un camion blindé
-RS	\ban\s+bomber\s+jacket\b	une chasseuse-pompière
-RS	\ban\s+face\s+covering\b	une couverture faciale
-RS	\ban\s+garbage\s+truck\b	un camion de déchets
-RS	\ban\s+hospital\s+gown\b	une robe d'hôpital
+RS	\ban\s+armored\s+truck\b	un fourgon blindé
+RS	\ban\s+bomber\s+jacket\b	un blouson
+RS	\ban\s+face\s+covering\b	un cache-visage
+RS	\ban\s+garbage\s+truck\b	un camion-poubelle
+RS	\ban\s+hospital\s+gown\b	une blouse d'hôpital
 RS	\ban\s+military\s+boat\b	un navire militaire
-RS	\ban\s+monster\s+truck\b	Un camion monstre
+RS	\ban\s+monster\s+truck\b	un monster truck
 RS	\ban\s+mountain\s+bike\b	un vélo de montagne
-RS	\ban\s+station\s+wagon\b	un membre de la famille
+RS	\ban\s+station\s+wagon\b	un break
 RS	\ban\s+surgical\s+mask\b	un masque chirurgical
-RS	\ban\s+tactical\s+vest\b	un vêtement tactique
+RS	\ban\s+tactical\s+vest\b	un gilet tactique
 RS	\ban\s+tennis\s+courts\b	une piste de tennis
 RS	\ban\s+train\s+station\b	une gare
-RS	\bthe\s+baseball\s+cap\b	le chapeau de baseball
-RS	\bthe\s+baseball\s+hat\b	le chapeau de baseball
-RS	\bthe\s+biker\s+jacket\b	le gilet de chauffeur
-RS	\bthe\s+blunt\s+object\b	l'objet résiduel
-RS	\bthe\s+board\s+shorts\b	les pantalons de surf
-RS	\bthe\s+bondage\s+suit\b	Le costume de bondage
+RS	\bthe\s+baseball\s+cap\b	la casquette
+RS	\bthe\s+baseball\s+hat\b	la casquette
+RS	\bthe\s+biker\s+jacket\b	la veste de motard
+RS	\bthe\s+blunt\s+object\b	l'objet contondant
+RS	\bthe\s+board\s+shorts\b	le short de surf
+RS	\bthe\s+bondage\s+suit\b	la tenue de bondage
 RS	\bthe\s+campaign\s+hat\b	le chapeau de campagne
-RS	\bthe\s+cargo\s+shorts\b	les pantalons courts chargés
-RS	\bthe\s+denim\s+jacket\b	la veste de vache
+RS	\bthe\s+cargo\s+shorts\b	le short cargo
+RS	\bthe\s+denim\s+jacket\b	la veste en jean
 RS	\bthe\s+fire\s+station\b	la station des pompiers
 RS	\bthe\s+fishing\s+boat\b	le bateau de pêche
 RS	\bthe\s+fishing\s+vest\b	le gilet de pêche
-RS	\bthe\s+four\s+wheeler\b	le quatrième
-RS	\bthe\s+novelty\s+mask\b	le masque de nouveauté
+RS	\bthe\s+four\s+wheeler\b	le quad
+RS	\bthe\s+novelty\s+mask\b	le masque fantaisie
 RS	\bthe\s+parking\s+deck\b	le parking
-RS	\bthe\s+pencil\s+skirt\b	la jupe à crayon
-RS	\bthe\s+sledgehammer\b	la mouche
-RS	\bthe\s+sniper\s+rifle\b	le fusil de tir
+RS	\bthe\s+pencil\s+skirt\b	la jupe droite
+RS	\bthe\s+sledgehammer\b	la masse
+RS	\bthe\s+sniper\s+rifle\b	le fusil de précision
 RS	\bthe\s+swat\s+vehicle\b	le véhicule anti-émeutes
-RS	\bthe\s+track\s+shorts\b	les pantalons courts de sport
-RS	\ba\s+armored\s+truck\b	un camion blindé
+RS	\bthe\s+track\s+shorts\b	le short de sport
+RS	\ba\s+armored\s+truck\b	un fourgon blindé
 RS	\ba\s+assault\s+rifle\b	un fusil d'assaut
-RS	\ba\s+bomber\s+jacket\b	une chasseuse-pompière
-RS	\ba\s+face\s+covering\b	une couverture faciale
-RS	\ba\s+garbage\s+truck\b	un camion de déchets
-RS	\ba\s+hospital\s+gown\b	une robe d'hôpital
+RS	\ba\s+bomber\s+jacket\b	un blouson
+RS	\ba\s+face\s+covering\b	un cache-visage
+RS	\ba\s+garbage\s+truck\b	un camion-poubelle
+RS	\ba\s+hospital\s+gown\b	une blouse d'hôpital
 RS	\ba\s+military\s+boat\b	un navire militaire
-RS	\ba\s+monster\s+truck\b	Un camion monstre
+RS	\ba\s+monster\s+truck\b	un monster truck
 RS	\ba\s+mountain\s+bike\b	un vélo de montagne
-RS	\ba\s+station\s+wagon\b	un membre de la famille
+RS	\ba\s+station\s+wagon\b	un break
 RS	\ba\s+surgical\s+mask\b	un masque chirurgical
-RS	\ba\s+tactical\s+vest\b	un vêtement tactique
+RS	\ba\s+tactical\s+vest\b	un gilet tactique
 RS	\ba\s+tennis\s+courts\b	une piste de tennis
 RS	\ba\s+train\s+station\b	une gare
-RS	\ban\s+baseball\s+cap\b	un chapeau de baseball
-RS	\ban\s+baseball\s+hat\b	un chapeau de baseball
-RS	\ban\s+biker\s+jacket\b	une veste de chauffeur
-RS	\ban\s+blunt\s+object\b	un objet fort
-RS	\ban\s+board\s+shorts\b	un pantalon de surf
-RS	\ban\s+bondage\s+suit\b	Un costume de bondage
+RS	\ban\s+baseball\s+cap\b	une casquette
+RS	\ban\s+baseball\s+hat\b	une casquette
+RS	\ban\s+biker\s+jacket\b	une veste de motard
+RS	\ban\s+blunt\s+object\b	un objet contondant
+RS	\ban\s+board\s+shorts\b	un short de surf
+RS	\ban\s+bondage\s+suit\b	une tenue de bondage
 RS	\ban\s+campaign\s+hat\b	un chapeau de campagne
-RS	\ban\s+cargo\s+shorts\b	un pantalon court chargé
-RS	\ban\s+denim\s+jacket\b	une veste de vache
+RS	\ban\s+cargo\s+shorts\b	un short cargo
+RS	\ban\s+denim\s+jacket\b	une veste en jean
 RS	\ban\s+fire\s+station\b	une station de pompiers
 RS	\ban\s+fishing\s+boat\b	un bateau de pêche
-RS	\ban\s+fishing\s+vest\b	un vêtement de pêche
-RS	\ban\s+four\s+wheeler\b	une voiture de quatre
-RS	\ban\s+novelty\s+mask\b	Un masque de nouveauté
+RS	\ban\s+fishing\s+vest\b	un gilet de pêche
+RS	\ban\s+four\s+wheeler\b	un quad
+RS	\ban\s+novelty\s+mask\b	un masque fantaisie
 RS	\ban\s+parking\s+deck\b	un parking
-RS	\ban\s+pencil\s+skirt\b	une jupe à crayon
-RS	\ban\s+sledgehammer\b	une canne
-RS	\ban\s+sniper\s+rifle\b	un fusil de tir
+RS	\ban\s+pencil\s+skirt\b	une jupe droite
+RS	\ban\s+sledgehammer\b	une masse
+RS	\ban\s+sniper\s+rifle\b	un fusil de précision
 RS	\ban\s+swat\s+vehicle\b	un véhicule anti-émeutes
-RS	\ban\s+track\s+shorts\b	un pantalon court de sport
+RS	\ban\s+track\s+shorts\b	un short de sport
 RS	\bthe\s+armored\s+car\b	la voiture blindée
-RS	\bthe\s+cargo\s+pants\b	les pantalons chargés
-RS	\bthe\s+convertible\b	le convertisseur
-RS	\bthe\s+crop\s+duster\b	l'avion à fumée
+RS	\bthe\s+cargo\s+pants\b	le pantalon cargo
+RS	\bthe\s+convertible\b	la décapotable
+RS	\bthe\s+crop\s+duster\b	l'avion agricole
 RS	\bthe\s+diving\s+mask\b	le masque de plongée
-RS	\bthe\s+dress\s+pants\b	les pantalons à porter
-RS	\bthe\s+dress\s+shirt\b	la chemise à porter
+RS	\bthe\s+dress\s+pants\b	le pantalon habillé
+RS	\bthe\s+dress\s+shirt\b	la chemise habillée
 RS	\bthe\s+flea\s+market\b	le marché
-RS	\bthe\s+gas\s+station\b	la station de gaz
+RS	\bthe\s+gas\s+station\b	la station-service
 RS	\bthe\s+machine\s+gun\b	la mitrailleuse
-RS	\bthe\s+novelty\s+hat\b	le chapeau de nouveauté
+RS	\bthe\s+novelty\s+hat\b	le chapeau fantaisie
 RS	\bthe\s+parking\s+lot\b	le parking
 RS	\bthe\s+rental\s+bike\b	le vélo de location
-RS	\bthe\s+sports\s+bike\b	la moto de sport
-RS	\bthe\s+tractor\s+cab\b	la cabine de tracteur
-RS	\ba\s+baseball\s+cap\b	un chapeau de baseball
-RS	\ba\s+baseball\s+hat\b	un chapeau de baseball
-RS	\ba\s+biker\s+jacket\b	une veste de chauffeur
-RS	\ba\s+board\s+shorts\b	un pantalon de surf
-RS	\ba\s+bondage\s+suit\b	Un costume de bondage
+RS	\bthe\s+sports\s+bike\b	la moto sportive
+RS	\bthe\s+tractor\s+cab\b	le tracteur routier
+RS	\ba\s+baseball\s+cap\b	une casquette
+RS	\ba\s+baseball\s+hat\b	une casquette
+RS	\ba\s+biker\s+jacket\b	une veste de motard
+RS	\ba\s+board\s+shorts\b	un short de surf
+RS	\ba\s+bondage\s+suit\b	une tenue de bondage
 RS	\ba\s+campaign\s+hat\b	un chapeau de campagne
-RS	\ba\s+cargo\s+shorts\b	un pantalon court chargé
-RS	\ba\s+denim\s+jacket\b	une veste de vache
+RS	\ba\s+cargo\s+shorts\b	un short cargo
+RS	\ba\s+denim\s+jacket\b	une veste en jean
 RS	\ba\s+fire\s+station\b	une station de pompiers
 RS	\ba\s+fishing\s+boat\b	un bateau de pêche
-RS	\ba\s+fishing\s+vest\b	un vêtement de pêche
-RS	\ba\s+four\s+wheeler\b	une voiture de quatre
-RS	\ba\s+novelty\s+mask\b	Un masque de nouveauté
+RS	\ba\s+fishing\s+vest\b	un gilet de pêche
+RS	\ba\s+four\s+wheeler\b	un quad
+RS	\ba\s+novelty\s+mask\b	un masque fantaisie
 RS	\ba\s+parking\s+deck\b	un parking
-RS	\ba\s+pencil\s+skirt\b	une jupe à crayon
+RS	\ba\s+pencil\s+skirt\b	une jupe droite
 RS	\ba\s+swat\s+vehicle\b	un véhicule anti-émeutes
-RS	\ba\s+track\s+shorts\b	un pantalon court de sport
+RS	\ba\s+track\s+shorts\b	un short de sport
 RS	\ban\s+armored\s+car\b	une voiture blindée
-RS	\ban\s+cargo\s+pants\b	un pantalon chargé
-RS	\ban\s+convertible\b	un convertisseur
-RS	\ban\s+crop\s+duster\b	un avion fumigateur
+RS	\ban\s+cargo\s+pants\b	un pantalon cargo
+RS	\ban\s+convertible\b	une décapotable
+RS	\ban\s+crop\s+duster\b	un avion agricole
 RS	\ban\s+diving\s+mask\b	un masque de plongée
-RS	\ban\s+dress\s+pants\b	un pantalon à porter
-RS	\ban\s+dress\s+shirt\b	une chemise à porter
+RS	\ban\s+dress\s+pants\b	un pantalon habillé
+RS	\ban\s+dress\s+shirt\b	une chemise habillée
 RS	\ban\s+flea\s+market\b	un marché
 RS	\ban\s+gas\s+station\b	une station de gaz
 RS	\ban\s+golf\s+course\b	un terrain de golf
 RS	\ban\s+machine\s+gun\b	une mitrailleuse
-RS	\ban\s+novelty\s+hat\b	Un chapeau de nouveauté
+RS	\ban\s+novelty\s+hat\b	un chapeau fantaisie
 RS	\ban\s+parking\s+lot\b	un parking
 RS	\ban\s+rental\s+bike\b	un vélo de location
-RS	\ban\s+sports\s+bike\b	une moto de sport
-RS	\ban\s+tractor\s+cab\b	une cabine de tracteur
-RS	\bthe\s+biker\s+vest\b	le vêtement de chauffeur
-RS	\bthe\s+bucket\s+hat\b	le chapeau de cube
-RS	\bthe\s+camper\s+van\b	la camionnette de la campagne
+RS	\ban\s+sports\s+bike\b	une moto sportive
+RS	\ban\s+tractor\s+cab\b	un tracteur routier
+RS	\bthe\s+biker\s+vest\b	le gilet de motard
+RS	\bthe\s+bucket\s+hat\b	le bob
+RS	\bthe\s+camper\s+van\b	le camping-car
 RS	\bthe\s+cell\s+phone\b	le téléphone portable
-RS	\bthe\s+cowboy\s+hat\b	le chapeau vaquere
-RS	\bthe\s+dump\s+truck\b	le camion de retour
+RS	\bthe\s+cowboy\s+hat\b	le chapeau de cow-boy
+RS	\bthe\s+dump\s+truck\b	le camion-benne
 RS	\bthe\s+farm\s+house\b	la maison de campagne
 RS	\bthe\s+farm\s+stand\b	le poste de ferme
-RS	\bthe\s+fire\s+truck\b	le camion des pompiers
-RS	\bthe\s+flightsuit\b	Le costume de vol
+RS	\bthe\s+fire\s+truck\b	le camion de pompiers
+RS	\bthe\s+flightsuit\b	la combinaison de vol
 RS	\bthe\s+food\s+stand\b	le poste de nourriture
 RS	\bthe\s+food\s+truck\b	le camion de nourriture
 RS	\bthe\s+greenhouse\b	le serre
 RS	\bthe\s+helicopter\b	l'hélicoptère
 RS	\bthe\s+hivis\s+vest\b	le gilet réfléchissant
-RS	\bthe\s+mini\s+dress\b	la robe courte
+RS	\bthe\s+mini\s+dress\b	la mini-robe
 RS	\bthe\s+motorcycle\b	la moto
-RS	\bthe\s+muscle\s+car\b	le sport classique
-RS	\bthe\s+pajama\s+top\b	la chemise de pyjama
-RS	\bthe\s+pirate\s+hat\b	le chapeau pirate
+RS	\bthe\s+muscle\s+car\b	la muscle car
+RS	\bthe\s+pajama\s+top\b	le haut de pyjama
+RS	\bthe\s+pirate\s+hat\b	le chapeau de pirate
 RS	\bthe\s+prop\s+plane\b	l'avion à hélice
-RS	\bthe\s+respirator\b	le respirateur
+RS	\bthe\s+respirator\b	le masque respiratoire
 RS	\bthe\s+restaurant\b	le restaurant
 RS	\bthe\s+school\s+bus\b	le bus scolaire
-RS	\bthe\s+scuba\s+suit\b	Le costume de néopréne
-RS	\bthe\s+shower\s+cap\b	le chapeau de douche
-RS	\bthe\s+sports\s+car\b	le sport
+RS	\bthe\s+scuba\s+suit\b	la combinaison de plongée
+RS	\bthe\s+shower\s+cap\b	le bonnet de douche
+RS	\bthe\s+sports\s+car\b	la voiture de sport
 RS	\bthe\s+sunglasses\b	les lunettes de soleil
 RS	\bthe\s+superyacht\b	le superyacht
-RS	\bthe\s+sweatpants\b	les pantalons de chandale
-RS	\bthe\s+sweatshirt\b	la chaussure à soulier
+RS	\bthe\s+sweatpants\b	le jogging
+RS	\bthe\s+sweatshirt\b	le sweat
 RS	\bthe\s+train\s+yard\b	le parcours des trains
-RS	\bthe\s+trenchcoat\b	la gabarde
-RS	\bthe\s+wrap\s+dress\b	la robe croisée
+RS	\bthe\s+trenchcoat\b	le trench
+RS	\bthe\s+wrap\s+dress\b	la robe portefeuille
 RS	\ba\s+armored\s+car\b	une voiture blindée
-RS	\ba\s+cargo\s+pants\b	un pantalon chargé
-RS	\ba\s+convertible\b	un convertisseur
-RS	\ba\s+crop\s+duster\b	un avion fumigateur
+RS	\ba\s+cargo\s+pants\b	un pantalon cargo
+RS	\ba\s+convertible\b	une décapotable
+RS	\ba\s+crop\s+duster\b	un avion agricole
 RS	\ba\s+diving\s+mask\b	un masque de plongée
-RS	\ba\s+dress\s+pants\b	un pantalon à porter
-RS	\ba\s+dress\s+shirt\b	une chemise à porter
+RS	\ba\s+dress\s+pants\b	un pantalon habillé
+RS	\ba\s+dress\s+shirt\b	une chemise habillée
 RS	\ba\s+flea\s+market\b	un marché
-RS	\ba\s+gas\s+station\b	une station de gaz
+RS	\ba\s+gas\s+station\b	une station-service
 RS	\ba\s+golf\s+course\b	un terrain de golf
-RS	\ba\s+novelty\s+hat\b	Un chapeau de nouveauté
+RS	\ba\s+novelty\s+hat\b	un chapeau fantaisie
 RS	\ba\s+parking\s+lot\b	un parking
 RS	\ba\s+rental\s+bike\b	un vélo de location
-RS	\ba\s+sports\s+bike\b	une moto de sport
-RS	\ba\s+tractor\s+cab\b	une cabine de tracteur
-RS	\ban\s+biker\s+vest\b	Un vêtement de chauffeur
-RS	\ban\s+bucket\s+hat\b	un chapeau en cube
-RS	\ban\s+camper\s+van\b	une camionnette de chambres
+RS	\ba\s+sports\s+bike\b	une moto sportive
+RS	\ba\s+tractor\s+cab\b	un tracteur routier
+RS	\ban\s+biker\s+vest\b	un gilet de motard
+RS	\ban\s+bucket\s+hat\b	un bob
+RS	\ban\s+camper\s+van\b	un camping-car
 RS	\ban\s+cell\s+phone\b	un téléphone portable
-RS	\ban\s+cowboy\s+hat\b	un chapeau de vache
-RS	\ban\s+dump\s+truck\b	un camion à détour
+RS	\ban\s+cowboy\s+hat\b	un chapeau de cow-boy
+RS	\ban\s+dump\s+truck\b	un camion-benne
 RS	\ban\s+farm\s+house\b	une maison de campagne
 RS	\ban\s+farm\s+stand\b	un poste de ferme
 RS	\ban\s+fire\s+truck\b	un camion de pompiers
-RS	\ban\s+flightsuit\b	Un costume de vol
+RS	\ban\s+flightsuit\b	une combinaison de vol
 RS	\ban\s+food\s+stand\b	un poste de nourriture
 RS	\ban\s+food\s+truck\b	un camion de nourriture
 RS	\ban\s+greenhouse\b	une serre
 RS	\ban\s+helicopter\b	un hélicoptère
-RS	\ban\s+hivis\s+vest\b	un vêtement réfléchissant
-RS	\ban\s+mini\s+dress\b	une robe courte
+RS	\ban\s+hivis\s+vest\b	un gilet réfléchissant
+RS	\ban\s+mini\s+dress\b	une mini-robe
 RS	\ban\s+motorcycle\b	une moto
-RS	\ban\s+muscle\s+car\b	un sport classique
-RS	\ban\s+pajama\s+top\b	Une chemise de pyjama
-RS	\ban\s+pirate\s+hat\b	Un chapeau pirate
+RS	\ban\s+muscle\s+car\b	une muscle car
+RS	\ban\s+pajama\s+top\b	un haut de pyjama
+RS	\ban\s+pirate\s+hat\b	un chapeau de pirate
 RS	\ban\s+prop\s+plane\b	un avion à hélice
-RS	\ban\s+respirator\b	un respirateur
+RS	\ban\s+respirator\b	un masque respiratoire
 RS	\ban\s+restaurant\b	un restaurant
 RS	\ban\s+school\s+bus\b	un bus scolaire
-RS	\ban\s+scuba\s+suit\b	un costume de néopréne
-RS	\ban\s+shower\s+cap\b	un chapeau de douche
-RS	\ban\s+sports\s+car\b	un sport
-RS	\ban\s+sunglasses\b	Un verre de soleil
+RS	\ban\s+scuba\s+suit\b	une combinaison de plongée
+RS	\ban\s+shower\s+cap\b	un bonnet de douche
+RS	\ban\s+sports\s+car\b	une voiture de sport
+RS	\ban\s+sunglasses\b	des lunettes de soleil
 RS	\ban\s+superyacht\b	un superyacht
-RS	\ban\s+sweatpants\b	un pantalon de chandale
-RS	\ban\s+sweatshirt\b	une chaussure à soulier
+RS	\ban\s+sweatpants\b	un jogging
+RS	\ban\s+sweatshirt\b	un sweat
 RS	\ban\s+train\s+yard\b	un parc de trains
-RS	\ban\s+trenchcoat\b	une écharpe
-RS	\ban\s+wrap\s+dress\b	Une robe croisée
+RS	\ban\s+trenchcoat\b	un trench
+RS	\ban\s+wrap\s+dress\b	une robe portefeuille
 RS	\bthe\s+ambulance\b	l'ambulance
-RS	\bthe\s+box\s+truck\b	le camion de boîte
-RS	\bthe\s+bulldozer\b	le bouddhoc
-RS	\bthe\s+dirt\s+bike\b	le motocross
+RS	\bthe\s+box\s+truck\b	le camion-fourgon
+RS	\bthe\s+bulldozer\b	le bulldozer
+RS	\bthe\s+dirt\s+bike\b	la motocross
 RS	\bthe\s+farm\s+shop\b	la boutique de la ferme
-RS	\bthe\s+golf\s+cart\b	le chariot de golf
-RS	\bthe\s+golf\s+club\b	le bâton de golf
-RS	\bthe\s+hatchback\b	le compact
-RS	\bthe\s+lawnmower\b	le gazon
-RS	\bthe\s+life\s+vest\b	Le gilet de sauvetage
+RS	\bthe\s+golf\s+cart\b	la voiturette de golf
+RS	\bthe\s+golf\s+club\b	le club de golf
+RS	\bthe\s+hatchback\b	la compacte
+RS	\bthe\s+lawnmower\b	la tondeuse
+RS	\bthe\s+life\s+vest\b	le gilet de sauvetage
 RS	\bthe\s+motorbike\b	la moto
-RS	\bthe\s+nightgown\b	le sous-vêtement
+RS	\bthe\s+nightgown\b	la chemise de nuit
 RS	\bthe\s+pawn\s+shop\b	la maison de jeu
-RS	\bthe\s+powerboat\b	la bateaux à moteur
-RS	\bthe\s+rain\s+coat\b	l'eau-de-vie
+RS	\bthe\s+powerboat\b	la vedette
+RS	\bthe\s+rain\s+coat\b	l'imperméable
 RS	\bthe\s+rally\s+car\b	la voiture de rallye
-RS	\bthe\s+speedboat\b	la barque rapide
-RS	\bthe\s+super\s+car\b	le super sportif
-RS	\bthe\s+superbike\b	la moto de sport
-RS	\bthe\s+tow\s+truck\b	la grue
+RS	\bthe\s+speedboat\b	la vedette
+RS	\bthe\s+super\s+car\b	la supercar
+RS	\bthe\s+superbike\b	la moto sportive
+RS	\bthe\s+tow\s+truck\b	la dépanneuse
 RS	\bthe\s+underwear\b	les sous-vêtements
 RS	\bthe\s+warehouse\b	le magasin
-RS	\ba\s+biker\s+vest\b	Un vêtement de chauffeur
-RS	\ba\s+bucket\s+hat\b	un chapeau en cube
-RS	\ba\s+camper\s+van\b	une camionnette de chambres
+RS	\ba\s+biker\s+vest\b	un gilet de motard
+RS	\ba\s+bucket\s+hat\b	un bob
+RS	\ba\s+camper\s+van\b	un camping-car
 RS	\ba\s+cell\s+phone\b	un téléphone portable
-RS	\ba\s+cowboy\s+hat\b	un chapeau de vache
-RS	\ba\s+dump\s+truck\b	un camion à détour
+RS	\ba\s+cowboy\s+hat\b	un chapeau de cow-boy
+RS	\ba\s+dump\s+truck\b	un camion-benne
 RS	\ba\s+farm\s+house\b	une maison de campagne
 RS	\ba\s+farm\s+stand\b	un poste de ferme
 RS	\ba\s+fire\s+truck\b	un camion de pompiers
-RS	\ba\s+flightsuit\b	Un costume de vol
+RS	\ba\s+flightsuit\b	une combinaison de vol
 RS	\ba\s+food\s+stand\b	un poste de nourriture
 RS	\ba\s+food\s+truck\b	un camion de nourriture
 RS	\ba\s+greenhouse\b	une serre
 RS	\ba\s+helicopter\b	un hélicoptère
-RS	\ba\s+hivis\s+vest\b	un vêtement réfléchissant
-RS	\ba\s+mini\s+dress\b	une robe courte
+RS	\ba\s+hivis\s+vest\b	un gilet réfléchissant
+RS	\ba\s+mini\s+dress\b	une mini-robe
 RS	\ba\s+motorcycle\b	une moto
-RS	\ba\s+muscle\s+car\b	un sport classique
-RS	\ba\s+pajama\s+top\b	Une chemise de pyjama
-RS	\ba\s+pirate\s+hat\b	Un chapeau pirate
+RS	\ba\s+muscle\s+car\b	une muscle car
+RS	\ba\s+pajama\s+top\b	un haut de pyjama
+RS	\ba\s+pirate\s+hat\b	un chapeau de pirate
 RS	\ba\s+prop\s+plane\b	un avion à hélice
-RS	\ba\s+respirator\b	un respirateur
+RS	\ba\s+respirator\b	un masque respiratoire
 RS	\ba\s+restaurant\b	un restaurant
 RS	\ba\s+school\s+bus\b	un bus scolaire
-RS	\ba\s+scuba\s+suit\b	un costume de néopréne
-RS	\ba\s+shower\s+cap\b	un chapeau de douche
-RS	\ba\s+sports\s+car\b	un sport
-RS	\ba\s+sunglasses\b	Un verre de soleil
+RS	\ba\s+scuba\s+suit\b	une combinaison de plongée
+RS	\ba\s+shower\s+cap\b	un bonnet de douche
+RS	\ba\s+sports\s+car\b	une voiture de sport
+RS	\ba\s+sunglasses\b	des lunettes de soleil
 RS	\ba\s+superyacht\b	un superyacht
-RS	\ba\s+sweatpants\b	un pantalon de chandale
-RS	\ba\s+sweatshirt\b	une chaussure à soulier
+RS	\ba\s+sweatpants\b	un jogging
+RS	\ba\s+sweatshirt\b	un sweat
 RS	\ba\s+train\s+yard\b	un parc de trains
-RS	\ba\s+trenchcoat\b	une écharpe
-RS	\ba\s+wrap\s+dress\b	Une robe croisée
+RS	\ba\s+trenchcoat\b	un trench
+RS	\ba\s+wrap\s+dress\b	une robe portefeuille
 RS	\ban\s+ambulance\b	une ambulance
-RS	\ban\s+box\s+truck\b	un camion de boîte
-RS	\ban\s+bulldozer\b	un bouddhiste
-RS	\ban\s+dirt\s+bike\b	un motocross
+RS	\ban\s+box\s+truck\b	un camion-fourgon
+RS	\ban\s+bulldozer\b	un bulldozer
+RS	\ban\s+dirt\s+bike\b	une motocross
 RS	\ban\s+farm\s+shop\b	une boutique de ferme
-RS	\ban\s+golf\s+cart\b	un chariot de golf
-RS	\ban\s+golf\s+club\b	un bâton de golf
-RS	\ban\s+hatchback\b	un compact
-RS	\ban\s+lawnmower\b	une gaine
-RS	\ban\s+life\s+vest\b	Un gilet de sauvetage
+RS	\ban\s+golf\s+cart\b	une voiturette de golf
+RS	\ban\s+golf\s+club\b	un club de golf
+RS	\ban\s+hatchback\b	une compacte
+RS	\ban\s+lawnmower\b	une tondeuse
+RS	\ban\s+life\s+vest\b	un gilet de sauvetage
 RS	\ban\s+motorbike\b	une moto
-RS	\ban\s+nightgown\b	un sous-vêtement
+RS	\ban\s+nightgown\b	une chemise de nuit
 RS	\ban\s+pawn\s+shop\b	une maison de jeu
-RS	\ban\s+powerboat\b	une lance à moteur
+RS	\ban\s+powerboat\b	une vedette
 RS	\ban\s+rain\s+coat\b	un imperméable
 RS	\ban\s+rally\s+car\b	une voiture de rallye
-RS	\ban\s+speedboat\b	une bateaux rapide
-RS	\ban\s+super\s+car\b	un super sportif
-RS	\ban\s+superbike\b	une moto de sport
-RS	\ban\s+tow\s+truck\b	une grue
-RS	\ban\s+underwear\b	un sous-vêtement
+RS	\ban\s+speedboat\b	une vedette
+RS	\ban\s+super\s+car\b	une supercar
+RS	\ban\s+superbike\b	une moto sportive
+RS	\ban\s+tow\s+truck\b	une dépanneuse
+RS	\ban\s+underwear\b	des sous-vêtements
 RS	\ban\s+warehouse\b	un entrepôt
 RS	\bthe\s+aircraft\b	l'aéronef
 RS	\bthe\s+airplane\b	l'avion
 RS	\bthe\s+airstrip\b	la piste d'atterrissage
-RS	\bthe\s+army\s+cap\b	le chapeau militaire
+RS	\bthe\s+army\s+cap\b	la casquette militaire
 RS	\bthe\s+backpack\b	le sac à dos
-RS	\bthe\s+boat\s+hat\b	le chapeau de bateau
-RS	\bthe\s+bodysuit\b	le corps
+RS	\bthe\s+boat\s+hat\b	le canotier
+RS	\bthe\s+bodysuit\b	le body
 RS	\bthe\s+building\b	le bâtiment
-RS	\bthe\s+cardigan\b	le cardigane
-RS	\bthe\s+crewneck\b	le maillot à cou rond
+RS	\bthe\s+cardigan\b	le cardigan
+RS	\bthe\s+crewneck\b	le sweat ras du cou
 RS	\bthe\s+crop\s+top\b	le haut court
-RS	\bthe\s+forklift\b	le chargeur
-RS	\bthe\s+g\-string\b	la thange
-RS	\bthe\s+headband\b	le diadème
+RS	\bthe\s+forklift\b	le chariot élévateur
+RS	\bthe\s+g\-string\b	le string
+RS	\bthe\s+headband\b	le bandeau
 RS	\bthe\s+hospital\b	l'hôpital
-RS	\bthe\s+hypercar\b	le hypercoche
-RS	\bthe\s+jumpsuit\b	le singe
-RS	\bthe\s+leggings\b	les mains
-RS	\bthe\s+overalls\b	le singe de travail
-RS	\bthe\s+pool\s+cue\b	le talon de billard
+RS	\bthe\s+hypercar\b	la hypercar
+RS	\bthe\s+jumpsuit\b	la combinaison
+RS	\bthe\s+leggings\b	le legging
+RS	\bthe\s+overalls\b	la salopette
+RS	\bthe\s+pool\s+cue\b	la queue de billard
 RS	\bthe\s+race\s+car\b	la voiture de course
-RS	\bthe\s+sailboat\b	le voile
+RS	\bthe\s+sailboat\b	le voilier
 RS	\bthe\s+seaplane\b	l'hydravion
 RS	\bthe\s+sundress\b	la robe d'été
-RS	\bthe\s+swimsuit\b	le bain
+RS	\bthe\s+swimsuit\b	le maillot de bain
 RS	\ba\s+ambulance\b	une ambulance
-RS	\ba\s+box\s+truck\b	un camion de boîte
-RS	\ba\s+bulldozer\b	un bouddhiste
-RS	\ba\s+dirt\s+bike\b	un motocross
+RS	\ba\s+box\s+truck\b	un camion-fourgon
+RS	\ba\s+bulldozer\b	un bulldozer
+RS	\ba\s+dirt\s+bike\b	une motocross
 RS	\ba\s+farm\s+shop\b	une boutique de ferme
-RS	\ba\s+golf\s+cart\b	un chariot de golf
-RS	\ba\s+hatchback\b	un compact
-RS	\ba\s+lawnmower\b	une gaine
-RS	\ba\s+life\s+vest\b	Un gilet de sauvetage
+RS	\ba\s+golf\s+cart\b	une voiturette de golf
+RS	\ba\s+hatchback\b	une compacte
+RS	\ba\s+lawnmower\b	une tondeuse
+RS	\ba\s+life\s+vest\b	un gilet de sauvetage
 RS	\ba\s+motorbike\b	une moto
-RS	\ba\s+nightgown\b	un sous-vêtement
+RS	\ba\s+nightgown\b	une chemise de nuit
 RS	\ba\s+pawn\s+shop\b	une maison de jeu
-RS	\ba\s+powerboat\b	une lance à moteur
+RS	\ba\s+powerboat\b	une vedette
 RS	\ba\s+rain\s+coat\b	un imperméable
 RS	\ba\s+rally\s+car\b	une voiture de rallye
-RS	\ba\s+speedboat\b	une bateaux rapide
-RS	\ba\s+super\s+car\b	un super sportif
-RS	\ba\s+superbike\b	une moto de sport
-RS	\ba\s+tow\s+truck\b	une grue
-RS	\ba\s+underwear\b	un sous-vêtement
+RS	\ba\s+speedboat\b	une vedette
+RS	\ba\s+super\s+car\b	une supercar
+RS	\ba\s+superbike\b	une moto sportive
+RS	\ba\s+tow\s+truck\b	une dépanneuse
+RS	\ba\s+underwear\b	des sous-vêtements
 RS	\ba\s+warehouse\b	un entrepôt
 RS	\ban\s+aircraft\b	un avion
 RS	\ban\s+airplane\b	Un avion
 RS	\ban\s+airstrip\b	une piste d'atterrissage
-RS	\ban\s+army\s+cap\b	un chapeau militaire
+RS	\ban\s+army\s+cap\b	une casquette militaire
 RS	\ban\s+backpack\b	un sac à dos
-RS	\ban\s+boat\s+hat\b	un chapeau de bateau
-RS	\ban\s+bodysuit\b	Un corps
+RS	\ban\s+boat\s+hat\b	un canotier
+RS	\ban\s+bodysuit\b	un body
 RS	\ban\s+building\b	un bâtiment
-RS	\ban\s+cardigan\b	un cardigane
-RS	\ban\s+crewneck\b	un maillot à cou rond
-RS	\ban\s+crop\s+top\b	un top court
-RS	\ban\s+forklift\b	une chargeuse
-RS	\ban\s+g\-string\b	une thange
-RS	\ban\s+headband\b	une diadème
+RS	\ban\s+cardigan\b	un cardigan
+RS	\ban\s+crewneck\b	un sweat ras du cou
+RS	\ban\s+crop\s+top\b	un haut court
+RS	\ban\s+forklift\b	un chariot élévateur
+RS	\ban\s+g\-string\b	un string
+RS	\ban\s+headband\b	un bandeau
 RS	\ban\s+hospital\b	un hôpital
-RS	\ban\s+hypercar\b	une hypercoche
-RS	\ban\s+jumpsuit\b	Un singe
-RS	\ban\s+leggings\b	une maquette
-RS	\ban\s+overalls\b	un singe de travail
-RS	\ban\s+pool\s+cue\b	un billard à billard
+RS	\ban\s+hypercar\b	une hypercar
+RS	\ban\s+jumpsuit\b	une combinaison
+RS	\ban\s+leggings\b	un legging
+RS	\ban\s+overalls\b	une salopette
+RS	\ban\s+pool\s+cue\b	une queue de billard
 RS	\ban\s+race\s+car\b	une voiture de course
 RS	\ban\s+sailboat\b	un voilier
 RS	\ban\s+seaplane\b	un hydravion
-RS	\ban\s+sundress\b	Une robe d'été
-RS	\ban\s+swimsuit\b	un bain
-RS	\bthe\s+airboat\b	le hydrodeslicateur
+RS	\ban\s+sundress\b	une robe d'été
+RS	\ban\s+swimsuit\b	un maillot de bain
+RS	\bthe\s+airboat\b	l'hydroglisseur
 RS	\bthe\s+airport\b	l'aéroport
-RS	\bthe\s+bandana\b	le mouchoir
+RS	\bthe\s+bandana\b	le bandana
 RS	\bthe\s+bicycle\b	le vélo
-RS	\bthe\s+big\s+rig\b	Le trailer
-RS	\bthe\s+chopper\b	la moto chopper
+RS	\bthe\s+big\s+rig\b	le semi-remorque
+RS	\bthe\s+chopper\b	l'hélicoptère
 RS	\bthe\s+classic\b	Le classique
 RS	\bthe\s+compact\b	le compact
 RS	\bthe\s+complex\b	le complexe
-RS	\bthe\s+costume\b	Le déguisement
-RS	\bthe\s+crowbar\b	le levier
+RS	\bthe\s+costume\b	le déguisement
+RS	\bthe\s+crowbar\b	le pied-de-biche
 RS	\bthe\s+firearm\b	l'arme à feu
 RS	\bthe\s+glasses\b	les lunettes
 RS	\bthe\s+handgun\b	le pistolet
-RS	\bthe\s+joggers\b	les pantalons de chandale
-RS	\bthe\s+minivan\b	le volume de voiture
+RS	\bthe\s+joggers\b	le jogging
+RS	\bthe\s+minivan\b	le monospace
 RS	\bthe\s+officer\b	l'officier
 RS	\bthe\s+problem\b	Le problème
 RS	\bthe\s+scooter\b	le scooter
-RS	\bthe\s+shotgun\b	la fusée
+RS	\bthe\s+shotgun\b	le fusil à pompe
 RS	\bthe\s+stadium\b	le stade
-RS	\bthe\s+tanktop\b	la chemise de tirant
+RS	\bthe\s+tanktop\b	le débardeur
 RS	\bthe\s+tractor\b	le tracteur
 RS	\bthe\s+uniform\b	l'uniforme
 RS	\bthe\s+vehicle\b	le véhicule
 RS	\ba\s+aircraft\b	un avion
 RS	\ba\s+airplane\b	Un avion
 RS	\ba\s+airstrip\b	une piste d'atterrissage
-RS	\ba\s+army\s+cap\b	un chapeau militaire
+RS	\ba\s+army\s+cap\b	une casquette militaire
 RS	\ba\s+backpack\b	un sac à dos
-RS	\ba\s+boat\s+hat\b	un chapeau de bateau
-RS	\ba\s+bodysuit\b	Un corps
+RS	\ba\s+boat\s+hat\b	un canotier
+RS	\ba\s+bodysuit\b	un body
 RS	\ba\s+building\b	un bâtiment
-RS	\ba\s+cardigan\b	un cardigane
-RS	\ba\s+crewneck\b	un maillot à cou rond
-RS	\ba\s+crop\s+top\b	un top court
-RS	\ba\s+forklift\b	une chargeuse
-RS	\ba\s+g\-string\b	une thange
-RS	\ba\s+headband\b	une diadème
+RS	\ba\s+cardigan\b	un cardigan
+RS	\ba\s+crewneck\b	un sweat ras du cou
+RS	\ba\s+crop\s+top\b	un haut court
+RS	\ba\s+forklift\b	un chariot élévateur
+RS	\ba\s+g\-string\b	un string
+RS	\ba\s+headband\b	un bandeau
 RS	\ba\s+hospital\b	un hôpital
-RS	\ba\s+hypercar\b	une hypercoche
-RS	\ba\s+jumpsuit\b	Un singe
-RS	\ba\s+leggings\b	une maquette
-RS	\ba\s+overalls\b	un singe de travail
+RS	\ba\s+hypercar\b	une hypercar
+RS	\ba\s+jumpsuit\b	une combinaison
+RS	\ba\s+leggings\b	un legging
+RS	\ba\s+overalls\b	une salopette
 RS	\ba\s+race\s+car\b	une voiture de course
 RS	\ba\s+sailboat\b	un voilier
 RS	\ba\s+seaplane\b	un hydravion
-RS	\ba\s+sundress\b	Une robe d'été
-RS	\ba\s+swimsuit\b	un bain
-RS	\ban\s+airboat\b	un hydrodeslicateur
+RS	\ba\s+sundress\b	une robe d'été
+RS	\ba\s+swimsuit\b	un maillot de bain
+RS	\ban\s+airboat\b	un hydroglisseur
 RS	\ban\s+airport\b	un aéroport
-RS	\ban\s+bandana\b	un mouchoir
+RS	\ban\s+bandana\b	un bandana
 RS	\ban\s+bicycle\b	un vélo
-RS	\ban\s+big\s+rig\b	Une remorque
-RS	\ban\s+chopper\b	une moto chopper
+RS	\ban\s+big\s+rig\b	un semi-remorque
+RS	\ban\s+chopper\b	un hélicoptère
 RS	\ban\s+classic\b	Un classique
 RS	\ban\s+compact\b	un compact
 RS	\ban\s+complex\b	un complexe
-RS	\ban\s+costume\b	Un déguisement
-RS	\ban\s+crowbar\b	une levure
+RS	\ban\s+costume\b	un déguisement
+RS	\ban\s+crowbar\b	un pied-de-biche
 RS	\ban\s+firearm\b	une arme à feu
-RS	\ban\s+glasses\b	Une lunette
-RS	\ban\s+handgun\b	Une arme à feu
-RS	\ban\s+joggers\b	un pantalon de chandale
-RS	\ban\s+minivan\b	un volume à roulettes
+RS	\ban\s+glasses\b	des lunettes
+RS	\ban\s+handgun\b	un pistolet
+RS	\ban\s+joggers\b	un jogging
+RS	\ban\s+minivan\b	un monospace
 RS	\ban\s+officer\b	un officier
 RS	\ban\s+scooter\b	un scooter
-RS	\ban\s+shotgun\b	une fusillade
+RS	\ban\s+shotgun\b	un fusil à pompe
 RS	\ban\s+stadium\b	un stade
-RS	\ban\s+tanktop\b	une chemise de tirant
+RS	\ban\s+tanktop\b	un débardeur
 RS	\ban\s+tractor\b	un tracteur
-RS	\ban\s+uniform\b	Un uniforme
+RS	\ban\s+uniform\b	un uniforme
 RS	\ban\s+vehicle\b	un véhicule
-RS	\bthe\s+beanie\b	le chapeau de pointe
-RS	\bthe\s+bikini\b	Le bikini
-RS	\bthe\s+blazer\b	l'américaine
-RS	\bthe\s+blouse\b	la chemise
+RS	\bthe\s+beanie\b	le bonnet
+RS	\bthe\s+bikini\b	le bikini
+RS	\bthe\s+blazer\b	le blazer
+RS	\bthe\s+blouse\b	le chemisier
 RS	\bthe\s+bottle\b	la bouteille
-RS	\bthe\s+boxers\b	Le boxeur
-RS	\bthe\s+briefs\b	les sous-vêtements
-RS	\bthe\s+chinos\b	les pantalons chinois
+RS	\bthe\s+boxers\b	le caleçon
+RS	\bthe\s+briefs\b	le slip
+RS	\bthe\s+chinos\b	le chino
 RS	\bthe\s+clinic\b	la clinique
 RS	\bthe\s+corset\b	le corset
 RS	\bthe\s+custom\b	le personnalisé
-RS	\bthe\s+digger\b	le creuseur
+RS	\bthe\s+digger\b	la pelleteuse
 RS	\bthe\s+e\-bike\b	le vélo électrique
-RS	\bthe\s+fedora\b	le chapeau fédéral
+RS	\bthe\s+fedora\b	le fedora
 RS	\bthe\s+female\b	la femme
-RS	\bthe\s+fleece\b	le revêtement polaire
+RS	\bthe\s+fleece\b	la polaire
 RS	\bthe\s+garage\b	le garage
 RS	\bthe\s+hammer\b	le marteau
-RS	\bthe\s+hearse\b	la voiture funéraire
+RS	\bthe\s+hearse\b	le corbillard
 RS	\bthe\s+helmet\b	le casque
-RS	\bthe\s+hoodie\b	le chapeau à chapeau
+RS	\bthe\s+hoodie\b	le sweat à capuche
 RS	\bthe\s+jacket\b	la veste
-RS	\bthe\s+khakis\b	les pantalons caqui
-RS	\bthe\s+mallet\b	le mazout
+RS	\bthe\s+khakis\b	le pantalon kaki
+RS	\bthe\s+mallet\b	le maillet
 RS	\bthe\s+person\b	la personne
-RS	\bthe\s+pickup\b	la camionnette
+RS	\bthe\s+pickup\b	le pick-up
 RS	\bthe\s+pistol\b	le pistolet
 RS	\bthe\s+quarry\b	la carrière
-RS	\bthe\s+romper\b	le singe
-RS	\bthe\s+scrubs\b	le pyjama de toilette
-RS	\bthe\s+shorts\b	les pantalons courts
-RS	\bthe\s+shovel\b	la paille
-RS	\bthe\s+tights\b	les chaussettes
-RS	\bthe\s+tophat\b	La blague
-RS	\bthe\s+tshirt\b	la chemise
+RS	\bthe\s+romper\b	le combishort
+RS	\bthe\s+scrubs\b	la blouse médicale
+RS	\bthe\s+shorts\b	le short
+RS	\bthe\s+shovel\b	la pelle
+RS	\bthe\s+tights\b	les collants
+RS	\bthe\s+tophat\b	le haut-de-forme
+RS	\bthe\s+tshirt\b	le t-shirt
 RS	\bthe\s+victim\b	la victime
 RS	\bthe\s+weapon\b	l'arme
 RS	\bthe\s+wrench\b	la clé anglaise
-RS	\ba\s+airboat\b	un hydrodeslicateur
+RS	\ba\s+airboat\b	un hydroglisseur
 RS	\ba\s+airport\b	un aéroport
-RS	\ba\s+bandana\b	un mouchoir
+RS	\ba\s+bandana\b	un bandana
 RS	\ba\s+bicycle\b	un vélo
-RS	\ba\s+big\s+rig\b	Une remorque
-RS	\ba\s+chopper\b	une moto chopper
+RS	\ba\s+big\s+rig\b	un semi-remorque
+RS	\ba\s+chopper\b	un hélicoptère
 RS	\ba\s+classic\b	Un classique
 RS	\ba\s+compact\b	un compact
 RS	\ba\s+complex\b	un complexe
-RS	\ba\s+costume\b	Un déguisement
+RS	\ba\s+costume\b	un déguisement
 RS	\ba\s+firearm\b	une arme à feu
-RS	\ba\s+glasses\b	Une lunette
-RS	\ba\s+joggers\b	un pantalon de chandale
-RS	\ba\s+minivan\b	un volume à roulettes
+RS	\ba\s+glasses\b	des lunettes
+RS	\ba\s+joggers\b	un jogging
+RS	\ba\s+minivan\b	un monospace
 RS	\ba\s+officer\b	un officier
 RS	\ba\s+scooter\b	un scooter
 RS	\ba\s+stadium\b	un stade
-RS	\ba\s+tanktop\b	une chemise de tirant
+RS	\ba\s+tanktop\b	un débardeur
 RS	\ba\s+tractor\b	un tracteur
-RS	\ba\s+uniform\b	Un uniforme
+RS	\ba\s+uniform\b	un uniforme
 RS	\ba\s+vehicle\b	un véhicule
-RS	\ban\s+beanie\b	un chapeau de pointe
-RS	\ban\s+bikini\b	Un bikini
-RS	\ban\s+blazer\b	une américaine
-RS	\ban\s+blouse\b	Une chemise
+RS	\ban\s+beanie\b	un bonnet
+RS	\ban\s+bikini\b	un bikini
+RS	\ban\s+blazer\b	un blazer
+RS	\ban\s+blouse\b	un chemisier
 RS	\ban\s+bottle\b	une bouteille
-RS	\ban\s+boxers\b	Un boxeur
-RS	\ban\s+briefs\b	Un pantalon
-RS	\ban\s+chinos\b	Un pantalon chinois
+RS	\ban\s+boxers\b	un caleçon
+RS	\ban\s+briefs\b	un slip
+RS	\ban\s+chinos\b	un chino
 RS	\ban\s+clinic\b	une clinique
-RS	\ban\s+corset\b	un corsé
+RS	\ban\s+corset\b	un corset
 RS	\ban\s+custom\b	une personnalisation
-RS	\ban\s+digger\b	une excavatrice
+RS	\ban\s+digger\b	une pelleteuse
 RS	\ban\s+e\-bike\b	un vélo électrique
-RS	\ban\s+fedora\b	Un chapeau fédora
+RS	\ban\s+fedora\b	un fedora
 RS	\ban\s+female\b	une femme
-RS	\ban\s+fleece\b	une couche polaire
+RS	\ban\s+fleece\b	une polaire
 RS	\ban\s+garage\b	un garage
 RS	\ban\s+hammer\b	un marteau
-RS	\ban\s+hearse\b	Une voiture funéraire
+RS	\ban\s+hearse\b	un corbillard
 RS	\ban\s+helmet\b	un casque
-RS	\ban\s+hoodie\b	un sweatshirt à capuche
-RS	\ban\s+jacket\b	Une veste
-RS	\ban\s+khakis\b	un pantalon de caqui
-RS	\ban\s+mallet\b	un mazout
+RS	\ban\s+hoodie\b	un sweat à capuche
+RS	\ban\s+jacket\b	une veste
+RS	\ban\s+khakis\b	un pantalon kaki
+RS	\ban\s+mallet\b	un maillet
 RS	\ban\s+person\b	une personne
-RS	\ban\s+pickup\b	une camionnette
-RS	\ban\s+pistol\b	Une arme à feu
+RS	\ban\s+pickup\b	un pick-up
+RS	\ban\s+pistol\b	un pistolet
 RS	\ban\s+quarry\b	une carrière
-RS	\ban\s+romper\b	Un singe
-RS	\ban\s+scrubs\b	un pyjama de toilette
-RS	\ban\s+shorts\b	un pantalon court
-RS	\ban\s+shovel\b	une paille
-RS	\ban\s+tights\b	une chaussette
-RS	\ban\s+tophat\b	Une blague
-RS	\ban\s+tshirt\b	Une chemise
+RS	\ban\s+romper\b	un combishort
+RS	\ban\s+scrubs\b	une blouse médicale
+RS	\ban\s+shorts\b	un short
+RS	\ban\s+shovel\b	une pelle
+RS	\ban\s+tights\b	des collants
+RS	\ban\s+tophat\b	un haut-de-forme
+RS	\ban\s+tshirt\b	un t-shirt
 RS	\ban\s+victim\b	une victime
 RS	\ban\s+weapon\b	Une arme
 RS	\ban\s+wrench\b	une clé anglaise
-RS	\bthe\s+coach\b	le bus
-RS	\bthe\s+coupe\b	le coupon
+RS	\bthe\s+coach\b	l'autocar
+RS	\bthe\s+coupe\b	le coupé
 RS	\bthe\s+diner\b	la cafétéria
 RS	\bthe\s+dress\b	la robe
 RS	\bthe\s+field\b	le champ
 RS	\bthe\s+hotel\b	l'hôtel
-RS	\bthe\s+jeans\b	le vaqueros
+RS	\bthe\s+jeans\b	le jean
 RS	\bthe\s+kayak\b	le kayak
 RS	\bthe\s+knife\b	le couteau
 RS	\bthe\s+motel\b	Le motel
-RS	\bthe\s+pants\b	les pantalons
+RS	\bthe\s+pants\b	le pantalon
 RS	\bthe\s+phone\b	le téléphone
 RS	\bthe\s+plane\b	l'avion
 RS	\bthe\s+rifle\b	Le fusil
-RS	\bthe\s+sedan\b	le sédan
-RS	\bthe\s+shawl\b	le chal
+RS	\bthe\s+sedan\b	la berline
+RS	\bthe\s+shawl\b	le châle
 RS	\bthe\s+shirt\b	la chemise
 RS	\bthe\s+skirt\b	la jupe
 RS	\bthe\s+store\b	le magasin
 RS	\bthe\s+teddy\b	le corps
-RS	\bthe\s+thong\b	la thange
+RS	\bthe\s+thong\b	le string
 RS	\bthe\s+truck\b	le camion
-RS	\bthe\s+tunic\b	la robe
-RS	\bthe\s+visor\b	la visère
+RS	\bthe\s+tunic\b	la tunique
+RS	\bthe\s+visor\b	la visière
 RS	\bthe\s+yacht\b	le yacht
-RS	\ba\s+beanie\b	un chapeau de pointe
-RS	\ba\s+bikini\b	Un bikini
-RS	\ba\s+blazer\b	une américaine
-RS	\ba\s+blouse\b	Une chemise
+RS	\ba\s+beanie\b	un bonnet
+RS	\ba\s+bikini\b	un bikini
+RS	\ba\s+blazer\b	un blazer
+RS	\ba\s+blouse\b	un chemisier
 RS	\ba\s+bottle\b	une bouteille
-RS	\ba\s+boxers\b	Un boxeur
-RS	\ba\s+briefs\b	Un pantalon
-RS	\ba\s+chinos\b	Un pantalon chinois
+RS	\ba\s+boxers\b	un caleçon
+RS	\ba\s+briefs\b	un slip
+RS	\ba\s+chinos\b	un chino
 RS	\ba\s+clinic\b	une clinique
-RS	\ba\s+corset\b	un corsé
+RS	\ba\s+corset\b	un corset
 RS	\ba\s+custom\b	une personnalisation
-RS	\ba\s+digger\b	une excavatrice
+RS	\ba\s+digger\b	une pelleteuse
 RS	\ba\s+e\-bike\b	un vélo électrique
-RS	\ba\s+fedora\b	Un chapeau fédora
+RS	\ba\s+fedora\b	un fedora
 RS	\ba\s+female\b	une femme
-RS	\ba\s+fleece\b	une couche polaire
+RS	\ba\s+fleece\b	une polaire
 RS	\ba\s+garage\b	un garage
 RS	\ba\s+hammer\b	un marteau
-RS	\ba\s+hearse\b	Une voiture funéraire
+RS	\ba\s+hearse\b	un corbillard
 RS	\ba\s+helmet\b	un casque
-RS	\ba\s+hoodie\b	un sweatshirt à capuche
-RS	\ba\s+jacket\b	Une veste
-RS	\ba\s+khakis\b	un pantalon de caqui
+RS	\ba\s+hoodie\b	un sweat à capuche
+RS	\ba\s+jacket\b	une veste
+RS	\ba\s+khakis\b	un pantalon kaki
 RS	\ba\s+person\b	une personne
-RS	\ba\s+pickup\b	une camionnette
-RS	\ba\s+pistol\b	Une arme à feu
+RS	\ba\s+pickup\b	un pick-up
+RS	\ba\s+pistol\b	un pistolet
 RS	\ba\s+quarry\b	une carrière
-RS	\ba\s+romper\b	Un singe
-RS	\ba\s+scrubs\b	un pyjama de toilette
-RS	\ba\s+shorts\b	un pantalon court
-RS	\ba\s+tights\b	une chaussette
-RS	\ba\s+tophat\b	Une blague
-RS	\ba\s+tshirt\b	Une chemise
+RS	\ba\s+romper\b	un combishort
+RS	\ba\s+scrubs\b	une blouse médicale
+RS	\ba\s+shorts\b	un short
+RS	\ba\s+tights\b	des collants
+RS	\ba\s+tophat\b	un haut-de-forme
+RS	\ba\s+tshirt\b	un t-shirt
 RS	\ba\s+victim\b	une victime
 RS	\ba\s+weapon\b	Une arme
-RS	\ban\s+coach\b	Un bus
+RS	\ban\s+coach\b	un autocar
 RS	\ban\s+coupe\b	un coupé
 RS	\ban\s+diner\b	une cafétéria
-RS	\ban\s+dress\b	Une robe
+RS	\ban\s+dress\b	une robe
 RS	\ban\s+field\b	un champ
 RS	\ban\s+hotel\b	un hôtel
-RS	\ban\s+jeans\b	un cow-boy
+RS	\ban\s+jeans\b	un jean
 RS	\ban\s+kayak\b	un kayak
 RS	\ban\s+knife\b	un couteau
 RS	\ban\s+motel\b	Un motel
 RS	\ban\s+pants\b	un pantalon
-RS	\ban\s+phone\b	Un téléphone
+RS	\ban\s+phone\b	un téléphone
 RS	\ban\s+plane\b	Un avion
 RS	\ban\s+rifle\b	Un fusil
-RS	\ban\s+sedan\b	Une voiture de sport
-RS	\ban\s+shawl\b	un chal
-RS	\ban\s+shirt\b	Une chemise
+RS	\ban\s+sedan\b	une berline
+RS	\ban\s+shawl\b	un châle
+RS	\ban\s+shirt\b	une chemise
 RS	\ban\s+skirt\b	une jupe
 RS	\ban\s+store\b	une boutique
 RS	\ban\s+teddy\b	Un corps
-RS	\ban\s+thong\b	une thange
+RS	\ban\s+thong\b	un string
 RS	\ban\s+truck\b	un camion
-RS	\ban\s+tunic\b	une robe
-RS	\ban\s+visor\b	une vis
+RS	\ban\s+tunic\b	une tunique
+RS	\ban\s+visor\b	une visière
 RS	\ban\s+yacht\b	un yacht
 RS	\bthe\s+bank\b	le banque
 RS	\bthe\s+barn\b	le grenier
@@ -12135,37 +12200,37 @@ RS	\bthe\s+mall\b	le centre commercial
 RS	\bthe\s+mask\b	le masque
 RS	\bthe\s+park\b	le parc
 RS	\bthe\s+pipe\b	le tuyau
-RS	\bthe\s+polo\b	le pôle
+RS	\bthe\s+polo\b	le polo
 RS	\bthe\s+pool\b	la piscine
-RS	\bthe\s+robe\b	le bourdonnement
-RS	\bthe\s+semi\b	Le trailer
+RS	\bthe\s+robe\b	le peignoir
+RS	\bthe\s+semi\b	le semi-remorque
 RS	\bthe\s+suit\b	le costume
-RS	\bthe\s+tank\b	le réservoir
+RS	\bthe\s+tank\b	le char
 RS	\bthe\s+taxi\b	le taxi
 RS	\bthe\s+unit\b	l'unité
-RS	\bthe\s+vest\b	le vêtement
-RS	\ba\s+coach\b	Un bus
+RS	\bthe\s+vest\b	le gilet
+RS	\ba\s+coach\b	un autocar
 RS	\ba\s+coupe\b	un coupé
 RS	\ba\s+diner\b	une cafétéria
-RS	\ba\s+dress\b	Une robe
+RS	\ba\s+dress\b	une robe
 RS	\ba\s+field\b	un champ
 RS	\ba\s+hotel\b	un hôtel
-RS	\ba\s+jeans\b	un cow-boy
+RS	\ba\s+jeans\b	un jean
 RS	\ba\s+kayak\b	un kayak
 RS	\ba\s+motel\b	Un motel
 RS	\ba\s+pants\b	un pantalon
-RS	\ba\s+phone\b	Un téléphone
+RS	\ba\s+phone\b	un téléphone
 RS	\ba\s+plane\b	Un avion
-RS	\ba\s+sedan\b	Une voiture de sport
-RS	\ba\s+shawl\b	un chal
-RS	\ba\s+shirt\b	Une chemise
+RS	\ba\s+sedan\b	une berline
+RS	\ba\s+shawl\b	un châle
+RS	\ba\s+shirt\b	une chemise
 RS	\ba\s+skirt\b	une jupe
 RS	\ba\s+store\b	une boutique
 RS	\ba\s+teddy\b	Un corps
-RS	\ba\s+thong\b	une thange
+RS	\ba\s+thong\b	un string
 RS	\ba\s+truck\b	un camion
-RS	\ba\s+tunic\b	une robe
-RS	\ba\s+visor\b	une vis
+RS	\ba\s+tunic\b	une tunique
+RS	\ba\s+visor\b	une visière
 RS	\ba\s+yacht\b	un yacht
 RS	\ban\s+bank\b	une banque
 RS	\ban\s+barn\b	un grenier
@@ -12178,33 +12243,33 @@ RS	\ban\s+cash\b	un montant de trésorerie
 RS	\ban\s+club\b	un club
 RS	\ban\s+coat\b	un manteau
 RS	\ban\s+farm\b	une ferme
-RS	\ban\s+male\b	Un homme
+RS	\ban\s+male\b	un homme
 RS	\ban\s+mall\b	un centre commercial
 RS	\ban\s+mask\b	un masque
 RS	\ban\s+park\b	un parc
 RS	\ban\s+pipe\b	un tuyau
-RS	\ban\s+polo\b	un pôle
+RS	\ban\s+polo\b	un polo
 RS	\ban\s+pool\b	une piscine
-RS	\ban\s+robe\b	Un bourreau
-RS	\ban\s+semi\b	Une remorque
-RS	\ban\s+suit\b	Un costume
-RS	\ban\s+tank\b	Un char
+RS	\ban\s+robe\b	un peignoir
+RS	\ban\s+semi\b	un semi-remorque
+RS	\ban\s+suit\b	un costume
+RS	\ban\s+tank\b	un char
 RS	\ban\s+taxi\b	Un taxi
 RS	\ban\s+unit\b	une unité
-RS	\ban\s+vest\b	Un vêtement
-RS	\bthe\s+atv\b	le VTA
-RS	\bthe\s+bag\b	la boîte
+RS	\ban\s+vest\b	un gilet
+RS	\bthe\s+atv\b	le quad
+RS	\bthe\s+bag\b	le sac
 RS	\bthe\s+bar\b	Le bar
-RS	\bthe\s+bat\b	le bat
-RS	\bthe\s+bmx\b	la BMX
+RS	\bthe\s+bat\b	la batte
+RS	\bthe\s+bmx\b	le BMX
 RS	\bthe\s+box\b	la boîte
-RS	\bthe\s+bra\b	le supporteur
+RS	\bthe\s+bra\b	le soutien-gorge
 RS	\bthe\s+bus\b	le bus
 R	\bthe\s+car\b	la voiture
 RS	\bthe\s+gun\b	l'arme à feu
 RS	\bthe\s+hat\b	le chapeau
-RS	\bthe\s+jet\b	l'avion à réaction
-RS	\bthe\s+pwc\b	la moto d'eau
+RS	\bthe\s+jet\b	le jet
+RS	\bthe\s+pwc\b	le jet-ski
 RS	\bthe\s+suv\b	le SUV
 RS	\bthe\s+tie\b	la cravate
 RS	\bthe\s+top\b	le haut
@@ -12219,54 +12284,54 @@ RS	\ba\s+cash\b	un montant de trésorerie
 RS	\ba\s+club\b	un club
 RS	\ba\s+coat\b	un manteau
 RS	\ba\s+farm\b	une ferme
-RS	\ba\s+male\b	Un homme
+RS	\ba\s+male\b	un homme
 RS	\ba\s+mall\b	un centre commercial
 RS	\ba\s+mask\b	un masque
 RS	\ba\s+park\b	un parc
-RS	\ba\s+polo\b	un pôle
+RS	\ba\s+polo\b	un polo
 RS	\ba\s+pool\b	une piscine
-RS	\ba\s+robe\b	Un bourreau
-RS	\ba\s+semi\b	Une remorque
-RS	\ba\s+suit\b	Un costume
-RS	\ba\s+tank\b	Un char
+RS	\ba\s+robe\b	un peignoir
+RS	\ba\s+semi\b	un semi-remorque
+RS	\ba\s+suit\b	un costume
+RS	\ba\s+tank\b	un char
 RS	\ba\s+taxi\b	Un taxi
 RS	\ba\s+unit\b	une unité
-RS	\ba\s+vest\b	Un vêtement
-RS	\ban\s+atv\b	une ATV
+RS	\ba\s+vest\b	un gilet
+RS	\ban\s+atv\b	un quad
 RS	\ban\s+bag\b	un sac
 RS	\ban\s+bar\b	Un bar
-RS	\ban\s+bat\b	Un bâton
-RS	\ban\s+bmx\b	une BMX
+RS	\ban\s+bat\b	une batte
+RS	\ban\s+bmx\b	un BMX
 RS	\ban\s+box\b	une boîte
-RS	\ban\s+bra\b	un supporteur
+RS	\ban\s+bra\b	un soutien-gorge
 RS	\ban\s+bus\b	Un bus
 RS	\ban\s+car\b	une voiture
 RS	\ban\s+gun\b	une arme à feu
-RS	\ban\s+hat\b	Un chapeau
-RS	\ban\s+jet\b	un avion à réaction
-RS	\ban\s+pwc\b	une moto aquatique
-RS	\ban\s+suv\b	Un SUV
+RS	\ban\s+hat\b	un chapeau
+RS	\ban\s+jet\b	un jet
+RS	\ban\s+pwc\b	un jet-ski
+RS	\ban\s+suv\b	un SUV
 RS	\ban\s+tie\b	une cravate
-RS	\ban\s+top\b	un top
+RS	\ban\s+top\b	un haut
 RS	\ban\s+van\b	une camionnette
-RS	\bthe\s+rv\b	la caravane
-RS	\ba\s+atv\b	une ATV
+RS	\bthe\s+rv\b	le camping-car
+RS	\ba\s+atv\b	un quad
 RS	\ba\s+bag\b	un sac
 RS	\ba\s+bar\b	Un bar
-RS	\ba\s+bmx\b	une BMX
+RS	\ba\s+bmx\b	un BMX
 RS	\ba\s+box\b	une boîte
-RS	\ba\s+bra\b	un supporteur
+RS	\ba\s+bra\b	un soutien-gorge
 RS	\ba\s+bus\b	Un bus
 RS	\ba\s+car\b	une voiture
 RS	\ba\s+gun\b	une arme à feu
-RS	\ba\s+hat\b	Un chapeau
-RS	\ba\s+jet\b	un avion à réaction
-RS	\ba\s+pwc\b	une moto aquatique
-RS	\ba\s+suv\b	Un SUV
+RS	\ba\s+hat\b	un chapeau
+RS	\ba\s+jet\b	un jet
+RS	\ba\s+pwc\b	un jet-ski
+RS	\ba\s+suv\b	un SUV
 RS	\ba\s+tie\b	une cravate
-RS	\ba\s+top\b	un top
-RS	\ban\s+rv\b	une caravane
-RS	\ba\s+rv\b	une caravane
+RS	\ba\s+top\b	un haut
+RS	\ban\s+rv\b	un camping-car
+RS	\ba\s+rv\b	un camping-car
 RS	\bspecific\s+building\s+with\s+address\s+\-\s+enterable\s+only\b	bâtiment spécifique avec adresse - uniquement accessible
 RS	\bspecific\s+building\s+\-\s+enterable\s+only\b	bâtiment spécifique - uniquement accessible
 RS	\ba\s+ethnicity\s+presenting\s+gender\b	Le sexe apparent de l'ethnie
@@ -12292,7 +12357,7 @@ RS	\bcoast\s+guard\s+building\b	bâtiment de la garde côtière
 RS	\bmultiple\s+suspects\s+is\b	Plusieurs suspects sont
 RS	\babandoned\s+warehouse\b	entrepôt abandonné
 RS	\belectric\s+motorcycle\b	moto électrique
-RS	\bpersonal\s+watercraft\b	moteur à eau
+RS	\bpersonal\s+watercraft\b	jet-ski
 RS	\bthe\s+industrial\s+area\b	la zone industrielle
 RS	\bthe\s+industrial\s+dock\b	le quai industriel
 RS	\bthe\s+industrial\s+yard\b	la cour industrielle
@@ -12305,7 +12370,7 @@ RS	\banother\s+suspect\s+is\b	Un autre suspect est
 RS	\bapartment\s+building\b	bâtiment d'appartements
 RS	\bchannel\s+four\s+seven\b	canal quatre sept
 RS	\bchannel\s+nine\s+three\b	canal neuf trois
-RS	\bclassic\s+sports\s+car\b	sport classique
+RS	\bclassic\s+sports\s+car\b	voiture de sport classique
 RS	\bfirefighter\s+helmet\b	casque de pompier
 RS	\bmilitary\s+transport\b	transport militaire
 RS	\bsuspect\s+descriptor\b	décrivain du suspect
@@ -12339,17 +12404,17 @@ RS	\bthe\s+hen\s+coop\s+shed\b	la cocotte des poules
 RS	\ba\s+aircraft\s+class\b	une classe d'aéronef
 RS	\bautomobile\s+model\b	modèle de voiture
 RS	\bboat\s+speed\s+knots\b	vitesse du navire à des nœuds
-RS	\bbrightly\s+colored\b	de couleurs vives
+RS	\bbrightly\s+colored\b	de couleur vive
 RS	\bchannel\s+six\s+nine\b	canal six neuf
 RS	\belectric\s+vehicle\b	véhicule électrique
-RS	\bfirefighter\s+coat\b	Couvertures de chaussures de pompiers
+RS	\bfirefighter\s+coat\b	manteau de pompier
 RS	\bfirst\s+suspect\s+is\b	Le premier suspect est
 RS	\bmilitary\s+chopper\b	hélicoptère militaire
-RS	\bmobility\s+scooter\b	scooter de mobilité
+RS	\bmobility\s+scooter\b	scooter électrique
 RS	\bouter\s+right\s+lane\b	voie droite extérieure
 RS	\bpolice\s+unit\s+name\b	nom de l'unité de police
 RS	\bprison\s+transport\b	transport pénitentiaire
-RS	\briding\s+lawnmower\b	moissonneur d'herbe
+RS	\briding\s+lawnmower\b	tondeuse
 RS	\bthe\s+dragon\s+mural\b	Le mur du dragon
 RS	\bthe\s+liquor\s+store\b	le magasin de boissons alcoolisées
 RS	\bthird\s+suspect\s+is\b	Le troisième suspect est
@@ -12360,30 +12425,30 @@ RS	\bdirection\s+bound\b	adresse
 RS	\bdistrict\s+number\b	numéro de district
 RS	\bfootball\s+helmet\b	casque de football américain
 RS	\bgang\s+affiliated\b	de la bande
-RS	\bice\s+cream\s+truck\b	camion de glace
+RS	\bice\s+cream\s+truck\b	camion de glaces
 RS	\bindustrial\s+unit\b	Unité industrielle
-RS	\bmasquerade\s+mask\b	Masque de carnaval
+RS	\bmasquerade\s+mask\b	masque de carnaval
 RS	\bmilitary\s+vessel\b	navire militaire
-RS	\boffroad\s+vehicle\b	véhicule hors-terrain
+RS	\boffroad\s+vehicle\b	tout-terrain
 RS	\bspecial\s+vehicle\b	véhicule spécial
 RS	\bstreet\s+crossing\b	croisement de rue
 RS	\bsuspect\s+vehicle\b	véhicule suspect
-RS	\bswimming\s+shorts\b	salle de bain
+RS	\bswimming\s+shorts\b	short de bain
 RS	\bthe\s+picnic\s+area\b	la zone de pique-nique
 RS	\bthe\s+public\s+park\b	le parc public
 RS	\bthe\s+quarry\s+lake\b	le lac de la mine
 RS	\bthe\s+radio\s+tower\b	la tour de radio
 RS	\bthe\s+water\s+tower\b	la tour d'eau
-RS	\btractor\s+trailer\b	roulettes
+RS	\btractor\s+trailer\b	semi-remorque
 RS	\butility\s+vehicle\b	véhicule utilitaire
 RS	\ba\s+staff\s+member\b	un membre du personnel
 RS	\ba\s+weapon\s+class\b	une sorte d'arme
 RS	\bbicycle\s+helmet\b	casque de vélo
 RS	\bchannel\s+number\b	numéro de canal
 RS	\bcocktail\s+dress\b	robe de cocktail
-RS	\bdelivery\s+truck\b	camion de distribution
+RS	\bdelivery\s+truck\b	camion de livraison
 RS	\blight\s+clothing\b	vêtements blancs
-RS	\bluxury\s+vehicle\b	Véhicule de luxe
+RS	\bluxury\s+vehicle\b	véhicule de luxe
 RS	\bone\s+suspect\s+is\b	Un suspect est
 RS	\bparking\s+garage\b	Parking
 RS	\bpolice\s+station\b	poste de police
@@ -12392,157 +12457,157 @@ RS	\bsuspect\s+height\b	hauteur du suspect
 RS	\bthe\s+cell\s+tower\b	la tour de téléphonie
 RS	\bunusual\s+outfit\b	ensemble inhabituel
 RS	\bair\s+unit\s+name\b	nom de l'unité aérienne
-RS	\barmored\s+truck\b	camionnettes blindées
-RS	\bbomber\s+jacket\b	chasseuse de pompiers
-RS	\bbright\s+orange\b	orange brillant
-RS	\bbright\s+yellow\b	jaune brillant
+RS	\barmored\s+truck\b	fourgon blindé
+RS	\bbomber\s+jacket\b	blouson
+RS	\bbright\s+orange\b	orange vif
+RS	\bbright\s+yellow\b	jaune vif
 RS	\bbuilding\s+name\b	nom du bâtiment
 RS	\bchannel\s+seven\b	canal sept
 RS	\bcrime\s+suspect\b	suspect du crime
 RS	\bdark\s+clothing\b	vêtements sombres
 RS	\bdistrict\s+five\b	district cinq
-RS	\bface\s+covering\b	couverture faciale
-RS	\bgarbage\s+truck\b	camion de déchets
+RS	\bface\s+covering\b	cache-visage
+RS	\bgarbage\s+truck\b	camion-poubelle
 RS	\blight\s+colored\b	de couleur claire
 RS	\bmetro\s+station\b	gare de métro
 RS	\bmilitary\s+base\b	base militaire
 RS	\bmilitary\s+boat\b	navire militaire
-RS	\bmonster\s+truck\b	camion monstre
+RS	\bmonster\s+truck\b	monster truck
 RS	\bmountain\s+bike\b	vélo de montagne
 RS	\bnear\s+location\b	près de l'emplacement
-RS	\bsports\s+jersey\b	T-shirt de sport
-RS	\bstation\s+wagon\b	famille
-RS	\bsurgical\s+mask\b	masque chirurgique
+RS	\bsports\s+jersey\b	maillot de sport
+RS	\bstation\s+wagon\b	break
+RS	\bsurgical\s+mask\b	masque chirurgical
 RS	\bsuspect\s+build\b	complexe du suspect
-RS	\btactical\s+vest\b	Vêtement tactique
+RS	\btactical\s+vest\b	gilet tactique
 RS	\btennis\s+courts\b	pistes de tennis
 RS	\btire\s+location\b	Localisation du pneu
 RS	\btrain\s+station\b	gare ferroviaire
 RS	\ba\s+boat\s+class\b	une sorte de bateau
 RS	\ba\s+suspect\s+is\b	Un suspect est
-RS	\bbaseball\s+cap\b	chapeau de baseball
-RS	\bbaseball\s+hat\b	chapeau de baseball
-RS	\bbiker\s+jacket\b	Vêtements de chauffeur
-RS	\bboard\s+shorts\b	pantalon de surf
-RS	\bbondage\s+suit\b	Je suis un bondage
-RS	\bbright\s+green\b	vert brillant
-RS	\bbright\s+shirt\b	chemise de couleur
+RS	\bbaseball\s+cap\b	casquette
+RS	\bbaseball\s+hat\b	casquette
+RS	\bbiker\s+jacket\b	veste de motard
+RS	\bboard\s+shorts\b	short de surf
+RS	\bbondage\s+suit\b	tenue de bondage
+RS	\bbright\s+green\b	vert vif
+RS	\bbright\s+shirt\b	chemise vive
 RS	\bcampaign\s+hat\b	chapeau de campagne
-RS	\bcargo\s+shorts\b	pantalon court chargé
-RS	\bdark\s+colored\b	d'une couleur sombre
-RS	\bdenim\s+jacket\b	Vêtements de vache
+RS	\bcargo\s+shorts\b	short cargo
+RS	\bdark\s+colored\b	de couleur sombre
+RS	\bdenim\s+jacket\b	veste en jean
 R	\bfire\s+station\b	Station de pompiers
 RS	\bfishing\s+boat\b	navire de pêche
-RS	\bfishing\s+vest\b	Vêtement de pêche
-RS	\bfour\s+wheeler\b	voiture
+RS	\bfishing\s+vest\b	gilet de pêche
+RS	\bfour\s+wheeler\b	quad
 RS	\bgang\s+tattoos\b	tatouages de gang
-RS	\bgas\s+stations\b	les stations de distribution
-RS	\bheather\s+grey\b	gris jaune
-RS	\blight\s+silver\b	argent clair
-RS	\bnovelty\s+mask\b	masque de nouveauté
+RS	\bgas\s+stations\b	stations-service
+RS	\bheather\s+grey\b	gris chiné
+RS	\blight\s+silver\b	argenté clair
+RS	\bnovelty\s+mask\b	masque fantaisie
 RS	\bour\s+suspects\b	nos suspects
 RS	\bparking\s+deck\b	Parking
-RS	\bpencil\s+skirt\b	une jupe à crayon
+RS	\bpencil\s+skirt\b	jupe droite
 RS	\bstaff\s+member\b	membre du personnel
 RS	\bswat\s+vehicle\b	véhicule anti-émeutes
 RS	\bthe\s+alleyway\b	l'allée
-R	\btrack\s+shorts\b	pantalon court de sport
+R	\btrack\s+shorts\b	short de sport
 RS	\ba\s+bystander\b	un passant
 RS	\ban\s+employee\b	un employé
 RS	\barmored\s+car\b	voiture blindée
 RS	\bat\s+location\b	à l'emplacement
-RS	\bbleach\s+wash\b	lavée avec de la laine
-RS	\bbright\s+blue\b	bleu brillant
-RS	\bbright\s+pink\b	Une rose brillante
-RS	\bcargo\s+pants\b	pantalon chargé
+RS	\bbleach\s+wash\b	délavé
+RS	\bbright\s+blue\b	bleu vif
+RS	\bbright\s+pink\b	rose vif
+RS	\bcargo\s+pants\b	pantalon cargo
 RS	\bcenter\s+lane\b	roue centrale
-RS	\bcrop\s+duster\b	avion fumigateur
+RS	\bcrop\s+duster\b	avion agricole
 RS	\bdark\s+orange\b	orange foncé
-RS	\bdark\s+purple\b	pourpre foncée
-RS	\bdark\s+silver\b	argent noir
-RS	\bdiving\s+mask\b	Masque de plongée
-RS	\bdress\s+pants\b	Des pantalons à vêtements
-RS	\bdress\s+shirt\b	chemise de vêtements
-RS	\bflea\s+market\b	marché
-RS	\bgas\s+station\b	une station de gaz
+RS	\bdark\s+purple\b	violet foncé
+RS	\bdark\s+silver\b	argenté foncé
+RS	\bdiving\s+mask\b	masque de plongée
+RS	\bdress\s+pants\b	pantalon habillé
+RS	\bdress\s+shirt\b	chemise habillée
+RS	\bflea\s+market\b	marché aux puces
+RS	\bgas\s+station\b	station-service
 RS	\bgolf\s+course\b	terrain de golf
 RS	\bin\s+location\b	à l'emplacement
-RS	\bnovelty\s+hat\b	chapeau de nouveauté
+RS	\bnovelty\s+hat\b	chapeau fantaisie
 RS	\bour\s+suspect\b	notre suspect
-RS	\bparking\s+lot\b	Parking
+RS	\bparking\s+lot\b	parking
 RS	\bpolice\s+unit\b	Unité de police
 RS	\brental\s+bike\b	vélo de location
-RS	\bsports\s+bike\b	moto de sport
+RS	\bsports\s+bike\b	moto sportive
 RS	\bsuspect\s+age\b	âge du suspect
-RS	\btractor\s+cab\b	cabine de tracteur
+RS	\btractor\s+cab\b	tracteur routier
 RS	\bvehicle\s+era\b	époque du véhicule
 RS	\ba\s+civilian\b	un civil
-RS	\ba\s+headgear\b	un vêtement pour la tête
+RS	\ba\s+headgear\b	un couvre-chef
 RS	\banother\s+is\b	L'autre est
-RS	\bbiker\s+vest\b	Vêtement de chauffeur
-RS	\bbright\s+red\b	rouge brillant
-RS	\bbucket\s+hat\b	chapeau en cube
-RS	\bcamper\s+van\b	voiture de tourisme
-RS	\bcowboy\s+hat\b	chapeau de vache
+RS	\bbiker\s+vest\b	gilet de motard
+RS	\bbright\s+red\b	rouge vif
+RS	\bbucket\s+hat\b	bob
+RS	\bcamper\s+van\b	camping-car
+RS	\bcowboy\s+hat\b	chapeau de cow-boy
 RS	\bdark\s+brown\b	marron foncé
 RS	\bdark\s+green\b	vert foncé
 RS	\bdark\s+hoody\b	Une sweatshirts noire à capuche
-RS	\bdump\s+truck\b	un camion à tourner
+RS	\bdump\s+truck\b	camion-benne
 RS	\bfarm\s+house\b	maison de campagne
 RS	\bfarm\s+stand\b	poste de ferme
-RS	\bfire\s+truck\b	camionnettes de pompiers
+RS	\bfire\s+truck\b	camion de pompiers
 RS	\bfood\s+stand\b	poste de nourriture
 RS	\bfood\s+truck\b	camion de nourriture
 RS	\bhair\s+color\b	couleur de cheveux
-RS	\bhivis\s+vest\b	Vêtement réfléchissant
+RS	\bhivis\s+vest\b	gilet réfléchissant
 RS	\blate\s+model\b	modèle récent
 RS	\blight\s+blue\b	bleu clair
 RS	\blight\s+gray\b	gris clair
 RS	\blight\s+grey\b	gris clair
-RS	\blong\s+beard\b	une longue barbe
-RS	\bmini\s+dress\b	robe courte
-RS	\bmuscle\s+car\b	sport classique
-RS	\bpajama\s+top\b	chemise de pyjama
-RS	\bpirate\s+hat\b	Chapeau pirate
+RS	\blong\s+beard\b	longue barbe
+RS	\bmini\s+dress\b	mini-robe
+RS	\bmuscle\s+car\b	muscle car
+RS	\bpajama\s+top\b	haut de pyjama
+RS	\bpirate\s+hat\b	chapeau de pirate
 RS	\bprop\s+plane\b	avion à hélice
 RS	\bschool\s+bus\b	bus scolaire
-RS	\bscuba\s+suit\b	Je porte un vêtement de néopréne
-RS	\bshower\s+cap\b	chapeau de douche
-RS	\bsports\s+car\b	sport
-RS	\bstone\s+wash\b	lavée à la pierre
+RS	\bscuba\s+suit\b	combinaison de plongée
+RS	\bshower\s+cap\b	bonnet de douche
+RS	\bsports\s+car\b	voiture de sport
+RS	\bstone\s+wash\b	délavé
 RS	\btrain\s+yard\b	cour de train
-RS	\bwrap\s+dress\b	robe croisée
-RS	\ba\s+kit\s+car\b	une voiture kit
+RS	\bwrap\s+dress\b	robe portefeuille
+RS	\ba\s+kit\s+car\b	une kit car
 RS	\ba\s+subject\b	Un sujet
 RS	\ba\s+suspect\b	un suspect
-RS	\bacid\s+wash\b	lavage à l'acide
-RS	\bbox\s+truck\b	camionnettes de boîtes
+RS	\bacid\s+wash\b	délavé
+RS	\bbox\s+truck\b	camion-fourgon
 RS	\bdark\s+blue\b	bleu foncé
 RS	\bdark\s+gray\b	gris foncé
 RS	\bdark\s+grey\b	gris foncé
 RS	\bdirt\s+bike\b	motocross
 RS	\bfarm\s+shop\b	magasin de ferme
-RS	\bgolf\s+cart\b	chariot de golf
-RS	\blife\s+vest\b	Vêtement de sauvetage
+RS	\bgolf\s+cart\b	voiturette de golf
+RS	\blife\s+vest\b	gilet de sauvetage
 RS	\bour\s+perps\b	nos suspects
-RS	\bpawn\s+shop\b	maison de jeu
-RS	\brain\s+coat\b	à eau
+RS	\bpawn\s+shop\b	prêteur sur gages
+RS	\brain\s+coat\b	imperméable
 RS	\brally\s+car\b	voiture de rallye
-RS	\bsuper\s+car\b	super sportif
+RS	\bsuper\s+car\b	supercar
 RS	\bthe\s+house\b	la maison
-RS	\btow\s+truck\b	à gratte-ciel
+RS	\btow\s+truck\b	dépanneuse
 RS	\bunit\s+name\b	nom de l'unité
-RS	\barmy\s+cap\b	chapeau militaire
-RS	\bboat\s+hat\b	chapeau de bateau
+RS	\barmy\s+cap\b	casquette militaire
+RS	\bboat\s+hat\b	canotier
 RS	\bcrop\s+top\b	haut court
 RS	\bdark\s+red\b	rouge foncé
 RS	\bour\s+perp\b	notre suspect
 RS	\brace\s+car\b	voiture de course
 RS	\ba\s+color\b	une couleur
 RS	\ba\s+crime\b	un délit
-RS	\bbig\s+rig\b	roulettes
+RS	\bbig\s+rig\b	semi-remorque
 RS	\bin\s+area\b	dans la zone
-RS	\bkit\s+car\b	voiture kit
+RS	\bkit\s+car\b	kit car
 R	\bat\s+the\b	en
 R	\bWe'll\s+broadcast\s+the\s+description\s+when\s+(?:we\s+have|Tenemos|tenemos)\s+it\b	Nous allons diffuser la description quand nous l'aurons
 R	\bWe'll\s+broadcast\b	On diffuse
@@ -12585,8 +12650,8 @@ R	\bWe\s+are\b	Nous sommes
 RS	\boutside\s+of\s+the\b	à l'extérieur du
 RS	\boutside\s+the\b	à l'extérieur du
 RS	\boutside\s+of\b	à l'extérieur
-RS	\boutside\b	à l'extérieur
-RS	\bOutside\b	À l'extérieur
+RS	\boutside\b	devant
+RS	\bOutside\b	devant
 R	\binvolving\b	qui implique
 R	\binvolved\b	impliqué
 R	\bperps\b	Les suspects
@@ -12695,7 +12760,7 @@ R	\bBack\s*up\s+(?:on|en)\s*route\b	Renforcements en route
 R	\bSniper\s+support\b	Soutien de tir
 R	\bsniper\s+support\b	soutien au tireur
 R	\bsupport\s+(?:on|en)\s*route\b	soutien en route
-R	\b(?:on|en)\s*route\b	En route
+R	\b(?:on|en)\s*route\b	en route
 R	\benroute\b	En route
 R	\bfor\s+support\b	en soutien
 R	\bto\s+support\b	pour soutenir
@@ -12724,7 +12789,7 @@ R	\b(?:be\s+)?on\s+the\s+lookout\b	Soyez attentifs
 R	\bdown\s+and\s+look\s+out\b	Soyez attentifs
 R	\blook\s+out\b	Soyez attentifs
 RS	\bthe\s+lookout\b	l'alerte
-RS	\blookout\b	- une alerte
+RS	\blookout\b	alerte
 R	\bready\s+to\s+breach\b	Prêt à entrer
 R	\bprepare\s+to\s+breach\b	Préparez-vous à entrer.
 R	\b(\d[\d\s-]*?)\s+team\s+prepare\s+to\s+breach\b	Équipe $1, préparez-vous à débarquer.
@@ -12780,7 +12845,7 @@ R	\bSon\s+not\b	Ce ne sont pas
 R	\bnot\s+lleva\b	Il ne porte pas
 R	\bThey're\b	Ils sont
 R	\bthey're\b	sont
-R	\bthey\b	Ils
+R	\bthey\b	ils
 R	\bthey\s+know\b	Ils savent
 R	\bSospechosos\s+avistado\b	Des suspects détectés
 R	\bSospechosos\s+captado\b	Suspects capturés
@@ -12843,7 +12908,7 @@ R	\bReport\s+de\b	Rapport de
 R	\bReport\s+of\b	Rapport de
 R	\bReport\s+that\b	Rapporte que
 R	\bReport\s+out\b	Rapport
-R	\bReport\b	Rapport
+R	\bReport\b	rapport
 R	\bAcknowledge\b	Je comprends
 R	\brobo\s+y\s+(?:progress|en\s+curso)\b	Le vol en cours
 R	\brobo\s+en\s+en\s+curso\b	Le vol en cours
@@ -12877,7 +12942,7 @@ R	\bto\s+send\b	pour envoyer
 R	\bis\s+necessary\b	si nécessaire
 R	\bhidden[- ]run\b	atrocité avec fuite
 R	\bhidden\s+right\b	atrocité avec fuite
-R	\bhit[- ](?:and|y)[- ]run\b	atrocité avec fuite
+R	\bhit[- ](?:and|y)[- ]run\b	délit de fuite
 R	\bhead\s+(?:and|y)\s+run\b	atrocité avec fuite
 R	\bahead\s+(?:and|y)\s+run\b	atrocité avec fuite
 R	\bin\s+(?:and|y)\s+run\b	atrocité avec fuite
@@ -12988,17 +13053,17 @@ R	\bLast\s+communication\s+with\b	Dernière communication avec
 R	\blast\s+communication\s+with\b	dernière communication avec
 R	\bLast\s+communication\b	Dernière communication
 R	\blast\s+communication\b	dernière communication
-R	\bReckless\s+driving\b	Conduction réfractaire
+R	\bReckless\s+driving\b	conduite dangereuse
 RS	\bfor\b	pour
 RS	\bwith\b	avec
 RS	\bfrom\b	de
-RS	\binto\b	en
+RS	\binto\b	dans
 RS	\bby\b	par
 RS	\bof\b	de
-RS	\bin\b	en
-RS	\bon\b	en
-RS	\bat\b	en
-RS	\bto\b	a) une
+RS	\bin\b(?!é|è|ê|ë|à|â|î|ï|ô|œ|û|ù|ç)	à
+RS	\bon\b(?!\s+(?:a|dirait)\b)	sur
+RS	\bat\b	à
+RS	\bto\b	à
 R	\band\b	et
 RS	\bor\b	ou
 R	\bthe\s+suspects\b	les suspects
@@ -13012,8 +13077,8 @@ RS	\bis\s+una\b	C'est une
 RS	\bis\s+tiroteo\b	C'est un coup de feu
 RS	\breportando\s+is\s+tiroteo\b	En rapportant un tir
 RS	\bis\s+all\b	C'est tout
-RS	\bis\b	C'est une
-R	^\s*At\b	En ce qui concerne
+RS	\bis\b	est
+R	^\s*At\b	à
 R	\ben\s+en\s+curso\b	en cours
 R	\ba\s+that\s+location\b	à cette position
 R	\bde\s+that\b	de cette
@@ -13025,11 +13090,11 @@ R	\bvia\s+(?:boat|ship)\b	par bateau
 R	\bvia\s+(?:car|vehicle)\b	par voiture
 R	\bvia\s+(?:air|heli)\b	par air
 R	\bvia\s+(?:foot)\b	à pied
-RS	\bvia\b	voie
+RS	\bvia\b	via
 R	\barrives\b	Il arrive
 R	\barriving\b	arrivant
 R	\barrival\b	arrivée
-R	^\s*The\b	Le
+R	^\s*The\b	le
 R	\bcerca\s+de\s+de\b	près de
 R	\bfuera\s+de\s+de\b	à l'extérieur
 R	\bcerca\s+de\s+por\b	près de
@@ -13041,7 +13106,7 @@ RS	\boff\s+of\b	près de
 RS	\boff\s+de\b	près de
 R	\ba\s+posible\b	une possibilité
 R	\ba\s+alarma\b	une alarme
-R	\bA\s+Posible\s+	Une possibilité
+R	\bA\s+Posible\s+	Une possibilité 
 R	\bun\s+call\b	Un appel
 R	\bPursuing\s+(?:units|Unidades|unidades)\b	Les unités en chasse
 R	\bpursuing\s+(?:units|unidades)\b	Unités en chasse
@@ -13056,13 +13121,13 @@ R	\bentering\s+(?:the\s+)?parking\s+(?:garage|deck|lot)\b	qui entrent dans le pa
 R	\bentering\s+el\s+aparcamiento\b	qui entrent dans le parking
 R	\bentering\s+el\s+estacionamiento\b	qui entrent dans le parking
 R	\bentering\b	qui entrent dans
-R	\bparking\s+(?:garage|deck|lot)\b	Parking
+R	\bparking\s+(?:garage|deck|lot)\b	parking
 R	\bthe\s+alley\s+off\s+of\b	l'allée qui sort de
 R	\balley\s+off\s+of\b	allée qui sort de
 R	\bthe\s+alley\b	l'allée
 R	\balley\b	allée
-R	\bSuspect\s+to\s+turn\s+off\s+of\s+	Le suspect tourne depuis
-R	\bEl\s+sospechoso\s+a\s+turn\s+cerca\s+de\s+de\s+	Le suspect tourne depuis
+R	\bSuspect\s+to\s+turn\s+off\s+of\s+	Le suspect tourne depuis 
+R	\bEl\s+sospechoso\s+a\s+turn\s+cerca\s+de\s+de\s+	Le suspect tourne depuis 
 R	\bEl\s+sospechoso\s+a\s+turn\s+cerca\s+de\b	Le suspect tourne depuis
 R	\bSuspect\s+is\s+turned\s+off\s+at\b	Le suspect a tourné en
 R	\bEl\s+sospechoso\s+es\s+turned\s+cerca\s+de\s+en\b	Le suspect a tourné en
@@ -13092,8 +13157,8 @@ R	\bEl\s+sospechoso\s+es\s+taking\s+control\s+de\b	Le suspect prend le contrôle
 R	\bLos\s+sospechosos\s+son\s+taking\s+control\s+del\b	Les suspects prennent le contrôle du
 R	\bSospechosos\s+son\s+taking\s+control\s+del\b	Des suspects prennent le contrôle du
 R	\bhan\s+girado\b	Ils ont tourné
-R	\bLos\s+sospechosos\s+ha\s+	Les suspects ont été...
-R	\bSospechosos\s+ha\s+	Des suspects ont été...
+R	\bLos\s+sospechosos\s+ha\s+	Les suspects ont 
+R	\bSospechosos\s+ha\s+	Des suspects ont 
 R	\boficiales\s+implicado\b	officiers impliqués
 R	\bhan\s+sido\s+avistado\b	Ils ont été repérés.
 R	\bfueron\s+avistado\b	ont été repérés
@@ -13148,13 +13213,13 @@ R	\bThey\s+wear\b	Ils le portent.
 R	\bThey\s+never\s+had\b	Ils n'ont jamais porté
 R	\bThey\s+were\s+just\b	Ils viennent d'être
 R	\bThey\s+report\s+to\b	Ils rapportent
-RS	\bThey\b	Ils
+RS	\bThey\b	ils
 R	\bWe\s+advise\b	Je vous conseille
 R	\bWe\s+thank\b	Merci beaucoup
 R	\bWe\s+get\b	Nous avons reçu
 R	\bWe'll\s+go\b	On va
 R	\bWe'll\b	On va
-RS	\bWe\b	Nous
+RS	\bWe\b	nous
 R	\bLleva\s+a\b	Elle porte
 R	\bLleva\s+un\s+una\b	Il en a une.
 R	\bLleva\s+un\s+un\b	Il porte un
@@ -13167,7 +13232,7 @@ R	\bElla\s+es\s+not\s+una\b	Elle n'est pas une
 R	\bEs\s+not\s+una\b	Ce n'est pas une
 R	\bEs\s+not\b	Ce n'est pas
 R	\bno\s+es\s+una\s+sudadera\b	Ce n'est pas une sweater
-R	\bnot\b	Je ne sais pas.
+R	\bnot\b(?!é|è|ê|ë|à|â|î|ï|ô|œ|û|ù|ç)	Je ne sais pas.
 R	\bUstedes\s+was\b	Vous étiez
 R	\bwas\s+just\b	Il vient d'être
 R	\bwas\b	Il était
@@ -13176,7 +13241,7 @@ R	\bwere\b	Ils étaient là.
 RS	\bWere\b	Ils étaient
 R	\bThere\s+were\b	Il y avait
 R	\bThere\s+was\b	Il y avait
-RS	\bThere\b	Il y a
+RS	\bThere\b	il y a
 R	\bthere\s+were\b	Il y avait
 R	\bthere\s+was\b	Il y avait
 R	\bthey\s+are\b	Ils sont
@@ -13198,8 +13263,8 @@ R	\bit\s+is\b	C'est une
 R	\bit\s+had\b	Il avait
 R	\bit\s+too\b	Ça aussi.
 R	\bit\b	Ça
-R	\bmy\b	Je suis
-RS	\bMy\b	Je suis
+R	\bmy\b	mon
+RS	\bMy\b	mon
 RS	\bHow\b	Comment ?
 R	\bhow\b	comment
 R	\bgotta\s+be\b	Il doit être
@@ -13221,7 +13286,7 @@ R	\bI\s+hit\b	Je lui ai dit
 RS	\bI\b(?!\.)	Je suis
 R	\bcan't\b	Il ne peut pas
 R	\bcannot\b	Il ne peut pas
-R	\bcan\b	Il peut
+RS	\bcan\b	Il peut
 RS	\bCan\b	Vous pouvez
 R	\bkeep\s+(?:it\s+)?movin'?g?\b	Continuez à avancer
 R	\bover\s+there\b	là-bas
@@ -13328,7 +13393,7 @@ R	\broadblock\b	blocage
 R	\brestrain(ed)?\b	retenue
 R	\bDOA\b	sans signes de vie
 R	\bbody\b	corps
-R	\blocation\b	Localisation
+RS	\blocation\b	Localisation
 R	\brespondan\b	Ils répondent
 R	\bplease\s+send\b	Envoyez-le, s'il vous plaît.
 R	\bsend\s+police\b	Envoyez la police
@@ -13350,9 +13415,9 @@ R	\bfrom\s+the\s+north\b	du nord
 R	\bfrom\s+the\s+south\b	du sud
 R	\bfrom\s+the\s+east\b	depuis l'est
 R	\bfrom\s+the\s+west\b	de l'ouest
-RS	\bnorth\b	Le nord
-RS	\bsouth\b	Le sud
-RS	\bwest\b	à l'ouest
+RS	\bnorth\b	nord
+RS	\bsouth\b	sud
+RS	\bwest\b	ouest
 R	\bour\s+location\b	notre emplacement
 R	\beveryone\b	Tout le monde
 R	\bpeople\b	personnes
@@ -13360,17 +13425,17 @@ R	\bpersons\b	personnes
 R	\bperson\b	personne
 R	\bcivilians\b	La population civile
 R	\bcivilian\b	La population civile
-R	\bunits\b	Unités
-R	\bunit\b	Unité
-R	\bsuspects\b	Les suspects
-R	\bsuspect\b	suspect
+RS	\bunits\b	Unités
+R	\bunit\b(?!é|è|ê|ë|à|â|î|ï|ô|œ|û|ù|ç)	unité
+R	\bsuspects\b	suspects
+R	\bsuspect\b(?!é|è|ê|ë|à|â|î|ï|ô|œ|û|ù|ç)	suspect
 R	\bvehicles\b	Les véhicules
 R	\bvehicle\b	véhicule
 R	\bcallers\b	les éclairs
 R	\bcaller\b	appelant
 R	\bneeds\b	Il a besoin de
 R	\bgot\b	Nous avons
-R	\bwe\b	Nous sommes
+R	\bwe\b	nous
 R	\bthem\b	Ils
 R	\bthey're\s+now\s+wearing\b	Ils le prennent maintenant.
 R	\bthey're\s+wearin'?\b	Ils prennent
@@ -13392,7 +13457,7 @@ R	\bout\b	à l'extérieur
 R	\badditional\b	d'autres
 R	\bwarned\b	avisé
 R	\bpattern\b	modèle
-R	\brobberies\b	Les vols
+R	\brobberies\b	braquages
 R	\bshows\b	échantillon
 R	\blocated\b	situé
 R	\bchanged\b	modifié
@@ -13403,11 +13468,11 @@ R	\bnearby\b	près
 R	\bpotential\s+terrorist\s+activity\b	activité terroriste potentielle
 R	\bsuspicious\s+behavior\b	comportement suspect
 R	\bsuspicious\b	suspect
-R	\bheavy-set\b	complexité forte
-R	\bsmall-build\b	petite complexité
-R	\bapproximately\b	à peu près
+R	\bheavy-set\b	de forte corpulence
+R	\bsmall-build\b	de petit gabarit
+R	\bapproximately\b	environ
 R	\bgrand\s+thefts\b	vol majeur
-R	\bgrand\s+theft\b	Le vol majeur
+R	\bgrand\s+theft\b	vol qualifié
 R	\bset\s+la\s+caja\b	établir le périmètre
 R	\bset\s+una\s+caja\b	établir un périmètre
 R	\bset\s+the\s+box!	Mettez le périmètre !
@@ -13443,7 +13508,7 @@ R	\ba\s+few\b	Certains
 R	\bnew\s+sign\b	nouveau signal
 R	\bsign\s+of\b	signal de
 R	\bhidden\s+run\b	atrocité avec fuite
-R	\bsenior\b	plus âgé
+R	\bsenior\b	d'âge avancé
 R	\bplus\s+communication\b	plus de communication
 R	\bcommunication\b	communication
 R	\btraffic\s+nuke\b	blocage du trafic
@@ -13484,84 +13549,84 @@ R	\bdirty\b	sale
 R	\bspikes\b	les taches
 R	\bcocky\b	présumé
 R	\btint\b	couleur
-R	\bbriefs\b	Des sous-vêtements
+R	\bbriefs\b	slip
 R	\bhigh\b	haut
 R	\bbest\b	mieux
 R	\bnight\b	nuit
-R	\bdenim\b	vacheur
-R	\bjacket\b	Une veste
-R	\bshorts\b	Des pantalonnes courtes
-R	\bshawl\b	chaux
+R	\bdenim\b	en jean
+R	\bjacket\b	veste
+R	\bshorts\b	short
+R	\bshawl\b	châle
 R	\bcard\b	carte
-R	\btights\b	moyenne
-R	\bbranded\b	à la marque
+R	\btights\b	collants
+R	\bbranded\b	de marque
 R	\blearn(ed)?\b	Il a appris
 R	\bbiker\b	moteur
-R	\bvest\b	Vêtement
-R	\bscrubs\b	pyjama de toilette
-R	\borchard\b	jardinage
+R	\bvest\b	gilet
+R	\bscrubs\b	blouse médicale
+R	\borchard\b	verger
 R	\bfishery\b	pêche
 R	\bstockyard\b	courrier
 R	\bintimidation\b	intimidation
-R	\bburglary\b	La détournement
+R	\bburglary\b	cambriolage
 R	\bthefts\b	Les vols
 R	\bhomicide\b	homicide
-R	\bshooting\b	tir à la main
+R	\bshooting\b	fusillade
 R	\bshots?\s+fired\b	Des tirs
 R	\bmay\s+be\s+armed\b	Il peut être armé.
 R	\bunarmed\b	sans arme
 R	\bjacking\b	Le vol
-R	\bcar\s+jacking\b	vol de voiture
-R	\btrespassing\b	La détournement
-R	\bdisturbance\b	troubles
+R	\bcar\s+jacking\b	vol de véhicule
+R	\btrespassing\b	intrusion
+R	\bdisturbance\b	trouble à l'ordre public
 R	\bassault\b	agression
-R	\brobbery\b	Le vol
-R	\blooting\b	dépouille
-R	\bfugitive\b	fuiteur
+R	\brobbery\b	braquage
+R	\blooting\b	pillage
+R	\bfugitive\b	fugitif
 R	\bhostage(s)?\b	Hostage
 R	\bvictim\b	victime
-R	\bslender\s+female\b	femme de couleur mince
-R	\bslender\s+male\b	homme de complexe mince
+R	\bslender\s+female\b	femme mince
+R	\bslender\s+male\b	homme mince
 R	\ba\s+woman\b	une femme
 R	\ba\s+man\b	Un homme
 R	\ban?\s+small-build\s+Latino\s+male\b	Un homme latin de petite complexion
 R	\ban?\s+heavy-set\s+(?:black|Latino|Latina)\s+female\b	Une femme de fort complexe
-R	\ban?\s+Latino\s+male\b	Un homme latin
-R	\ban?\s+Latina\s+female\b	Une femme latine
-R	\ban?\s+Latino\s+female\b	Une femme latine
-R	\ban?\s+Latina\s+male\b	Un homme latin
-R	\ban?\s+Caucasian\s+male\b	Un homme du Caucase
-R	\ban?\s+Caucasian\s+female\b	Une femme du Caucase
-R	\ban?\s+Asian\s+male\b	Un homme asiatique
-R	\ban?\s+Asian\s+female\b	Une femme asiatique
-R	\ban?\s+black\s+male\b	Un homme noir
-R	\ban?\s+black\s+female\b	Une femme noire
-R	\ban?\s+white\s+male\b	Un homme blanc
-R	\ban?\s+white\s+female\b	Une femme blanche
-R	\ban?\s+Hispanic\s+male\b	Un homme espagnol
-R	\ban?\s+Hispanic\s+female\b	une femme espagnole
+R	\ban?\s+Latino\s+male\b	un homme latino
+R	\ban?\s+Latina\s+female\b	une femme latina
+R	\ban?\s+Latino\s+female\b	femme latina
+R	\ban?\s+Latina\s+male\b	homme latino
+R	\ban?\s+Caucasian\s+male\b	un homme blanc
+R	\ban?\s+Caucasian\s+female\b	une femme blanche
+R	\ban?\s+Asian\s+male\b	un homme asiatique
+R	\ban?\s+Asian\s+female\b	une femme asiatique
+R	\ban?\s+black\s+male\b	un homme noir
+R	\ban?\s+black\s+female\b	une femme noire
+R	\ban?\s+white\s+male\b	un homme blanc
+R	\ban?\s+white\s+female\b	une femme blanche
+R	\ban?\s+Hispanic\s+male\b	un homme hispanique
+R	\ban?\s+Hispanic\s+female\b	une femme hispanique
 R	\ban?\s+female\b	une femme
-R	\ban?\s+male\b	Un homme
-R	\ban?\s+(?:black|Latino|Latina|Caucasian|Asian|Hispanic|white)\s+(?:male|female)\b	une personne
-R	\b(?:an?\s+)?mixed\s+ethnicity\s+male\b	Un homme mixte
-R	\b(?:an?\s+)?mixed\s+ethnicity\s+female\b	Une femme mixte
-R	\bmixed\s+ethnicity\s+male\b	homme mixte
-R	\bmixed\s+ethnicity\s+female\b	femme mixte
+R	\ban?\s+male\b	un homme
+R	\ban?\s+(?:black|Latino|Latina|Caucasian|Asian|Hispanic|white)\s+(?:male|female)\b	un homme asiatique
+R	\b(?:an?\s+)?mixed\s+ethnicity\s+male\b	homme métis
+R	\b(?:an?\s+)?mixed\s+ethnicity\s+female\b	femme métisse
+R	\bmixed\s+ethnicity\s+male\b	homme métis
+R	\bmixed\s+ethnicity\s+female\b	femme métisse
 R	\bmixed\s+ethnicity\b	Méthysse
 R	\bfemale\b	femme
 R	\bmale\b	homme
-R	\bLatino\b	latin
-R	\bLatina\b	latin
-R	\bcaucasian\b	du Caucase
-R	\basian\b	Les produits de la pêche
+R	\bLatino\b	latino
+R	\bLatina\b	latina
+R	\bcaucasian\b	blanc
+R	\basian\b	asiatique
 R	\btowards\b	vers
 R	\btoward\b	vers
 R	\bair\s+support\b	soutien aérien
 R	\bresponse\b	réponse
-RS	\bran\b	Il a couru
+RS	\bran\b	a couru
 RS	\bavenue\b	avenue
 R	\bdriving\b	en conduisant
-R	\bdrive\b	conduire
+RS	\bdrive\b	conduire
 R	\bdrove\b	Je conduisais
 R	\b((?:[A-Z][A-Za-z'-]*\s+)+)road\s+(?:is\s+)?closed\b	$1Road fermé
 R	\b((?:[A-Z][A-Za-z'-]*\s+)+)road\s+(?:is\s+)?blocked\b	$1Road bloqué
@@ -13599,19 +13664,19 @@ R	\bturn\b	tourner
 RS	\bcorpse\b	corps mort
 R	\bnew\b	nouveau
 R	\bcause\b	parce que
-R	\bhispanic\b	espagnol
+R	\bhispanic\b	hispanique
 R	\bbecause\b	parce que
 R	\bintersections\b	intersections
 R	\bintersection\b	intersection
 R	\bin\s+town\b	dans la ville
 R	\bat\s+the\s+light\b	au phare
-R	\bclear\b	Bien sûr
+R	\bclear\b	dégagé
 R	\bEl sospechoso es (slim|small|thin)\s+build\b	Le suspect est de complexe mince.
-R	\b(slim|small|thin)\s+build\b	complexité mince
+R	\b(slim|small|thin)\s+build\b	mince
 R	\bEl sospechoso es (heavy|bigger|large)\s+build\b	Le suspect est de forte complexité.
-R	\b(heavy|bigger|large)\s+build\b	complexité forte
+R	\b(heavy|bigger|large)\s+build\b	de forte corpulence
 R	\bEl sospechoso es (average|medium)\s+build\b	Le suspect est de taille moyenne.
-R	\b(average|medium)\s+build\b	complexité moyenne
+R	\b(average|medium)\s+build\b	de corpulence moyenne
 R	\bdeep\b	profonde
 R	\bsmall\b	petit
 R	\bswim\b	nager
@@ -13684,7 +13749,7 @@ R	\bget\s+down\b	en bas
 R	\bget\s+hit\b	Ils ont été touchés
 R	\bget\s+me\b	Apportez-moi ici
 R	\bsearch(in'?|ing)?\b	à la recherche
-R	\bpit\b	Manœuvre d'assaut
+R	\bpit\b	PIT
 R	\bcleared\b	dégagé
 R	\beither\b	aucun
 R	\banymore\b	Je suis déjà là
@@ -13702,13 +13767,13 @@ R	\bnose\b	nez
 R	\bvolunteer\b	Volontaire
 R	\bswitch\s+shifts\b	changer de tour
 R	\btonight\b	Ce soir
-R	\bplace\b	lieu
+R	\bplace\b	place
 R	\bfixed\b	réparé
 R	\bassaulting\b	agressant
 R	\bfolk\b	Les gens
 R	\bbothering\b	dérangeant
 R	\bable\s+to\b	pouvoir
-R	\bmiddle[- ]aged\b	de la moitié de l'âge
+R	\bmiddle[- ]aged\b	d'âge moyen
 R	\bmiddle\b	moyenne
 R	\bsecond\b	deuxième
 R	\bsec\b	deuxième
@@ -13723,13 +13788,13 @@ R	\bNEWS\b	Les nouvelles
 R	\bposition\b	position
 R	\bfair\b	juste
 R	\bstop\s+a\b	Arrêtez
-R	\bsuit\b	Je l'ai apporté
+R	\bsuit\b	costume
 R	\bwillsuit\b	Je l'ai apporté
 R	\bload\b	charge
 R	\bnai?[d]\s+cover\b	couvrent
 R	\bgrenade\b	grenade
 R	\bMr\.\b	Je vous en prie.
-R	\bsir\b	Je vous en prie, monsieur.
+R	\bsir\b(?!é|è|ê|ë|à|â|î|ï|ô|œ|û|ù|ç)	Je vous en prie, monsieur.
 R	\bHello\b	Je vous salue.
 R	\bexcuse\s+me\b	Je suis désolé.
 R	\bExcuse\s+me\b	Je suis désolé.
@@ -13748,11 +13813,11 @@ R	\b(sospechoso|sujeto)\s+es\s+airborne\b	$1 est en l'air
 R	\b(sospechoso|sujeto)\s+flying\b	$1 est en vol
 R	\b(sospechoso|sujeto)\s+tiene\s+passed\b	$1 est passé
 R	\b10-4,?\s+arrival\.?	10-4, à la place.
-R	\bCopy,?\s+arrival\.?	Copié, en place.
-R	\bCopy,?\s+(\d[\d-]*)\.?\s+Arrival\.?	Copié $1. En place.
-R	\bCopy,?\s+(\d[\d-]*)\.?\s+Please advise\.?	Copié $1. Je vous en prie, informez-moi.
-R	^Copy,\s*	Copié,
-R	^Copy\s+(\d[\d-]*)	Copié $1
+R	\bCopy,?\s+arrival\.?	Bien reçu, sur place.
+R	\bCopy,?\s+(\d[\d-]*)\.?\s+Arrival\.?	Reçu $1. Sur place.
+R	\bCopy,?\s+(\d[\d-]*)\.?\s+Please advise\.?	Reçu $1. Merci de nous informer.
+R	^Copy,\s*	Bien reçu, 
+R	^Copy\s+(\d[\d-]*)	Reçu $1
 R	\bArrival\.	Au lieu.
 R	\bPlease advise\.	Je vous en prie, faites-le savoir.
 R	\bSWAT support incoming\.?	Renfort SWAT en route.
@@ -13761,21 +13826,21 @@ R	\bair two\b	Unité aérienne deux
 R	\bair three\b	Unité aérienne trois
 R	\bEl sospechoso es in their (\d0)s	Le suspect a environ $1 ans.
 R	\bin their (\d0)s\b	d'environ $1 ans
-R	\bin their teens\b	l'adolescent
+R	\bin their teens\b	adolescent
 R	\bEl sospechoso es (heavy|bigger|large) build\b	Le suspect est de forte complexité.
 R	\bEl sospechoso es (slim|small|thin) build\b	Le suspect est de complexe mince.
 R	\bEl sospechoso es (average|medium) build\b	Le suspect est de taille moyenne.
 R	\bEl sospechoso es athletic( build)?\b	Le suspect est de complexe athlétique.
 R	\bEl sospechoso es muscular( build)?\b	Le suspect est de complexité musculaire.
-R	\b(heavy|bigger|large) build\b	complexité forte
-R	\b(slim|small|thin) build\b	complexité mince
-R	\b(average|medium) build\b	complexité moyenne
-R	\bathletic( build)?\b	complexité athlétique
-R	\bmuscular( build)?\b	complexité musculaire
-R	\bheavyset\b	corps de corps
-R	\bslender\b	d'une composition mince
+R	\b(heavy|bigger|large) build\b	de forte corpulence
+R	\b(slim|small|thin) build\b	mince
+R	\b(average|medium) build\b	de corpulence moyenne
+R	\bathletic( build)?\b	de carrure athlétique
+R	\bmuscular( build)?\b	de carrure musclée
+R	\bheavyset\b	de forte corpulence
+R	\bslender\b	mince
 R	\byoung\b	jeune
-R	\belderly\b	plus âgé
+R	\belderly\b	d'âge avancé
 R	\bnuestro El sospechoso\b	notre suspect
 R	\bes now conduciendo an?\b	Il conduit maintenant un
 R	\bnow conduciendo an?\b	Il conduit maintenant un
@@ -13786,182 +13851,182 @@ R	\b(he's|she's|they're)\s+(wearing|llevando)\s+an?\b	Elle porte
 R	\b(he's|she's|they're)\s+(wearing|llevando)\b	Elle porte
 R	\by llevando\b	et il porte
 R	\band wearing\b	et il porte
-R	\bwearing\b	Il est en train de porter
+R	\bwearing\b	portant
 R	\ba female shot at\b	une femme blessée par balle à
 R	\ba male shot at\b	un homme blessé par balle dans
-R	\ban?\s+asian male\b	Un homme asiatique
-R	\ban?\s+asian female\b	Une femme asiatique
-R	\ban?\s+black male\b	Un homme noir
-R	\ban?\s+black female\b	Une femme noire
-R	\ban?\s+white male\b	Un homme blanc
-R	\ban?\s+white female\b	Une femme blanche
-R	\ban?\s+caucasian male\b	Un homme du Caucase
-R	\ban?\s+caucasian female\b	Une femme du Caucase
-R	\ban?\s+latino male\b	Un homme latin
-R	\ban?\s+latin[ao] female\b	Une femme latine
-R	\ban?\s+hispanic male\b	Un homme espagnol
-R	\ban?\s+hispanic female\b	une femme espagnole
+R	\ban?\s+asian male\b	un homme asiatique
+R	\ban?\s+asian female\b	une femme asiatique
+R	\ban?\s+black male\b	un homme noir
+R	\ban?\s+black female\b	une femme noire
+R	\ban?\s+white male\b	un homme blanc
+R	\ban?\s+white female\b	une femme blanche
+R	\ban?\s+caucasian male\b	un homme blanc
+R	\ban?\s+caucasian female\b	une femme blanche
+R	\ban?\s+latino male\b	un homme latino
+R	\ban?\s+latin[ao] female\b	une femme latina
+R	\ban?\s+hispanic male\b	un homme hispanique
+R	\ban?\s+hispanic female\b	une femme hispanique
 R	\basian male\b	homme asiatique
 R	\basian female\b	femme asiatique
 R	\bblack male\b	homme noir
 R	\bblack female\b	femme noire
 R	\bwhite male\b	homme blanc
 R	\bwhite female\b	femme blanche
-R	\bcaucasian male\b	homme caucasique
-R	\bcaucasian female\b	femme caucasique
-R	\blatino male\b	homme latin
-R	\blatin[ao] female\b	femme latine
-R	\bhispanic male\b	homme espagnol
-R	\bhispanic female\b	femme espagnole
-R	\b(?:an?\s+)?mixed ethnicity male\b	Un homme mixte
-R	\b(?:an?\s+)?mixed ethnicity female\b	Une femme mixte
-R	\ba disturbance\b	une perturbation
-R	\ban armed robbery\b	un vol à main armée
-R	\barmed robbery\b	Vol à main armée
+R	\bcaucasian male\b	homme blanc
+R	\bcaucasian female\b	femme blanche
+R	\blatino male\b	homme latino
+R	\blatin[ao] female\b	femme latina
+R	\bhispanic male\b	homme hispanique
+R	\bhispanic female\b	femme hispanique
+R	\b(?:an?\s+)?mixed ethnicity male\b	homme métis
+R	\b(?:an?\s+)?mixed ethnicity female\b	femme métisse
+R	\ba disturbance\b	un trouble à l'ordre public
+R	\ban armed robbery\b	un braquage à main armée
+R	\barmed robbery\b	braquage à main armée
 R	\ban armed assault\b	une agression armée
 R	\barmed assault\b	agression armée
-R	\ba robbery\b	un vol
-R	\ba burglary\b	une intrusion
-R	\ba carjacking\b	un vol de véhicule
+R	\ba robbery\b	un braquage
+R	\ba burglary\b	un cambriolage
+R	\ba carjacking\b	un vol de véhicule avec violence
 R	\ba homicide\b	un homicide
 R	\ba theft\b	un vol
 R	\ban assault\b	une agression
-R	\ba hit and run\b	Une atterrissage en fuite
-R	\ba kidnapping\b	Un enlèvement
+R	\ba hit and run\b	un délit de fuite
+R	\ba kidnapping\b	un enlèvement
 R	\ban explosion\b	une explosion
 R	\bvandalism\b	vandalisme
-R	\barson\b	incendie provoqué
-R	\breckless driving\b	conduite réfractaire
-R	\bproperty destruction\b	destruction de propriété
+R	\barson\b	incendie volontaire
+R	\breckless driving\b	conduite dangereuse
+R	\bproperty destruction\b	destruction de biens
 R	\bvehicle destruction\b	destruction de véhicule
-R	\bvehicle damage\b	dommages à un véhicule
-R	\bproperty damage\b	dommages à la propriété
+R	\bvehicle damage\b	dégâts sur un véhicule
+R	\bproperty damage\b	dégâts matériels
 R	\bnorthbound\b	vers le nord
 R	\bsouthbound\b	vers le sud
 R	\beastbound\b	vers l'est
 R	\bwestbound\b	vers l'ouest
 R	\bon foot\b	à pied
-R	\bfirefighter coat\b	Couvertures de chaussures de pompiers
-R	\bdress shirt\b	chemise de vêtements
-R	\bbaseball cap\b	chapeau de baseball
-R	\btactical vest\b	Vêtement tactique
-R	\btank top\b	T-shirt à tirant
+R	\bfirefighter coat\b	manteau de pompier
+R	\bdress shirt\b	chemise habillée
+R	\bbaseball cap\b	casquette
+R	\btactical vest\b	gilet tactique
+R	\btank top\b	débardeur
 R	\bcrop top\b	haut court
-R	\btrack shorts\b	pantalon court de sport
-R	\bswimming shorts\b	salle de bain
+R	\btrack shorts\b	short de sport
+R	\bswimming shorts\b	short de bain
 R	\bsundress\b	robe d'été
-R	\bromper\b	moine
+R	\bromper\b	combishort
 R	\bgang[- ]affiliated\b	de la bande
-R	\b(?:patterned|graphic)\b	avec une empreinte
+R	\b(?:patterned|graphic)\b	à motifs
 R	\bstriped\b	à rayures
-R	\bdistressed\b	d'aspect déformé
-R	\b(?:hi-?vis|high visibility) vest\b	Vêtement réfléchissant
+R	\bdistressed\b	effet usé
+R	\b(?:hi-?vis|high visibility) vest\b	gilet réfléchissant
 R	\bhi-?vis\b	réflecteur
-R	\bheather gr[ae]y\b	gris jaune
+R	\bheather gr[ae]y\b	gris chiné
 R	\bheather gris\b	gris jaune
-R	\bmulti-?colou?red?\b	de différentes couleurs
-R	\bmulticolor\b	de différentes couleurs
-R	\bmini[- ]dress\b	robe courte
-R	\bwrap dress\b	robe croisée
-R	\bpencil skirt\b	une jupe à crayon
-R	\bbiker jacket\b	Vêtements de chauffeur
-R	\bbiker vest\b	Vêtement de chauffeur
-R	\bdenim jacket\b	Vêtements de vache
-R	\bbomber jacket\b	chasseuse de pompiers
-R	\bdress pants\b	Des pantalons à vêtements
-R	\bcargo pants\b	pantalon chargé
-R	\bcargo shorts\b	pantalon court chargé
-R	\bboard shorts\b	pantalon de surf
-R	\bscuba suit\b	Je porte un vêtement de néopréne
-R	\bbondage suit\b	Je suis un bondage
-R	\bhospital gowns?\b	manteau d'hôpital
-R	\bcrew[- ]?neck\b	jersey à cou rond
-R	\btanktop\b	T-shirt à tirant
-R	\bjumpsuit\b	moine
-R	\bunderwear\b	Vêtements de sous-vêtements
-R	\bbodysuit\b	corps
-R	\bfleece\b	la couche polaire
-R	\btrench ?coat\b	la gabarde
-R	\brain ?coat\b	à eau
-R	\bkhaki\b	le caqui
-R	\btshirt\b	T-shirt
-R	\bswimsuit\b	salle de bain
-R	\bsweat ?pants\b	Des pantalons de chandale
+R	\bmulti-?colou?red?\b	multicolore
+R	\bmulticolor\b	multicolore
+R	\bmini[- ]dress\b	mini-robe
+R	\bwrap dress\b	robe portefeuille
+R	\bpencil skirt\b	jupe droite
+R	\bbiker jacket\b	veste de motard
+R	\bbiker vest\b	gilet de motard
+R	\bdenim jacket\b	veste en jean
+R	\bbomber jacket\b	blouson
+R	\bdress pants\b	pantalon habillé
+R	\bcargo pants\b	pantalon cargo
+R	\bcargo shorts\b	short cargo
+R	\bboard shorts\b	short de surf
+R	\bscuba suit\b	combinaison de plongée
+R	\bbondage suit\b	tenue de bondage
+R	\bhospital gowns?\b	blouse d'hôpital
+R	\bcrew[- ]?neck\b	sweat ras du cou
+R	\btanktop\b	débardeur
+R	\bjumpsuit\b	combinaison
+R	\bunderwear\b	sous-vêtements
+R	\bbodysuit\b	body
+R	\bfleece\b	polaire
+R	\btrench ?coat\b	trench
+R	\brain ?coat\b	imperméable
+R	\bkhaki\b	kaki
+R	\btshirt\b	t-shirt
+R	\bswimsuit\b	maillot de bain
+R	\bsweat ?pants\b	jogging
 R	\bcostume\b	déguisement
-R	\bgold\b(?!\s+[A-Z])	or
-R	\bsilver\b(?!\s+[A-Z])	d'argent
-R	\brobe\b	à la pâte
-R	\bflight ?suit\b	Un costume de vol
-R	\bpajama top\b	chemise de pyjama
-R	\bpajama cap\b	T-shirt de couchage
-R	\bpajama\b	Le pyjama
-R	\bsweatshirt\b	chaussure à soulier
-R	\bthong\b	une tang
-R	\bg[- ]?string\b	une tang
-R	\bboxers\b	boxeurs
-R	\bbra\b	le soutien
-R	\bleggings\b	les maillots
-R	\bjoggers\b	Des pantalons de chandale
-R	\bchinos\b	Des pantalons chinois
-R	\bkhakis\b	pantalon de caqui
-R	\blife (?:vest|jacket)\b	Vêtement de sauvetage
-R	\bblazer\b	américaine
-R	\boveralls\b	mon de travail
-R	\bmuscle car\b	sport classique
-R	\bbrightly colored\b	de couleurs vives
-R	\bdark colored\b	d'une couleur sombre
+R	\bgold\b(?!\s+[A-Z])	doré
+R	\bsilver\b(?!\s+[A-Z])	argenté
+R	\brobe\b	peignoir
+R	\bflight ?suit\b	combinaison de vol
+R	\bpajama top\b	haut de pyjama
+R	\bpajama cap\b	bonnet de nuit
+R	\bpajama\b	pyjama
+R	\bsweatshirt\b	sweat
+R	\bthong\b	string
+R	\bg[- ]?string\b	string
+R	\bboxers\b	caleçon
+R	\bbra\b	soutien-gorge
+R	\bleggings\b	legging
+R	\bjoggers\b	jogging
+R	\bchinos\b	chino
+R	\bkhakis\b	pantalon kaki
+R	\blife (?:vest|jacket)\b	gilet de sauvetage
+R	\bblazer\b	blazer
+R	\boveralls\b	salopette
+R	\bmuscle car\b	muscle car
+R	\bbrightly colored\b	de couleur vive
+R	\bdark colored\b	de couleur sombre
 R	\blight colored\b	de couleur claire
-R	\bmulti-colored\b	à couleur
+R	\bmulti-colored\b	multicolore
 R	\bdark red\b(?!\s+[A-Z])	rouge foncé
 R	\bdark orange\b(?!\s+[A-Z])	orange foncé
 R	\bdark brown\b(?!\s+[A-Z])	marron foncé
-R	\bdark purple\b(?!\s+[A-Z])	pourpre foncée
-R	\bbright yellow\b(?!\s+[A-Z])	jaune brillant
-R	\bbright green\b(?!\s+[A-Z])	vert brillant
-R	\bbright blue\b(?!\s+[A-Z])	bleu brillant
-R	\bbright pink\b(?!\s+[A-Z])	Une rose brillante
-R	\bbright orange\b(?!\s+[A-Z])	orange brillant
+R	\bdark purple\b(?!\s+[A-Z])	violet foncé
+R	\bbright yellow\b(?!\s+[A-Z])	jaune vif
+R	\bbright green\b(?!\s+[A-Z])	vert vif
+R	\bbright blue\b(?!\s+[A-Z])	bleu vif
+R	\bbright pink\b(?!\s+[A-Z])	rose vif
+R	\bbright orange\b(?!\s+[A-Z])	orange vif
 R	\bdark blue\b(?!\s+[A-Z])	bleu foncé
 R	\blight blue\b(?!\s+[A-Z])	bleu clair
 R	\blight gr[ae]y\b(?!\s+[A-Z])	gris clair
 R	\bdark gr[ae]y\b(?!\s+[A-Z])	gris foncé
 R	\bdark green\b(?!\s+[A-Z])	vert foncé
-R	\bbright red\b(?!\s+[A-Z])	rouge brillant
-R	\bt-shirt\b	T-shirt
-R	\bhoodie\b	chaussure à chapeau
-R	\bcorset\b	corsé
-R	\bcardigan\b	les cardigans
-R	\braincoat\b	à eau
-R	\btunic\b	Tunica
-R	\bblouse\b	chemise
-R	\bskirt\b	La robe
-R	\bcoat\b	couvercle
+R	\bbright red\b(?!\s+[A-Z])	rouge vif
+R	\bt-shirt\b	t-shirt
+R	\bhoodie\b	sweat à capuche
+R	\bcorset\b	corset
+R	\bcardigan\b	cardigan
+R	\braincoat\b	imperméable
+R	\btunic\b	tunique
+R	\bblouse\b	chemisier
+R	\bskirt\b	jupe
+R	\bcoat\b	manteau
 R	\bshirt\b	chemise
-R	\bsweater\b	Jersey
-R	\bdress\b	vêtement
-R	\bjeans\b	les vaches
+R	\bsweater\b	pull
+R	\bdress\b	robe
+R	\bjeans\b	jean
 R	\bpants\b	pantalon
 R	\bbackpack\b	sac à dos
-R	\bsunglasses\b	Les lunettes de soleil
-R	\bglasses\b	Les lunettes
+R	\bsunglasses\b	lunettes de soleil
+R	\bglasses\b	lunettes
 R	\bmask\b	masque
 R	\bhat\b	chapeau
-R	\bcap\b	chapeau
+R	\bcap\b	casquette
 R	\bblack\b(?!\s+[A-Z])	noir
 R	\bwhite\b(?!\s+[A-Z])	blanc
-R	\borange\b(?!\s+[A-Z])	la laine
+R	\borange\b(?!\s+[A-Z])	orange
 R	\byellow\b(?!\s+[A-Z])	jaune
 R	\bgreen\b(?!\s+[A-Z])	vert
 R	\bblue\b(?!\s+[A-Z])	bleu
 R	\bred\b(?!\s+[A-Z])	rouge
 R	\bbrown\b(?!\s+[A-Z])	marron
-R	\bpurple\b(?!\s+[A-Z])	Pourpre
+R	\bpurple\b(?!\s+[A-Z])	violet
 R	\bpink\b(?!\s+[A-Z])	rose
-R	\bgr[ae]y\b(?!\s+[A-Z])	Le gris
+R	\bgr[ae]y\b(?!\s+[A-Z])	gris
 R	\bEl sospechoso es confirmado armado\b	Il est confirmé que le suspect est armé.
 R	\bEl sospechoso es rodeados\b	Le suspect est entouré
 R	\bdark\b(?!\s+[A-Z])	sombre
-R	\blight\b(?!\s+[A-Z])	Bien sûr
+R	\blight\b(?!\s+[A-Z])	clair
 R	\bbright\b(?!\s+[A-Z])	brillant
 RS	\b(?:in|on|at) ([A-Z])	dans le $1
 R	\bshe's\b	Elle est
@@ -13974,11 +14039,11 @@ R	\bwe are getting\b	Nous recevons
 R	\b(?:in|en) central\b	au centre de
 R	\bon a corpse\b	à un cadavre
 R	\breckless conduciendo\b	conduite réfractaire
-R	\ba fight\b	Une bataille
+R	\ba fight\b	une bagarre
 R	\ba drunk driver\b	un conducteur ivre
 R	\bdrunk driver\b	conducteur ivre
 R	\ben downtown\b	au centre
-R	\bdowntown\b	au centre
+RS	\bdowntown\b	au centre
 R	\bmotores disponibles\b	camions de pompiers disponibles
 R	\bpor favor reporten a\b	S'il vous plaît, faites-vous connaître
 R	\brespuesta de incendios\b	les pompiers
@@ -14002,44 +14067,44 @@ R	\b(lleva(?: ahora)?|llevando)\s+(de colores vivos|de varios colores|de color o
 RS	\bneighborhood\-wide\b	Dans tout le quartier
 RS	\bsemi\-automatic\b	pistolet semi-automatique
 RS	\blocation\-wide\b	dans toute la région
-RS	\bmulti\-colored\b	de différentes couleurs
-RS	\bsledgehammer\b	maisons
-RS	\bconvertible\b	à décomposer
+RS	\bmulti\-colored\b	multicolore
+RS	\bsledgehammer\b	masse
+RS	\bconvertible\b	décapotable
 RS	\bcounty\-wide\b	dans tout le comté
 RS	\bimmediately\b	immédiatement
 RS	\bregion\-wide\b	dans toute la région
 RS	\bbottomless\b	sans pantalon
-RS	\bcarjacking\b	vol de véhicule
+RS	\bcarjacking\b	vol de véhicule avec violence
 RS	\bcell\s+phone\b	téléphone portable
-RS	\bflightsuit\b	Un costume de vol
+RS	\bflightsuit\b	combinaison de vol
 RS	\bgreenhouse\b	serre
 RS	\bhelicopter\b	hélicoptère
-RS	\bkidnapping\b	Enlèvement
-RS	\bmotorcycle\b	une moto
-RS	\brespirator\b	respirateur
+RS	\bkidnapping\b	enlèvement
+RS	\bmotorcycle\b	moto
+RS	\brespirator\b	masque respiratoire
 RS	\brestaurant\b	restaurant
 RS	\bstate\-wide\b	dans tout l'État
-RS	\bsuperyacht\b	Je suis là.
-RS	\bsweatpants\b	Des pantalons de chandale
-RS	\btrenchcoat\b	la gabarde
+RS	\bsuperyacht\b	superyacht
+RS	\bsweatpants\b	jogging
+RS	\btrenchcoat\b	trench
 RS	\bunderwater\b	sous l'eau
 RS	\bambulance\b	l'ambulance
-RS	\bbulldozer\b	boudoir
+RS	\bbulldozer\b	bulldozer
 RS	\bbystander\b	passant
-RS	\bcigarette\b	une cigarette
+RS	\bcigarette\b	cigarette
 RS	\bcity\-wide\b	dans toute la ville
-RS	\bexplosion\b	Une explosion
-RS	\bhatchback\b	Compact
-RS	\bhijacking\b	Enlèvement
-RS	\blawnmower\b	moissonneur d'herbe
-RS	\bmotorbike\b	une moto
-RS	\bnightgown\b	chaussette
-RS	\bparachute\b	les parachutes
-RS	\bpatterned\b	avec une empreinte
-RS	\bpowerboat\b	bateaux à moteur
-RS	\bshirtless\b	sans chemise
-RS	\bspeedboat\b	bateaux rapides
-RS	\bsuperbike\b	moto de sport
+RS	\bexplosion\b	explosion
+RS	\bhatchback\b	compacte
+RS	\bhijacking\b	détournement
+RS	\blawnmower\b	tondeuse
+RS	\bmotorbike\b	moto
+RS	\bnightgown\b	chemise de nuit
+RS	\bparachute\b	parachute
+RS	\bpatterned\b	à motifs
+RS	\bpowerboat\b	vedette
+RS	\bshirtless\b	torse nu
+RS	\bspeedboat\b	vedette
+RS	\bsuperbike\b	moto sportive
 RS	\btraveling\b	en voyageant
 RS	\bwarehouse\b	entrepôt
 RS	\bactivity\b	activité
@@ -14048,118 +14113,118 @@ RS	\bairplane\b	avion
 RS	\bairstrip\b	piste d'atterrissage
 RS	\bbleached\b	décoloré
 RS	\bbuilding\b	bâtiment
-RS	\bcrewneck\b	jersey à cou rond
+RS	\bcrewneck\b	sweat ras du cou
 RS	\bemployee\b	employé
-RS	\bforklift\b	les monteurs
-RS	\bg\-string\b	une tang
-RS	\bheadband\b	étoffe
-RS	\bheadgear\b	vêtements pour la tête
+RS	\bforklift\b	chariot élévateur
+RS	\bg\-string\b	string
+RS	\bheadband\b	bandeau
+RS	\bheadgear\b	couvre-chef
 RS	\bhospital\b	hôpital
-RS	\bhypercar\b	hypercoche
-RS	\bsailboat\b	Vélo
+RS	\bhypercar\b	hypercar
+RS	\bsailboat\b	voilier
 RS	\bseaplane\b	hydravion
-RS	\bsighting\b	détection
+RS	\bsighting\b	observation
 RS	\bsubjects\b	les sujets
-RS	\btactical\b	Tactique
-RS	\bairboat\b	à hydrodesulfure
+RS	\btactical\b	tactique
+RS	\bairboat\b	hydroglisseur
 RS	\bairport\b	aéroport
-RS	\bbandana\b	mouchoir
+RS	\bbandana\b	bandana
 RS	\bbicycle\b	vélo
-RS	\bchopper\b	moteur chopper
+RS	\bchopper\b	hélicoptère
 RS	\bcompact\b	Compact
 RS	\bcomplex\b	complexe
-RS	\bcrowbar\b	Levier
-RS	\bentered\b	Il est entré.
-RS	\bfirearm\b	une arme à feu
+RS	\bcrowbar\b	pied-de-biche
+RS	\bentered\b	est entré
+RS	\bfirearm\b	arme à feu
 RS	\bfleeing\b	en fuyant
-RS	\bgraphic\b	avec une empreinte
-RS	\bhandgun\b	une arme à feu
-RS	\bjewelry\b	joyaux
-RS	\bminivan\b	moteur de voiture
-RS	\bscooter\b	écouteur
-RS	\bshotgun\b	fusil à feu
-RS	\bspotted\b	détecté
+RS	\bgraphic\b	à motifs
+RS	\bhandgun\b	pistolet
+RS	\bjewelry\b	bijoux
+RS	\bminivan\b	monospace
+RS	\bscooter\b	scooter
+RS	\bshotgun\b	fusil à pompe
+RS	\bspotted\b	repéré
 RS	\bstadium\b	stade
 RS	\bsubject\b	sujet
-RS	\btopless\b	à la pâte
+RS	\btopless\b	torse nu
 RS	\btractor\b	tracteur
-RS	\buniform\b	Un uniforme
-RS	\bvintage\b	classique
+RS	\buniform\b	uniforme
+RS	\bvintage\b	vintage
 RS	\bwrapped\b	enveloppé
 RS	\baboard\b	à bord
-RS	\bbeanie\b	Chapeau à point
+RS	\bbeanie\b	bonnet
 RS	\bbikini\b	bikini
-RS	\bblonde\b	bleu
+RS	\bblonde\b	blond
 RS	\bbottle\b	bouteille
 RS	\bbright\b	brillant
 RS	\bclinic\b	clinique
-RS	\bdigger\b	ou de l'extraction
+RS	\bdigger\b	pelleteuse
 RS	\be\-bike\b	vélo électrique
-RS	\bfedora\b	chapeau fédora
+RS	\bfedora\b	fedora
 RS	\bgarage\b	Garage
 RS	\bhammer\b	marteau
-RS	\bheaded\b	en se dirigeant
-RS	\bhearse\b	voiture funéraire
+RS	\bheaded\b	se dirigeant
+RS	\bhearse\b	corbillard
 RS	\bhelmet\b	casque
-RS	\bmallet\b	Maçon
+RS	\bmallet\b	maillet
 RS	\bmedium\b	moyenne
 RS	\bnumber\b	numéro
-RS	\borange\b	la laine
-RS	\bpickup\b	camionnette
-RS	\bpistol\b	une arme à feu
-RS	\bpurple\b	Pourpre
+RS	\borange\b	orange
+RS	\bpickup\b	pick-up
+RS	\bpistol\b	pistolet
+RS	\bpurple\b	violet
 RS	\bquarry\b	la carrière
 RS	\briding\b	monté sur
-RS	\bshaved\b	La peau de la peau
-RS	\bshovel\b	la paille
-RS	\bsilver\b	d'argent
+RS	\bshaved\b	rasé
+RS	\bshovel\b	pelle
+RS	\bsilver\b	argenté
 RS	\bstreet\b	rue
-RS	\btophat\b	Une blague
+RS	\btophat\b	haut-de-forme
 RS	\bwrench\b	clé anglaise
 RS	\byellow\b	jaune
 RS	\bbanks\b	banques
-RS	\bbeard\b	Barbe à la main
-RS	\bbeige\b	Les béis
+RS	\bbeard\b	barbe
+RS	\bbeige\b	beige
 RS	\bblack\b	noir
 RS	\bbrown\b	marron
-RS	\bcoach\b	Autobus
+RS	\bcoach\b	autocar
 RS	\bcolor\b	couleur
-RS	\bcoupe\b	Je suis coupe
-RS	\bcrime\b	délit
+RS	\bcoupe\b	coupé
+RS	\bcrime\b	crime
 RS	\bdiner\b	cafétéria
 RS	\beight\b	huit
 RS	\bfield\b	champ
-RS	\bfight\b	une lutte
+RS	\bfight\b	bagarre
 RS	\bgreen\b	vert
-RS	\bhairy\b	poilue
+RS	\bhairy\b	poilu
 RS	\bhotel\b	hôtel
 RS	\bhuman\b	Les humains
 RS	\bkayak\b	kayak
-RS	\blight\b	Bien sûr
+RS	\blight\b	clair
 RS	\bmotel\b	Motel
-RS	\bnaked\b	à nu
+RS	\bnaked\b	nu
 RS	\bphone\b	téléphone
 RS	\bplane\b	avion
 RS	\brifle\b	fusil
-RS	\bsedan\b	une sédanne
+RS	\bsedan\b	berline
 RS	\bseven\b	sept
-RS	\bshort\b	courte
+RS	\bshort\b	short
 RS	\bstore\b	magasin
 RS	\bteddy\b	corps
 RS	\bthree\b	trois
-RS	\btrike\b	à trois cycles
+RS	\btrike\b	trike
 RS	\btruck\b	camion
-RS	\bvisor\b	une visère
+RS	\bvisor\b	visière
 RS	\bwhite\b	blanc
-RS	\byacht\b	Yacht
+RS	\byacht\b	yacht
 RS	\barea\b	zone
-RS	\bbald\b	à la tête blanche
+RS	\bbald\b	chauve
 RS	\bbank\b	banque
-RS	\bbarn\b	grenier
+RS	\bbarn\b	grange
 RS	\bbeer\b	bière
 RS	\bbike\b	vélo
 RS	\bblue\b	bleu
-RS	\bboat\b	navire
+RS	\bboat\b	bateau
 RS	\bboot\b	botte
 RS	\bcafe\b	cafétéria
 RS	\bcash\b	en espèces
@@ -14170,48 +14235,48 @@ RS	\bfarm\b	ferme
 RS	\bfive\b	cinq
 RS	\bfour\b	quatre
 RS	\bgang\b	bande de
-RS	\bgold\b	or
-RS	\bgray\b	Le gris
-RS	\bgrey\b	Le gris
+RS	\bgold\b	doré
+RS	\bgray\b	gris
+RS	\bgrey\b	gris
 RS	\bhair\b	cheveux
 RS	\blane\b	la voie
-RS	\bleft\b	Il a laissé
+RS	\bleft\b	à gauche
 RS	\blong\b	long
 RS	\bmall\b	centre commercial
 R	\bnear\b	près de
 RS	\bnine\b	neuf
 RS	\bpark\b	parc
 RS	\bpink\b	rose
-RS	\bpipe\b	tuyaux
-RS	\bpolo\b	polonais
+RS	\bpipe\b	tuyau
+RS	\bpolo\b	polo
 RS	\bpool\b	piscine
-RS	\brear\b	Le cul
+RS	\brear\b	l'arrière
 RS	\bseat\b	siège
-RS	\bsemi\b	roulettes
+RS	\bsemi\b	semi-remorque
 RS	\bswat\b	contre-émeutes
-RS	\btank\b	réservoir
+RS	\btank\b	char
 RS	\btaxi\b	taxi
 RS	\bzero\b	à zéro
 RS	\bRPG\b	RPG
-RS	\batv\b	Les véhicules électriques
-RS	\bbag\b	sac à main
+RS	\batv\b	quad
+RS	\bbag\b	sac
 RS	\bbar\b	Bar
-RS	\bbat\b	Il bat
-RS	\bbmx\b	Le BMX
+RS	\bbat\b	batte
+RS	\bbmx\b	BMX
 RS	\bbox\b	boîte
 R	\bbus\b	Autobus
 RS	\bhim\b	Il est
-RS	\bjet\b	avion de chasse
+RS	\bjet\b(?!é|è|ê|ë|à|â|î|ï|ô|œ|û|ù|ç)	jet
 RS	\bone\b	Un
-RS	\bpwc\b	moteur à eau
+RS	\bpwc\b	jet-ski
 RS	\brpg\b	RPG
 RS	\bsix\b	six
-RS	\bsuv\b	Les véhicules de luxe
+RS	\bsuv\b	SUV
 RS	\bten\b	dix
-RS	\btie\b	couronne
+RS	\btie\b	cravate
 RS	\btop\b	haut
 RS	\btwo\b	deux
-RS	\brv\b	voiture de tourisme
+RS	\brv\b	camping-car
 RS	\bEl\s+sospechoso\s+es\s+a\b	Le suspect est un
 RS	\bEl\s+sospechoso\s+es\s+an\b	Le suspect est un
 RS	\bEl\s+sospechoso\s+es\s+in\b	Le suspect est en
@@ -14223,19 +14288,19 @@ RS	\bEl\s+sospechoso\s+es\s+armed\s+with\b	Le suspect est armé de
 RS	\bEl\s+sospechoso\s+es\s+armed\b	Le suspect est armé.
 RS	\bEl\s+sospechoso\s+es\s+heavily\s+armed\b	Le suspect est fortement armé.
 RS	\bEl\s+sospechoso\s+es\s+bald\b	Le suspect est chauve.
-RS	\b(?:his|her|their)\s+(?=[a-z])	- Je vous en prie !
+RS	\b(?:his|her|their)\s+(?=[a-z])	son 
 RS	\bOfficer\b	Officier
 RS	\bSubject\b	Sujet de l'article
 RS	\bSubjects\b	Sujets à porter
-RS	\bSuspect\b	Suspect
-RS	\bSuspects\b	Les suspects
-RS	\bRobbery\b	Le vol
-RS	\bLost visual\b	Le contact visuel perdu
-RS	\blost visual\b	Le contact visuel perdu
-RS	\bLost sight\b	Le contact visuel perdu
-RS	\blost sight\b	Le contact visuel perdu
-RS	\bvan\b	voiture de tourisme
-RS	\bSUV\b	Les véhicules de luxe
+RS	\bSuspect\b(?!é|è|ê|ë|à|â|î|ï|ô|œ|û|ù|ç)	suspect
+RS	\bSuspects\b	suspects
+RS	\bRobbery\b	braquage
+RS	\bLost visual\b	Contact visuel perdu
+RS	\blost visual\b	contact visuel perdu
+RS	\bLost sight\b	contact visuel perdu
+RS	\blost sight\b	contact visuel perdu
+RS	\bvan\b	camionnette
+RS	\bSUV\b	SUV
 R	^\s*classic\s*$	C'est un classique
 R	^\s*custom\s*$	Personnalisé
 RS	\bsombrero(?: sombrero)+ fedora\b	chapeau fédora
@@ -14244,20 +14309,20 @@ RS	\bLa sospechosa es una mujer,? (joven|mayor|de mediana edad)\b	La suspecte es
 RS	\bEl sospechoso es (?:un hombre )?corpulento, (?:una )?mujer\b	La suspectée est une femme de corps.
 RS	\bEl sospechoso es (?:un hombre )?(joven|mayor|de mediana edad), (?:una )?mujer\b	La suspecte est une femme $1
 RS	\bEl sospechoso es (?:una )?mujer,? corpulento\b	La suspectée est une femme de corps.
-RS	\boff\s+of\s+(?=\d)	près de la
-RS	\boff\s+(?=\d)	près de la
-RS	\bon\s+(?=\d)	dans le
-RS	\boff\s+of\s+	près de
-RS	\boff\s+	près de
-RS	\bin\s+	en
-RS	\bon\s+	en
-RS	\bat\s+	en
-RS	\bof\s+	de
+RS	\boff\s+of\s+(?=\d)	près de la 
+RS	\boff\s+(?=\d)	près de la 
+RS	\bon\s+(?=\d)	sur la 
+RS	\boff\s+of\s+	près de 
+RS	\boff\s+	près de 
+RS	\bin\s+	à 
+RS	\bon\s+(?!(?:a|dirait)\b)	sur 
+RS	\bat\s+	à 
+RS	\bof\s+	de 
 R	\ben\s+el\s+el\b	dans le
 R	\ben\s+la\s+la\b	dans le
 R	\ben\s+los\s+los\b	dans les
 R	\ben\s+las\s+las\b	dans les
-R	\bla\s+la\b	La
+R	\bla\s+la\b	la
 R	\bel\s+el\b	le
 RS	^(\d[\d-]+)\s+En el lugar\b	$1 à l'emplacement
 R	\bEl\s+sospechoso\s+es\s+(?:ahora\s+)?conduciendo\b	Le suspect conduit
@@ -14298,13 +14363,13 @@ R	\bAll\s+el\b	Tout le monde
 R	\bAll\s+right\b	Je suis bien
 R	\bAll\s+income\b	Tout le monde
 R	\bAll\s+of\s+you\b	Vous tous
-R	\bAll\b	Tout le monde
+R	\bAll\b(?!é|è|ê|ë|à|â|î|ï|ô|œ|û|ù|ç)	Tout le monde
 R	\bUstedes\s+see\b	Je vous rejoins
 R	\bUstedes\s+again\b	encore une fois
 R	\bagain\b	encore une fois
 R	\buse\s+key\b	clé
 R	\buse\b	utiliser
-R	\bpart\b	partie
+R	\bpart\b	part
 R	\btrespasser\b	intrus
 R	\bDejen\s+a\s+parte\s+del\b	Laissez une partie de
 R	\bDejen\s+parte\b	Laissez-moi une part
@@ -14386,7 +14451,7 @@ R	\byendo\s+justo\b	Il va à droite
 R	\ben\s+claro\b	au feu
 R	\b(?:El|La)\s+zona\s+es\s+claro\b	La zone est dégagée
 R	\bClaro\s+el\s+zona\b	Dégagez la zone
-R	\b(derecha|izquierda)\s+(?=\d)	$1 en
+R	\b(derecha|izquierda)\s+(?=\d)	$1 en 
 RS	(?!(?:El|La|Los|Las|Un|Una|Su|Sus|Mi|Tu|Nuestro|Nuestra)\s)([A-Z][A-Za-z'-]+)\s+islas\b	Les îles $1
 RS	(?!(?:El|La|Los|Las|Un|Una|Su|Sus|Mi|Tu|Nuestro|Nuestra)\s)([A-Z][A-Za-z'-]+)\s+isla\b	$1 Island
 RS	(?!(?:El|La|Los|Las|Un|Una|Su|Sus|Mi|Tu|Nuestro|Nuestra)\s)([A-Z][A-Za-z'-]+)\s+lago\b	Le lac $1
@@ -14600,3 +14665,11 @@ E	Suspect is slender, latina female.	Signalement : femme latina, mince.
 E	Suspect is small build, latina female.	Signalement : femme latina, de petit gabarit.
 E	Suspect is heavy build, latina female.	Signalement : femme latina, de forte corpulence.
 E	We have reports of an assault. Sending EMS to the scene, victim is reported to be a mixed ethnicity female.	Agression signalée. Secours en route. Victime signalée : femme métisse.
+R	\b(?:Le|La)\s+suspecte?\s+est\s+(?=(?:un |une |homme|femme|jeune|mince|adolescent|d'environ|d'âge|de carrure|de forte corp|de corp|de petit gab))	Signalement : 
+R	\best\s+conduit\s+	est au volant : 
+R	\bSignalement : conduit\s+	Suspect au volant : 
+RS	\ba\s+a\s+(?=échappé|été|volé|pris|percuté|tiré)	a 
+RS	,\s+suspect\s+(?=est |a )	, le suspect 
+R	\b(?:il|elle|ils)\s+(?:est|sont)\s+avec\s+	Tenue : 
+R	\b(?:il|elle|ils)\s+porte(?:nt)?\s+(?!maintenant)(?:un |une )?	Tenue : 
+R	\bde\s+(une?)\b	d'$1
