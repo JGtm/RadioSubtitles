@@ -14747,4 +14747,10 @@ RS	\benviron 7'0(?!\d)\"?	environ 2,13 m
 RS	\benviron 7'1(?!\d)\"?	environ 2,16 m
 RS	\benviron 7'2(?!\d)\"?	environ 2,18 m
 RS	\b(Il|Elle|il|elle) est environ (?=\d,)	$1 fait environ 
+R	\bmini-peignoir\b	mini-robe
+R	\bpeignoir d'	robe d'
+R	\bt-chemise\b	t-shirt
+RS	\bpolo (\S+) chemise\b	polo $1
+RS	\bune? homme Je tire\b	un homme touché par balle
+RS	\bune? femme Je tire\b	une femme touchée par balle
 R	\bde\s+(une?)\b	d'$1
