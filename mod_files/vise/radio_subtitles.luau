@@ -29,6 +29,11 @@ local CONFIG = {
     bg_opacity = 0.0, -- default: NO background box (clean outlined text only)
     show_prefix = false,
     two_lines = true,
+    -- true: lines go through the game's own subtitles, so size, font and
+    -- background follow the game's settings. Position, size, color, background
+    -- and two_lines above are then unused.
+    game_style = false,
+    all_radio = false, -- true: also the radio heard when the police are not after the player
     fade_in_s = 0.15,
     fade_out_s = 0.35,
     hold_after_s = 3.5,
@@ -58,7 +63,7 @@ type SubtitleEntry = {
 
 local mailbox_addr: number? = nil
 local history: { SubtitleEntry } = {}
-local font_cache: { [number]: number } = {}
+local font_cache: { [number]: any } = {}
 local NOW = 0
 local enabled = true
 local last_seq = 0
@@ -70,6 +75,9 @@ local last_audible_log: boolean? = nil
 local avail_langs: { string } = { "auto", "es-ES", "en-US" }
 local lang_idx = 1
 local color_preset_idx = 1
+-- false: Insert / LB + D-pad down no longer open the settings page (it stays
+-- reachable from the ui_kit Mods page).
+local menu_shortcut = true
 
 -- Keyboard navigation while INSERT menu is open (zero mouse needed, zero ImGui widget conflicts)
 local VK_UP = 0x26
@@ -95,6 +103,10 @@ end
 -- Localized menu strings (follows active_lang, fallback: en)
 local UI_STRINGS: { [string]: { [string]: string } } = {
     es = {
+        game_style = "Estilo del juego",
+        desc_game_style = "Usa los subtitulos del juego: el tamano y el fondo siguen sus ajustes.",
+        all_radio = "Tambien sin busqueda",
+        desc_all_radio = "Muestra tambien los avisos que se oyen cuando la policia no te busca.",
         title = "Radio Subtitles " .. MOD_VERSION .. " - Ajustes",
         hint = "Arriba/Abajo: elegir  |  Izq/Der: cambiar  |  Insert: cerrar",
         status_ok = "Estado: Conectado",
@@ -136,6 +148,10 @@ local UI_STRINGS: { [string]: { [string]: string } } = {
         prefix_txt = "[RADIO] ",
     },
     en = {
+        game_style = "Game subtitle style",
+        desc_game_style = "Use the game's own subtitles: size and background follow its settings.",
+        all_radio = "Even when not wanted",
+        desc_all_radio = "Also show the radio you hear while the police are not after you.",
         title = "Radio Subtitles " .. MOD_VERSION .. " - Settings",
         hint = "Up/Down: select  |  Left/Right: change  |  Insert: close",
         status_ok = "Status: Connected",
@@ -177,6 +193,10 @@ local UI_STRINGS: { [string]: { [string]: string } } = {
         prefix_txt = "[RADIO] ",
     },
     fr = {
+        game_style = "Style du jeu",
+        desc_game_style = "Passe par les sous-titres du jeu : taille et fond suivent ses reglages.",
+        all_radio = "Meme sans etre recherche",
+        desc_all_radio = "Affiche aussi les messages entendus quand la police ne te cherche pas.",
         title = "Radio Subtitles " .. MOD_VERSION .. " - Parametres",
         hint = "Haut/Bas: choisir  |  Gauche/Droite: regler  |  Insert: fermer",
         status_ok = "Statut : Connecte",
@@ -198,7 +218,7 @@ local UI_STRINGS: { [string]: { [string]: string } } = {
         c_green = "Vert",
         c_orange = "Orange",
         reset = "Reinitialiser",
-        sample = "A toutes les unites, suspect repere dans le secteur.",
+        sample = "À toutes les unités, suspect repéré dans le secteur.",
         tab_general = "General",
         tab_look = "Apparence",
         status_label = "Statut",
@@ -218,6 +238,10 @@ local UI_STRINGS: { [string]: { [string]: string } } = {
         prefix_txt = "[RADIO] ",
     },
     pt = {
+        game_style = "Estilo do jogo",
+        desc_game_style = "Usa as legendas do jogo: tamanho e fundo seguem as configuracoes dele.",
+        all_radio = "Mesmo sem ser procurado",
+        desc_all_radio = "Mostra tambem os avisos ouvidos quando a policia nao procura voce.",
         title = "Radio Subtitles " .. MOD_VERSION .. " - Configuracoes",
         hint = "Cima/Baixo: escolher  |  Esq/Dir: mudar  |  Insert: fechar",
         status_ok = "Status: Conectado",
@@ -259,6 +283,10 @@ local UI_STRINGS: { [string]: { [string]: string } } = {
         prefix_txt = "[RADIO] ",
     },
     de = {
+        game_style = "Stil des Spiels",
+        desc_game_style = "Nutzt die Untertitel des Spiels: Grosse und Hintergrund wie dort eingestellt.",
+        all_radio = "Auch ohne Fahndung",
+        desc_all_radio = "Zeigt auch den Funk, den man hort, wenn die Polizei dich nicht sucht.",
         title = "Radio Subtitles " .. MOD_VERSION .. " - Einstellungen",
         hint = "Hoch/Runter: wahlen  |  Links/Rechts: andern  |  Insert: zu",
         status_ok = "Status: Verbunden",
@@ -300,6 +328,10 @@ local UI_STRINGS: { [string]: { [string]: string } } = {
         prefix_txt = "[FUNK] ",
     },
     it = {
+        game_style = "Stile del gioco",
+        desc_game_style = "Usa i sottotitoli del gioco: dimensione e sfondo seguono le sue impostazioni.",
+        all_radio = "Anche se non ricercato",
+        desc_all_radio = "Mostra anche i messaggi che senti quando la polizia non ti cerca.",
         title = "Radio Subtitles " .. MOD_VERSION .. " - Impostazioni",
         hint = "Su/Giu: scegli  |  Sin/Des: cambia  |  Insert: chiudi",
         status_ok = "Stato: Connesso",
@@ -369,6 +401,9 @@ local function save_storage()
     pcall(vise.storage.set, "rs_2l", if CONFIG.two_lines then "1" else "0")
     pcall(vise.storage.set, "rs_pre", if CONFIG.show_prefix then "1" else "0")
     pcall(vise.storage.set, "rs_en", if enabled then "1" else "0")
+    pcall(vise.storage.set, "rs_game", if CONFIG.game_style then "1" else "0")
+    pcall(vise.storage.set, "rs_all", if CONFIG.all_radio then "1" else "0")
+    pcall(vise.storage.set, "rs_key", if menu_shortcut then "1" else "0")
     pcall(vise.storage.set, "rs_lang", CONFIG.language)
 end
 
@@ -393,6 +428,9 @@ local function load_storage()
     -- Legacy rs_aud* relevance-toggle keys are intentionally ignored: the
     -- relevance filter is always ON and no longer has a menu switch.
     local en = get_num("rs_en"); if en ~= nil then enabled = (en ~= 0) end
+    local gs = get_num("rs_game"); if gs ~= nil then CONFIG.game_style = (gs ~= 0) end
+    local ar = get_num("rs_all"); if ar ~= nil then CONFIG.all_radio = (ar ~= 0) end
+    local mk = get_num("rs_key"); if mk ~= nil then menu_shortcut = (mk ~= 0) end
     local ok_l, lv = pcall(vise.storage.get, "rs_lang")
     if ok_l and type(lv) == "string" and lv ~= "" then
         CONFIG.language = lv
@@ -431,15 +469,38 @@ local function sync_lang_index()
     lang_idx = 1
 end
 
-local function push_line(text: string, log_it: boolean?)
-    if log_it ~= false then
-        vise.log("radio_subtitles: " .. text)
+-- Lines for the game's own subtitles wait here for the next script tick, where
+-- vise.subtitle may be called.
+type GameLine = { text: string, hold: number }
+local game_queue: { GameLine } = {}
+local game_handle: number? = nil
+local game_text, game_until = "", 0
+-- Two messages can start in the same second: each one stays at least this long.
+local GAME_MIN_S = 2.0
+local game_next = 0
+
+local function has_game_subtitles(): boolean
+    local api = (vise :: any).subtitle
+    return api ~= nil and api.show ~= nil and api.clear ~= nil
+end
+
+local function queue_game_line(text: string, hold: number)
+    if #game_queue < 8 then
+        table.insert(game_queue, { text = text, hold = hold })
     end
-    local hold = math.clamp(CONFIG.hold_after_s + #text * CONFIG.hold_per_char_s, CONFIG.hold_after_s, CONFIG.hold_max_s)
-    if #history > 0 and history[#history].text == text then
-        history[#history].expires_at = NOW + hold
-        return
+end
+
+local function clear_game_line()
+    game_queue = {}
+    if game_handle ~= nil then
+        pcall((vise :: any).subtitle.clear, game_handle)
+        game_handle = nil
     end
+    game_text, game_until = "", 0
+    game_next = 0
+end
+
+local function overlay_line(text: string, hold: number)
     table.insert(history, {
         text = text,
         started_at = NOW,
@@ -451,13 +512,78 @@ local function push_line(text: string, log_it: boolean?)
     end
 end
 
+local function flush_game_lines()
+    if #game_queue == 0 then
+        return
+    end
+    if not enabled then
+        game_queue = {}
+        return
+    end
+    if NOW < game_next then
+        return
+    end
+    local line = table.remove(game_queue, 1)
+    if line ~= nil then
+        if line.text ~= game_text or NOW >= game_until then
+            local prefix = if CONFIG.show_prefix then ui_t().prefix_txt else ""
+            local ok, handle = pcall((vise :: any).subtitle.show, prefix .. line.text, math.floor(line.hold * 1000))
+            if ok and type(handle) == "number" and handle ~= 0 then
+                game_handle, game_text, game_until = handle, line.text, NOW + line.hold
+                game_next = NOW + GAME_MIN_S
+            else
+                -- Refused by the game: draw the line ourselves.
+                overlay_line(line.text, line.hold)
+            end
+        end
+    end
+end
+
+local function push_line(text: string, log_it: boolean?)
+    if log_it ~= false then
+        vise.log("radio_subtitles: " .. text)
+    end
+    local hold = math.clamp(CONFIG.hold_after_s + #text * CONFIG.hold_per_char_s, CONFIG.hold_after_s, CONFIG.hold_max_s)
+    if CONFIG.game_style and has_game_subtitles() then
+        queue_game_line(text, hold)
+        return
+    end
+    if #history > 0 and history[#history].text == text then
+        history[#history].expires_at = NOW + hold
+        return
+    end
+    overlay_line(text, hold)
+end
+
+-- The relevance filter must not remove a preview: the player is usually not
+-- wanted while changing the settings.
+local PREVIEW_S = 8.0
+local preview_until = 0
+
+local function clear_history()
+    if NOW >= preview_until then
+        history = {}
+        clear_game_line()
+    end
+end
+
 local function show_preview()
     local tr = ui_t()
+    local sample = if CONFIG.active_lang == "ru-RU"
+        then "Всем экипажам, подозреваемый замечен в этом районе."
+        else tr.sample
+    clear_game_line()
+    history = {}
+    preview_until = NOW + PREVIEW_S
+    if CONFIG.game_style and has_game_subtitles() then
+        queue_game_line(sample, PREVIEW_S)
+        return
+    end
     history = {
         {
-            text = if CONFIG.active_lang == "ru-RU" then "Всем экипажам, подозреваемый замечен в этом районе." else tr.sample,
+            text = sample,
             started_at = NOW - CONFIG.fade_in_s,
-            expires_at = NOW + 4.5,
+            expires_at = preview_until,
         },
     }
 end
@@ -476,14 +602,17 @@ local function ru_display(text: string): string
     return result
 end
 
-local function get_font(px: number): number?
-    local cached = font_cache[px]
+local function get_font(px: number, ru: boolean?): number?
+    local key = if ru then -px else px
+    local cached = font_cache[key]
     if cached ~= nil then
         return cached
     end
-    local loaded = vise.ui.load_font(CONFIG.font, px)
+    local loaded = vise.ui.load_font(if ru then "fonts/radio_ru.ttf" else CONFIG.font, px)
     if loaded then
-        font_cache[px] = loaded
+        font_cache[key] = loaded
+    elseif ru then
+        font_cache[key] = false -- optional file: do not look for it every frame
     end
     return loaded
 end
@@ -500,6 +629,9 @@ end
 -- Returns (relevant, reason). `reason` is a short diagnostic string logged to
 -- vise.log on state changes (used to verify each native check live).
 local function radio_relevance(): (boolean, string)
+    if CONFIG.all_radio then
+        return true, "all_radio"
+    end
     -- Relevance mode (always ON): only show subtitles when the police radio
     -- concerns the player. PLAYER::PLAYER_ID -> h returns an invalid handle in
     -- this build, so use PLAYER_PED_ID + handle_valid. If the context cannot
@@ -689,7 +821,7 @@ local function drain_radio_ring()
                     vise.log(string.format("radio_subtitles line seq=%d key=%08x table=%04x police=%s", seq, seq, table_id, tostring(police)))
                 else
                     -- Strict audible mode: drop lines the player cannot hear.
-                    history = {}
+                    clear_history()
                 end
             end
         end
@@ -727,6 +859,8 @@ local function reset_defaults()
     CONFIG.bg_opacity = 0.0 -- no background box
     CONFIG.show_prefix = false
     CONFIG.two_lines = true
+    CONFIG.game_style = false
+    CONFIG.all_radio = false
     apply_color_idx(1) -- Police Blue
     enabled = true
     sync_lang_index()
@@ -742,7 +876,9 @@ do
     if ok and type(kit) == "table"
         and type(kit.page) == "function"
         and type(kit.tick) == "function"
-        and type(kit.open_with) == "function" then
+        and type(kit.open_with) == "function"
+        and type(kit.is_open) == "function"
+        and type(kit.toggle_open) == "function" then
         UI_KIT = kit
     end
 end
@@ -803,6 +939,8 @@ if UI_KIT ~= nil then
         R.two_lines.value = CONFIG.two_lines == true
         R.prefix.value = CONFIG.show_prefix == true
         R.enable.value = enabled == true
+        R.game_style.value = CONFIG.game_style == true
+        R.all_radio.value = CONFIG.all_radio == true
         local tr = ui_t()
         R.status.text = if mailbox_seen then tr.online else tr.waiting
     end
@@ -825,6 +963,10 @@ if UI_KIT ~= nil then
         R.lang.detail = { body = tr.desc_lang }
         R.enable.label = tr.enable
         R.enable.detail = { body = tr.desc_enable }
+        R.game_style.label = tr.game_style
+        R.game_style.detail = { body = tr.desc_game_style }
+        R.all_radio.label = tr.all_radio
+        R.all_radio.detail = { body = tr.desc_all_radio }
         R.two_lines.label = tr.two_lines
         R.two_lines.detail = { body = tr.desc_two_lines }
         R.prefix.label = tr.prefix
@@ -864,6 +1006,16 @@ if UI_KIT ~= nil then
         enabled = v
         save_storage()
     end, { id = "enable", detail = { body = tr0.desc_enable } })
+
+    R.game_style = UI_KIT.toggle(tr0.game_style, CONFIG.game_style, function(v: boolean)
+        CONFIG.game_style = v
+        save_storage()
+        show_preview()
+    end, { id = "game_style", detail = { body = tr0.desc_game_style } })
+    R.all_radio = UI_KIT.toggle(tr0.all_radio, CONFIG.all_radio, function(v: boolean)
+        CONFIG.all_radio = v
+        save_storage()
+    end, { id = "all_radio", detail = { body = tr0.desc_all_radio } })
 
     R.two_lines = UI_KIT.toggle(tr0.two_lines, CONFIG.two_lines, function(v: boolean)
         CONFIG.two_lines = v
@@ -940,7 +1092,7 @@ if UI_KIT ~= nil then
         title = "Radio Subtitles " .. MOD_VERSION,
         tabs = {
             { name = tr0.tab_general, rows = {
-                R.lang, R.enable, R.two_lines, R.prefix, R.status, R.test, R.reset,
+                R.lang, R.enable, R.all_radio, R.game_style, R.two_lines, R.prefix, R.status, R.test, R.reset,
             } },
             { name = tr0.tab_look, rows = {
                 R.x, R.y, R.font, R.bg, R.color,
@@ -975,7 +1127,12 @@ if UI_KIT ~= nil then
     if type(UI_KIT.register) == "function" then
         UI_KIT.register("Radio Subtitles", KIT.page, { desc = "Police-radio subtitles settings" })
     end
-    UI_KIT.open_with(KIT.page, { key = "INSERT", pad = { "LB", "DPAD_DOWN" } })
+    UI_KIT.open_with(function()
+        if menu_shortcut or UI_KIT.is_open(KIT.page) then
+            UI_KIT.toggle_open(KIT.page)
+        end
+    end, { key = "INSERT", pad = { "LB", "DPAD_DOWN" } })
+    KIT.sync = kit_sync_rows
 
     kit_sync_rows()
     KIT.refresh_labels()
@@ -1166,8 +1323,9 @@ vise.ui.on_hud(function()
     if vw <= 0 or vh <= 0 then
         return
     end
-    local px = current_font_px()
-    local ru_font = if CONFIG.active_lang == "ru-RU" then font_cache[-px] else nil
+    -- Sizes are for a 1080-line picture, so the text keeps its share of the screen.
+    local px = math.clamp(math.floor(current_font_px() * vh / 1080 + 0.5), 12, 128)
+    local ru_font = if CONFIG.active_lang == "ru-RU" then get_font(px, true) else nil
     local fid = ru_font or get_font(px)
     local pushed = false
     if fid and vise.ui.push_font(fid) then
@@ -1237,18 +1395,79 @@ vise.ui.on_hud(function()
 end)
 
 load_storage()
--- Pre-load all discrete font sizes so switching size is instant and always crisp
-for _, sz in ipairs(FONT_SIZES) do
-    get_font(sz)
-    local ok, ru = pcall(vise.ui.load_font, "fonts/radio_ru.ttf", sz)
-    if ok and ru then font_cache[-sz] = ru end
+
+-- Settings from another mod (for example a native settings menu), over the VISE
+-- event bus. Send "radio_subtitles.set" with any of these keys; missing or
+-- invalid ones are left as they are:
+--   enabled, prefix, menu_shortcut   boolean
+--   game_style   boolean: use the game's own subtitles
+--   all_radio    boolean: also show the radio when the police are not after the player
+--   language     "auto" or a language pack code ("fr-FR")
+-- "radio_subtitles.ready" is sent when this script starts, so that the other mod
+-- knows when to send its values.
+local function apply_external(p: any)
+    if type(p) ~= "table" then
+        return
+    end
+    local changed, look = false, false
+    if type(p.enabled) == "boolean" and p.enabled ~= enabled then
+        enabled = p.enabled
+        changed = true
+    end
+    if type(p.menu_shortcut) == "boolean" and p.menu_shortcut ~= menu_shortcut then
+        menu_shortcut = p.menu_shortcut
+        changed = true
+    end
+    if type(p.all_radio) == "boolean" and p.all_radio ~= CONFIG.all_radio then
+        CONFIG.all_radio = p.all_radio
+        changed = true
+    end
+    if type(p.game_style) == "boolean" and p.game_style ~= CONFIG.game_style then
+        CONFIG.game_style = p.game_style
+        look = true
+    end
+    if type(p.prefix) == "boolean" and p.prefix ~= CONFIG.show_prefix then
+        CONFIG.show_prefix = p.prefix
+        look = true
+    end
+    local lang = p.language
+    if type(lang) == "string" and lang ~= CONFIG.language
+        and (lang == "auto" or string.match(lang, "^%a%a%-%a%a$") ~= nil) then
+        CONFIG.language = lang
+        if lang ~= "auto" then
+            CONFIG.active_lang = lang
+        end
+        sync_lang_index()
+        look = true
+    end
+    if not changed and not look then
+        return
+    end
+    save_storage()
+    if KIT ~= nil then
+        KIT.sync()
+    end
+    if look and enabled then
+        show_preview()
+    end
 end
-vise.log("radio_subtitles: RU aliases=" .. tostring(font_cache[-26] ~= nil))
-vise.log("radio_subtitles " .. MOD_VERSION .. " ready (font=" .. CONFIG.font .. " loaded=" .. tostring(font_cache[26] ~= nil) .. ", menu: Insert/" .. (if UI_KIT ~= nil then "ui_kit" else "imgui") .. ")")
+
+if vise.events ~= nil and vise.events.on ~= nil and vise.events.emit ~= nil then
+    pcall(vise.events.on, "radio_subtitles.set", apply_external)
+    pcall(vise.events.emit, "radio_subtitles.ready", { version = MOD_VERSION })
+end
+
+-- Fonts load on the first line drawn: the overlay is not up yet, and the size
+-- depends on the picture height.
+vise.log("radio_subtitles " .. MOD_VERSION .. " ready (font=" .. CONFIG.font .. ", menu: Insert/" .. (if UI_KIT ~= nil then "ui_kit" else "imgui") .. ")")
 
 local audible_poll_t = 0.0
 vise.on_tick(function(dt)
     NOW += dt
+    if game_handle ~= nil and NOW >= game_until then
+        game_handle = nil
+    end
+    flush_game_lines()
     if UI_KIT == nil then
         handle_kbd_menu()
     end
@@ -1260,8 +1479,8 @@ vise.on_tick(function(dt)
             last_audible_log = audible
             vise.log("radio_subtitles: audible_context=" .. tostring(audible) .. " (" .. reason .. ")")
         end
-        if not audible and #history > 0 then
-            history = {}
+        if not audible and (#history > 0 or game_handle ~= nil) then
+            clear_history()
         end
     end
 end)
@@ -1292,7 +1511,7 @@ vise.on_tick(function()
                         vise.log(string.format("radio_subtitles line seq=%d key=%08x table=%04x police=%s", seq, key, table_id, tostring(police)))
                     else
                         -- Suppress ambient scanner lines the player cannot hear.
-                        history = {}
+                        clear_history()
                     end
                 end
             end
