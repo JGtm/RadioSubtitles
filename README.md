@@ -1,13 +1,13 @@
 <!-- portwatch-verify-jdu4aahimxri -->
 
-> **Subtítulos de radio policial para GTA VI 1.0.2.1 (VODKA / VISE) — v1.0**
+> **Subtítulos de radio policial para GTA VI 1.0.2.1 (VODKA / VISE) — v1.1**
 > Usa ventana o ventana sin bordes; el modo exclusivo puede ocultar los subtítulos. Solo para partidas locales.
 
 # Radio Subtitles | GTA VI
 
 ![Radio Subtitles](assets/banner.png)
 
-**Download:** get `RadioSubtitles_v1.0.zip` from the [Releases](../../releases/latest) page, extract it and run `Install_Mod.bat`. See [`screenshots/`](screenshots) for more images.
+**Download:** get `RadioSubtitles_v1.1.zip` from the [Releases](../../releases/latest) page, extract it and run `Install_Mod.bat`. See [`screenshots/`](screenshots) for more images.
 
 ## Contributing
 
@@ -38,7 +38,7 @@ Subtítulos en tiempo real para la radio policial de GTA VI. El mod escucha los 
 **Uso**
 - Pulsa `Insert` para abrir o cerrar el menú de ajustes.
 - Arriba/Abajo eligen la opción; Izquierda/Derecha cambian el valor y lo guardan en `plugins\radio_subtitles.ini`.
-- `Language` cambia el idioma; `Enabled` activa o desactiva los subtítulos; `Size`, `X`, `Y`, `Color` y `Panel` ajustan la apariencia; `Prefix` añade `[RADIO]`; `History` muestra el mensaje anterior mientras siga vigente; `Reset` restaura los valores predeterminados.
+- `Language` cambia el idioma; `Enabled` activa o desactiva los subtítulos; `Size`, `X`, `Y`, `Color` y `Panel` ajustan la apariencia; `Prefix` añade `[RADIO]`; `History` muestra el mensaje anterior mientras siga vigente; `Estilo del juego` usa los subtítulos nativos del juego; `También sin búsqueda` muestra avisos aunque no te busque la policía; `Reset` restaura los valores predeterminados.
 - Otros mods (por ejemplo, un menú de ajustes nativo) pueden cambiar estos ajustes con el evento VISE `radio_subtitles.set`, y desactivar el atajo `Insert` con `menu_shortcut = false`. Las claves aceptadas están en `radio_subtitles.luau`, encima de `apply_external`.
 - Idiomas incluidos: inglés original, español de España, francés, alemán, italiano, portugués de Brasil, ruso e hindi. `Auto` intenta detectar el idioma del juego y puede recurrir al español.
 - El menú está en español, inglés, francés, portugués, alemán e italiano; con el juego en ruso o hindi el menú usa inglés como respaldo.
@@ -69,7 +69,7 @@ Real-time police radio subtitles for GTA VI. The mod listens to the game's playb
 **Usage**
 - Press `Insert` to open or close the settings menu.
 - Up/Down select an option; Left/Right change the value and save it to `plugins\radio_subtitles.ini`.
-- `Language` switches language; `Enabled` turns subtitles on/off; `Size`, `X`, `Y`, `Color` and `Panel` adjust appearance; `Prefix` adds `[RADIO]`; `History` shows the previous message while still relevant; `Reset` restores defaults.
+- `Language` switches language; `Enabled` turns subtitles on/off; `Size`, `X`, `Y`, `Color` and `Panel` adjust appearance; `Prefix` adds `[RADIO]`; `History` shows the previous message while still relevant; `Game subtitle style` uses the game's native subtitles; `Even when not wanted` shows radio lines even when not wanted; `Reset` restores defaults.
 - Other mods (for example a native settings menu) can change these settings with the VISE event `radio_subtitles.set`, and turn the `Insert` shortcut off with `menu_shortcut = false`. The accepted keys are listed in `radio_subtitles.luau`, above `apply_external`.
 - Included languages: original English, European Spanish, French, German, Italian, Brazilian Portuguese, Russian and Hindi. `Auto` tries to detect the game language and may fall back to Spanish.
 - The menu is available in Spanish, English, French, Portuguese, German and Italian; with the game in Russian or Hindi the menu falls back to English.

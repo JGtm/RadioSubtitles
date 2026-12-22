@@ -6,7 +6,7 @@
 --
 -- Press INSERT in-game to open the settings menu (navigate with Up/Down/Left/Right).
 
-local MOD_VERSION = "v1.0"
+local MOD_VERSION = "v1.1"
 
 local FONT_SIZES = { 18, 22, 26, 30, 34, 38, 42, 46 }
 local COLOR_LIST = {
