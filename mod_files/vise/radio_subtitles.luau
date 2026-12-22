@@ -606,15 +606,17 @@ local function get_font(px: number, ru: boolean?): number?
     local key = if ru then -px else px
     local cached = font_cache[key]
     if cached ~= nil then
-        return cached
+        return cached or nil
     end
-    local loaded = vise.ui.load_font(if ru then "fonts/radio_ru.ttf" else CONFIG.font, px)
-    if loaded then
+    local ok, loaded = pcall(vise.ui.load_font, if ru then "fonts/radio_ru.ttf" else CONFIG.font, px)
+    if ok and loaded then
         font_cache[key] = loaded
-    elseif ru then
+        return loaded
+    end
+    if ru then
         font_cache[key] = false -- optional file: do not look for it every frame
     end
-    return loaded
+    return nil
 end
 
 -- Relevance filter mapped to the GTA 6 star system (investigated 19/12,
@@ -1004,6 +1006,9 @@ if UI_KIT ~= nil then
 
     R.enable = UI_KIT.toggle(tr0.enable, enabled, function(v: boolean)
         enabled = v
+        if not enabled then
+            clear_game_line()
+        end
         save_storage()
     end, { id = "enable", detail = { body = tr0.desc_enable } })
 
@@ -1278,6 +1283,9 @@ local function handle_kbd_menu()
         changed = true; preview = true
     elseif kbd_sel == 9 then
         enabled = not enabled
+        if not enabled then
+            clear_game_line()
+        end
         changed = true
     elseif kbd_sel == 10 then
         reset_defaults()
@@ -1412,6 +1420,9 @@ local function apply_external(p: any)
     local changed, look = false, false
     if type(p.enabled) == "boolean" and p.enabled ~= enabled then
         enabled = p.enabled
+        if not enabled then
+            clear_game_line()
+        end
         changed = true
     end
     if type(p.menu_shortcut) == "boolean" and p.menu_shortcut ~= menu_shortcut then
