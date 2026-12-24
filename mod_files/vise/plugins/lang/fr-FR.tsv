@@ -21491,3 +21491,105 @@ RS	([.!?]) suspect	$1 Suspect
 RS	([.!?]) position	$1 Position
 RS	\b(portant|forcer|avec) Un 	$1 un 
 RS	\b(portant|forcer|avec) Une 	$1 une 
+R	\bpeignoir portefeuille\b	robe portefeuille
+R	\bbikini bottom\b	bas de bikini
+R	\bun agression\b	une agression
+R	(tenue : [^.]*) et une? 	$1 et 
+R	(tenue : )sombre ([^.,]+?) bleue(?= et |[.,]|$)	$1$2 bleu foncé
+R	(tenue : )clair ([^.,]+?) bleue(?= et |[.,]|$)	$1$2 bleu clair
+R	(tenue : )brillant ([^.,]+?) bleue(?= et |[.,]|$)	$1$2 bleu vif
+R	(tenue : [^.,]+?) vive bleue(?= et |[.,]|$)	$1 bleu vif
+R	(tenue : [^.,]+?) sombre bleue(?= et |[.,]|$)	$1 bleu foncé
+R	(tenue : [^.,]+?) claire bleue(?= et |[.,]|$)	$1 bleu clair
+R	(tenue : )sombre ([^.,]+?) verte(?= et |[.,]|$)	$1$2 vert foncé
+R	(tenue : )clair ([^.,]+?) verte(?= et |[.,]|$)	$1$2 vert clair
+R	(tenue : )brillant ([^.,]+?) verte(?= et |[.,]|$)	$1$2 vert vif
+R	(tenue : [^.,]+?) vive verte(?= et |[.,]|$)	$1 vert vif
+R	(tenue : [^.,]+?) sombre verte(?= et |[.,]|$)	$1 vert foncé
+R	(tenue : [^.,]+?) claire verte(?= et |[.,]|$)	$1 vert clair
+R	(tenue : )sombre ([^.,]+?) grise(?= et |[.,]|$)	$1$2 gris foncé
+R	(tenue : )clair ([^.,]+?) grise(?= et |[.,]|$)	$1$2 gris clair
+R	(tenue : )brillant ([^.,]+?) grise(?= et |[.,]|$)	$1$2 gris vif
+R	(tenue : [^.,]+?) vive grise(?= et |[.,]|$)	$1 gris vif
+R	(tenue : [^.,]+?) sombre grise(?= et |[.,]|$)	$1 gris foncé
+R	(tenue : [^.,]+?) claire grise(?= et |[.,]|$)	$1 gris clair
+R	(tenue : )sombre ([^.,]+?) violette(?= et |[.,]|$)	$1$2 violet foncé
+R	(tenue : )clair ([^.,]+?) violette(?= et |[.,]|$)	$1$2 violet clair
+R	(tenue : )brillant ([^.,]+?) violette(?= et |[.,]|$)	$1$2 violet vif
+R	(tenue : [^.,]+?) vive violette(?= et |[.,]|$)	$1 violet vif
+R	(tenue : [^.,]+?) sombre violette(?= et |[.,]|$)	$1 violet foncé
+R	(tenue : [^.,]+?) claire violette(?= et |[.,]|$)	$1 violet clair
+R	(tenue : )sombre ([^.,]+?) rouge(?= et |[.,]|$)	$1$2 rouge foncé
+R	(tenue : )clair ([^.,]+?) rouge(?= et |[.,]|$)	$1$2 rouge clair
+R	(tenue : )brillant ([^.,]+?) rouge(?= et |[.,]|$)	$1$2 rouge vif
+R	(tenue : [^.,]+?) vive rouge(?= et |[.,]|$)	$1 rouge vif
+R	(tenue : [^.,]+?) sombre rouge(?= et |[.,]|$)	$1 rouge foncé
+R	(tenue : [^.,]+?) claire rouge(?= et |[.,]|$)	$1 rouge clair
+R	(tenue : )sombre ([^.,]+?) orange(?= et |[.,]|$)	$1$2 orange foncé
+R	(tenue : )clair ([^.,]+?) orange(?= et |[.,]|$)	$1$2 orange clair
+R	(tenue : )brillant ([^.,]+?) orange(?= et |[.,]|$)	$1$2 orange vif
+R	(tenue : [^.,]+?) vive orange(?= et |[.,]|$)	$1 orange vif
+R	(tenue : [^.,]+?) sombre orange(?= et |[.,]|$)	$1 orange foncé
+R	(tenue : [^.,]+?) claire orange(?= et |[.,]|$)	$1 orange clair
+R	(tenue : )sombre ([^.,]+?) rose(?= et |[.,]|$)	$1$2 rose foncé
+R	(tenue : )clair ([^.,]+?) rose(?= et |[.,]|$)	$1$2 rose clair
+R	(tenue : )brillant ([^.,]+?) rose(?= et |[.,]|$)	$1$2 rose vif
+R	(tenue : [^.,]+?) vive rose(?= et |[.,]|$)	$1 rose vif
+R	(tenue : [^.,]+?) sombre rose(?= et |[.,]|$)	$1 rose foncé
+R	(tenue : [^.,]+?) claire rose(?= et |[.,]|$)	$1 rose clair
+R	(tenue : )sombre ([^.,]+?) jaune(?= et |[.,]|$)	$1$2 jaune foncé
+R	(tenue : )clair ([^.,]+?) jaune(?= et |[.,]|$)	$1$2 jaune clair
+R	(tenue : )brillant ([^.,]+?) jaune(?= et |[.,]|$)	$1$2 jaune vif
+R	(tenue : [^.,]+?) vive jaune(?= et |[.,]|$)	$1 jaune vif
+R	(tenue : [^.,]+?) sombre jaune(?= et |[.,]|$)	$1 jaune foncé
+R	(tenue : [^.,]+?) claire jaune(?= et |[.,]|$)	$1 jaune clair
+R	(tenue : )sombre ([^.,]+?) marron(?= et |[.,]|$)	$1$2 marron foncé
+R	(tenue : )clair ([^.,]+?) marron(?= et |[.,]|$)	$1$2 marron clair
+R	(tenue : )brillant ([^.,]+?) marron(?= et |[.,]|$)	$1$2 marron vif
+R	(tenue : [^.,]+?) vive marron(?= et |[.,]|$)	$1 marron vif
+R	(tenue : [^.,]+?) sombre marron(?= et |[.,]|$)	$1 marron foncé
+R	(tenue : [^.,]+?) claire marron(?= et |[.,]|$)	$1 marron clair
+R	(tenue : )sombre ([^.,]+?) beige(?= et |[.,]|$)	$1$2 beige foncé
+R	(tenue : )clair ([^.,]+?) beige(?= et |[.,]|$)	$1$2 beige clair
+R	(tenue : )brillant ([^.,]+?) beige(?= et |[.,]|$)	$1$2 beige vif
+R	(tenue : [^.,]+?) vive beige(?= et |[.,]|$)	$1 beige vif
+R	(tenue : [^.,]+?) sombre beige(?= et |[.,]|$)	$1 beige foncé
+R	(tenue : [^.,]+?) claire beige(?= et |[.,]|$)	$1 beige clair
+R	(tenue : )sombre ([^.,]+?) bleu(?= et |[.,]|$)	$1$2 bleu foncé
+R	(tenue : )clair ([^.,]+?) bleu(?= et |[.,]|$)	$1$2 bleu clair
+R	(tenue : )brillant ([^.,]+?) bleu(?= et |[.,]|$)	$1$2 bleu vif
+R	(tenue : [^.,]+?) vive bleu(?= et |[.,]|$)	$1 bleu vif
+R	(tenue : [^.,]+?) sombre bleu(?= et |[.,]|$)	$1 bleu foncé
+R	(tenue : [^.,]+?) claire bleu(?= et |[.,]|$)	$1 bleu clair
+R	(tenue : )sombre ([^.,]+?) vert(?= et |[.,]|$)	$1$2 vert foncé
+R	(tenue : )clair ([^.,]+?) vert(?= et |[.,]|$)	$1$2 vert clair
+R	(tenue : )brillant ([^.,]+?) vert(?= et |[.,]|$)	$1$2 vert vif
+R	(tenue : [^.,]+?) vive vert(?= et |[.,]|$)	$1 vert vif
+R	(tenue : [^.,]+?) sombre vert(?= et |[.,]|$)	$1 vert foncé
+R	(tenue : [^.,]+?) claire vert(?= et |[.,]|$)	$1 vert clair
+R	(tenue : )sombre ([^.,]+?) gris(?= et |[.,]|$)	$1$2 gris foncé
+R	(tenue : )clair ([^.,]+?) gris(?= et |[.,]|$)	$1$2 gris clair
+R	(tenue : )brillant ([^.,]+?) gris(?= et |[.,]|$)	$1$2 gris vif
+R	(tenue : [^.,]+?) vive gris(?= et |[.,]|$)	$1 gris vif
+R	(tenue : [^.,]+?) sombre gris(?= et |[.,]|$)	$1 gris foncé
+R	(tenue : [^.,]+?) claire gris(?= et |[.,]|$)	$1 gris clair
+R	(tenue : )sombre ([^.,]+?) violet(?= et |[.,]|$)	$1$2 violet foncé
+R	(tenue : )clair ([^.,]+?) violet(?= et |[.,]|$)	$1$2 violet clair
+R	(tenue : )brillant ([^.,]+?) violet(?= et |[.,]|$)	$1$2 violet vif
+R	(tenue : [^.,]+?) vive violet(?= et |[.,]|$)	$1 violet vif
+R	(tenue : [^.,]+?) sombre violet(?= et |[.,]|$)	$1 violet foncé
+R	(tenue : [^.,]+?) claire violet(?= et |[.,]|$)	$1 violet clair
+R	(tenue : )([^.,]+?) maxi robe\b	$1robe longue $2
+R	\bmaxi robe\b	robe longue
+R	(tenue : )([^.,]+?) (?:leather veste|veste leather)\b	$1veste en cuir $2
+R	\bleather veste\b	veste en cuir
+R	(tenue : )([^.,]+?) mini jupe\b	$1mini-jupe $2
+R	\bmini jupe\b	mini-jupe
+R	(tenue : (?:robe|mini-robe|robe longue|robe portefeuille|robe de cocktail|jupe|mini-jupe|jupe droite|tunique|chemise|chemise de nuit|veste|veste en jean|veste en cuir)) doré(?= et |[.,]|$)	$1 dorée
+R	(tenue : (?:robe|mini-robe|robe longue|robe portefeuille|robe de cocktail|jupe|mini-jupe|jupe droite|tunique|chemise|chemise de nuit|veste|veste en jean|veste en cuir)) argenté(?= et |[.,]|$)	$1 argentée
+R	(tenue : (?:robe|mini-robe|robe longue|robe portefeuille|robe de cocktail|jupe|mini-jupe|jupe droite|tunique|chemise|chemise de nuit|veste|veste en jean|veste en cuir)) noir(?= et |[.,]|$)	$1 noire
+R	(tenue : (?:robe|mini-robe|robe longue|robe portefeuille|robe de cocktail|jupe|mini-jupe|jupe droite|tunique|chemise|chemise de nuit|veste|veste en jean|veste en cuir)) blanc(?= et |[.,]|$)	$1 blanche
+R	(tenue : (?:robe|mini-robe|robe longue|robe portefeuille|robe de cocktail|jupe|mini-jupe|jupe droite|tunique|chemise|chemise de nuit|veste|veste en jean|veste en cuir)) vert(?= et |[.,]|$)	$1 verte
+R	(tenue : (?:robe|mini-robe|robe longue|robe portefeuille|robe de cocktail|jupe|mini-jupe|jupe droite|tunique|chemise|chemise de nuit|veste|veste en jean|veste en cuir)) gris(?= et |[.,]|$)	$1 grise
+R	(tenue : (?:robe|mini-robe|robe longue|robe portefeuille|robe de cocktail|jupe|mini-jupe|jupe droite|tunique|chemise|chemise de nuit|veste|veste en jean|veste en cuir)) violet(?= et |[.,]|$)	$1 violette
+R	(tenue : (?:robe|mini-robe|robe longue|robe portefeuille|robe de cocktail|jupe|mini-jupe|jupe droite|tunique|chemise|chemise de nuit|veste|veste en jean|veste en cuir)) bleu(?= et |[.,]|$)	$1 bleue
