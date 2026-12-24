@@ -16824,6 +16824,84 @@ T	Air one you're clear to PIT.	Air 1, autorisation d'effectuer la manœuvre PIT.
 T	Air two you're clear to PIT.	Air 2, autorisation d'effectuer la manœuvre PIT.
 T	Air one you're closest. Respond and assist on scene.	Air 1, vous êtes le plus proche. Intervenez en renfort sur place.
 T	Air two you're closest. Respond and assist on scene.	Air 2, vous êtes le plus proche. Intervenez en renfort sur place.
+R	\b(?:a )?dark grey suit\b	cstume gris foncé
+R	\b(?:a )?dark gray suit\b	cstume gris foncé
+R	\b(?:a )?dark red suit\b	cstume rouge foncé
+R	\b(?:a )?dark blue suit\b	cstume bleu foncé
+R	\b(?:a )?dark green suit\b	cstume vert foncé
+R	\b(?:a )?dark yellow suit\b	cstume jaune foncé
+R	\b(?:a )?dark orange suit\b	cstume orange foncé
+R	\b(?:a )?dark pink suit\b	cstume rose foncé
+R	\b(?:a )?dark purple suit\b	cstume violet foncé
+R	\b(?:a )?dark brown suit\b	cstume marron foncé
+R	\b(?:a )?dark tan suit\b	cstume beige foncé
+R	\b(?:a )?dark beige suit\b	cstume beige foncé
+R	\b(?:a )?dark silver suit\b	cstume argenté foncé
+R	\b(?:a )?light grey suit\b	cstume gris clair
+R	\b(?:a )?light gray suit\b	cstume gris clair
+R	\b(?:a )?light red suit\b	cstume rouge clair
+R	\b(?:a )?light blue suit\b	cstume bleu clair
+R	\b(?:a )?light green suit\b	cstume vert clair
+R	\b(?:a )?light yellow suit\b	cstume jaune clair
+R	\b(?:a )?light orange suit\b	cstume orange clair
+R	\b(?:a )?light pink suit\b	cstume rose clair
+R	\b(?:a )?light purple suit\b	cstume violet clair
+R	\b(?:a )?light brown suit\b	cstume marron clair
+R	\b(?:a )?light tan suit\b	cstume beige clair
+R	\b(?:a )?light beige suit\b	cstume beige clair
+R	\b(?:a )?light silver suit\b	cstume argenté clair
+R	\b(?:a )?bright grey suit\b	cstume gris vif
+R	\b(?:a )?bright gray suit\b	cstume gris vif
+R	\b(?:a )?bright red suit\b	cstume rouge vif
+R	\b(?:a )?bright blue suit\b	cstume bleu vif
+R	\b(?:a )?bright green suit\b	cstume vert vif
+R	\b(?:a )?bright yellow suit\b	cstume jaune vif
+R	\b(?:a )?bright orange suit\b	cstume orange vif
+R	\b(?:a )?bright pink suit\b	cstume rose vif
+R	\b(?:a )?bright purple suit\b	cstume violet vif
+R	\b(?:a )?bright brown suit\b	cstume marron vif
+R	\b(?:a )?bright tan suit\b	cstume beige vif
+R	\b(?:a )?bright beige suit\b	cstume beige vif
+R	\b(?:a )?bright silver suit\b	cstume argenté vif
+R	\b(?:a )?black suit\b	cstume noir
+R	\b(?:a )?white suit\b	cstume blanc
+R	\b(?:a )?grey suit\b	cstume gris
+R	\b(?:a )?gray suit\b	cstume gris
+R	\b(?:a )?red suit\b	cstume rouge
+R	\b(?:a )?blue suit\b	cstume bleu
+R	\b(?:a )?green suit\b	cstume vert
+R	\b(?:a )?yellow suit\b	cstume jaune
+R	\b(?:a )?orange suit\b	cstume orange
+R	\b(?:a )?pink suit\b	cstume rose
+R	\b(?:a )?purple suit\b	cstume violet
+R	\b(?:a )?brown suit\b	cstume marron
+R	\b(?:a )?tan suit\b	cstume beige
+R	\b(?:a )?beige suit\b	cstume beige
+R	\b(?:a )?khaki suit\b	cstume kaki
+R	\b(?:a )?gold suit\b	cstume doré
+R	\b(?:a )?silver suit\b	cstume argenté
+R	\b(?:a )?turquoise suit\b	cstume turquoise
+R	\b(?:a )?teal suit\b	cstume bleu canard
+R	\b(?:a )?navy suit\b	cstume bleu marine
+R	\b(?:a )?maroon suit\b	cstume bordeaux
+R	\b(?:a )?multi-colored suit\b	cstume multicolore
+R	\b(?:a )?multicolored suit\b	cstume multicolore
+R	\b(?:a )?patterned suit\b	cstume à motifs
+R	\b(?:a )?striped suit\b	cstume à rayures
+R	\b(?:a )?branded suit\b	cstume de marque
+R	\b(?:a )?dark colored suit\b	cstume de couleur sombre
+R	\b(?:a )?light colored suit\b	cstume de couleur claire
+R	\b(?:a )?brightly colored suit\b	cstume de couleur vive
+R	\b(?:a )?distressed suit\b	cstume effet usé
+R	\b(?:a )?graphic suit\b	cstume imprimé
+R	\b(?:a )?wrapped suit\b	cstume
+R	\b(?:a )?gang affiliated suit\b	cstume aux couleurs d'un gang
+R	\b(?:a )?bleach wash suit\b	cstume délavé
+R	\b(?:a )?stone wash suit\b	cstume délavé
+R	\b(?:a )?acid wash suit\b	cstume délavé
+R	\b(?:a )?heather grey suit\b	cstume gris chiné
+R	\band (?:a )?suit\b	and cstume
+R	\ba suit\b	un cstume
 R	\bair one\b	Air 1
 R	\bair two\b	Air 2
 R	\bthe abandoned farm building\b	le bâtiment de ferme abandonné
@@ -21593,3 +21671,154 @@ R	(tenue : (?:robe|mini-robe|robe longue|robe portefeuille|robe de cocktail|jupe
 R	(tenue : (?:robe|mini-robe|robe longue|robe portefeuille|robe de cocktail|jupe|mini-jupe|jupe droite|tunique|chemise|chemise de nuit|veste|veste en jean|veste en cuir)) gris(?= et |[.,]|$)	$1 grise
 R	(tenue : (?:robe|mini-robe|robe longue|robe portefeuille|robe de cocktail|jupe|mini-jupe|jupe droite|tunique|chemise|chemise de nuit|veste|veste en jean|veste en cuir)) violet(?= et |[.,]|$)	$1 violette
 R	(tenue : (?:robe|mini-robe|robe longue|robe portefeuille|robe de cocktail|jupe|mini-jupe|jupe droite|tunique|chemise|chemise de nuit|veste|veste en jean|veste en cuir)) bleu(?= et |[.,]|$)	$1 bleue
+R	(tenue : )teal ([^.,]+?)(?= et |[.,]|$)	$1$2 bleu canard
+R	(tenue : )tan ([^.,]+?)(?= et |[.,]|$)	$1$2 beige
+R	(tenue : )navy ([^.,]+?)(?= et |[.,]|$)	$1$2 bleu marine
+R	(tenue : )maroon ([^.,]+?)(?= et |[.,]|$)	$1$2 bordeaux
+R	(tenue : )turquoise ([^.,]+?)(?= et |[.,]|$)	$1$2 turquoise
+R	(tenue : )enveloppé 	$1
+R	(tenue : )de la bande ([^.,]+?)(?= et |[.,]|$)	$1$2 aux couleurs d'un gang
+R	\bchemise de peignoir brune\b	chemise habillée marron
+R	\b(?:Elle|Il) est en train de porter une chemise (à motifs|à rayures)	Tenue : chemise $1
+R	(tenue : )heather robe grise? pantalon(?= et |[.,]|$)	$1pantalon habillé gris chiné
+R	(tenue : )heather (?:une |un )?(moto|vélo) grise? casque(?= et |[.,]|$)	$1casque de $2 gris chiné
+R	(tenue : )heather ([^.,]+?) grise?s?(?= et |[.,]|$)	$1$2 gris chiné
+R	(tenue : )sombre robe argentée pantalon(?= et |[.,]|$)	$1pantalon habillé argenté foncé
+R	(tenue : )clair robe argentée pantalon(?= et |[.,]|$)	$1pantalon habillé argenté clair
+R	(tenue : )(?:une |un )(moto|vélo) ([^.,]*?)casque(?= et |[.,]|$)	$1$2 $3casque
+R	(tenue : )(de couleur vive|délavé|effet usé) (corps|casque de pompier|casque de football américain|casque)(?= et |[.,]|$)	$1$3 $2
+R	(tenue : )((?:sombre|clair|brillant) )?moto ([^.,]+?) casque(?= et |[.,]|$)	$1$2casque de moto $3
+R	(tenue : )((?:sombre|clair|brillant) )?vélo ([^.,]+?) casque(?= et |[.,]|$)	$1$2casque de vélo $3
+R	(tenue : )(sombre|clair|brillant) (argenté|rouge|bleu|vert|orange|jaune|rose|violet|gris|marron) (corps|casque de pompier|casque de football américain|casque)(?= et |[.,]|$)	$1$2 $4 $3
+R	(tenue : )sombre ([^.,]+?) argentée?s?(?= et |[.,]|$)	$1$2 argenté foncé
+R	(tenue : )clair ([^.,]+?) argentée?s?(?= et |[.,]|$)	$1$2 argenté clair
+R	(tenue : )sombre (corps|casque[^.,]*?) bleue?(?= et |[.,]|$)	$1$2 bleu foncé
+R	(tenue : )clair (corps|casque[^.,]*?) bleue?(?= et |[.,]|$)	$1$2 bleu clair
+R	(tenue : )brillant (corps|casque[^.,]*?) bleue?(?= et |[.,]|$)	$1$2 bleu vif
+R	(tenue : )sombre (corps|casque[^.,]*?) verte?(?= et |[.,]|$)	$1$2 vert foncé
+R	(tenue : )clair (corps|casque[^.,]*?) verte?(?= et |[.,]|$)	$1$2 vert clair
+R	(tenue : )brillant (corps|casque[^.,]*?) verte?(?= et |[.,]|$)	$1$2 vert vif
+R	(tenue : )sombre (corps|casque[^.,]*?) grise?(?= et |[.,]|$)	$1$2 gris foncé
+R	(tenue : )clair (corps|casque[^.,]*?) grise?(?= et |[.,]|$)	$1$2 gris clair
+R	(tenue : )brillant (corps|casque[^.,]*?) grise?(?= et |[.,]|$)	$1$2 gris vif
+R	(tenue : )sombre (corps|casque[^.,]*?) violette?(?= et |[.,]|$)	$1$2 violet foncé
+R	(tenue : )clair (corps|casque[^.,]*?) violette?(?= et |[.,]|$)	$1$2 violet clair
+R	(tenue : )brillant (corps|casque[^.,]*?) violette?(?= et |[.,]|$)	$1$2 violet vif
+R	(tenue : )sombre (corps|casque[^.,]*?) rouge(?= et |[.,]|$)	$1$2 rouge foncé
+R	(tenue : )clair (corps|casque[^.,]*?) rouge(?= et |[.,]|$)	$1$2 rouge clair
+R	(tenue : )brillant (corps|casque[^.,]*?) rouge(?= et |[.,]|$)	$1$2 rouge vif
+R	(tenue : )sombre (corps|casque[^.,]*?) orange(?= et |[.,]|$)	$1$2 orange foncé
+R	(tenue : )clair (corps|casque[^.,]*?) orange(?= et |[.,]|$)	$1$2 orange clair
+R	(tenue : )brillant (corps|casque[^.,]*?) orange(?= et |[.,]|$)	$1$2 orange vif
+R	(tenue : )sombre (corps|casque[^.,]*?) rose(?= et |[.,]|$)	$1$2 rose foncé
+R	(tenue : )clair (corps|casque[^.,]*?) rose(?= et |[.,]|$)	$1$2 rose clair
+R	(tenue : )brillant (corps|casque[^.,]*?) rose(?= et |[.,]|$)	$1$2 rose vif
+R	(tenue : )sombre (corps|casque[^.,]*?) jaune(?= et |[.,]|$)	$1$2 jaune foncé
+R	(tenue : )clair (corps|casque[^.,]*?) jaune(?= et |[.,]|$)	$1$2 jaune clair
+R	(tenue : )brillant (corps|casque[^.,]*?) jaune(?= et |[.,]|$)	$1$2 jaune vif
+R	(tenue : )sombre (corps|casque[^.,]*?) marron(?= et |[.,]|$)	$1$2 marron foncé
+R	(tenue : )clair (corps|casque[^.,]*?) marron(?= et |[.,]|$)	$1$2 marron clair
+R	(tenue : )brillant (corps|casque[^.,]*?) marron(?= et |[.,]|$)	$1$2 marron vif
+R	\bcaleçsur\b	caleçon
+R	\bchemisier médicale\b	blouse médicale
+R	\bchemisier d'hôpital\b	blouse d'hôpital
+R	\bJe suis un homme covering\b	masque
+R	(tenue : )((?:noir|blanc|gris|rouge|bleu|vert|jaune|orange|rose|violet|marron|beige|kaki|doré|argenté|turquoise|bordeaux|multicolore)(?: (?:foncé|clair|vif))?|bleu marine|bleu canard|gris chiné|à motifs|à rayures|de marque|de couleur (?:sombre|claire)) (corps|casque de pompier|casque de football américain|casque)(?= et |[.,]|$)	$1$3 $2
+R	(tenue : [^.]* et |tenue : )corps\b	$1body
+R	(tenue : )moto ([^.,]+?) casque\b	$1casque de moto $2
+R	(tenue : )vélo ([^.,]+?) casque\b	$1casque de vélo $2
+R	\bcasque de moto noire(?= et |[.,]|$)	casque de moto noir
+R	\bcasque de moto blanche(?= et |[.,]|$)	casque de moto blanc
+R	\bcasque de moto grise(?= et |[.,]|$)	casque de moto gris
+R	\bcasque de moto bleue(?= et |[.,]|$)	casque de moto bleu
+R	\bcasque de moto verte(?= et |[.,]|$)	casque de moto vert
+R	\bcasque de moto violette(?= et |[.,]|$)	casque de moto violet
+R	\bcasque de moto dorée(?= et |[.,]|$)	casque de moto doré
+R	\bcasque de moto argentée(?= et |[.,]|$)	casque de moto argenté
+R	(tenue : )robe ([^.,]+?) pantalon(?= et |[.,]|$)	$1pantalon habillé $2
+R	\bpantalon habillé noire(?= et |[.,]|$)	pantalon habillé noir
+R	\bpantalon habillé blanche(?= et |[.,]|$)	pantalon habillé blanc
+R	\bpantalon habillé grise(?= et |[.,]|$)	pantalon habillé gris
+R	\bpantalon habillé bleue(?= et |[.,]|$)	pantalon habillé bleu
+R	\bpantalon habillé verte(?= et |[.,]|$)	pantalon habillé vert
+R	\bpantalon habillé violette(?= et |[.,]|$)	pantalon habillé violet
+R	\bpantalon habillé dorée(?= et |[.,]|$)	pantalon habillé doré
+R	\bpantalon habillé argentée(?= et |[.,]|$)	pantalon habillé argenté
+R	(tenue : )sombre robe bleue? pantalon(?= et |[.,]|$)	$1pantalon habillé bleu foncé
+R	(tenue : )clair robe bleue? pantalon(?= et |[.,]|$)	$1pantalon habillé bleu clair
+R	(tenue : )brillant robe bleue? pantalon(?= et |[.,]|$)	$1pantalon habillé bleu vif
+R	(tenue : )sombre robe verte? pantalon(?= et |[.,]|$)	$1pantalon habillé vert foncé
+R	(tenue : )clair robe verte? pantalon(?= et |[.,]|$)	$1pantalon habillé vert clair
+R	(tenue : )brillant robe verte? pantalon(?= et |[.,]|$)	$1pantalon habillé vert vif
+R	(tenue : )sombre robe grise? pantalon(?= et |[.,]|$)	$1pantalon habillé gris foncé
+R	(tenue : )clair robe grise? pantalon(?= et |[.,]|$)	$1pantalon habillé gris clair
+R	(tenue : )brillant robe grise? pantalon(?= et |[.,]|$)	$1pantalon habillé gris vif
+R	(tenue : )sombre robe violette? pantalon(?= et |[.,]|$)	$1pantalon habillé violet foncé
+R	(tenue : )clair robe violette? pantalon(?= et |[.,]|$)	$1pantalon habillé violet clair
+R	(tenue : )brillant robe violette? pantalon(?= et |[.,]|$)	$1pantalon habillé violet vif
+R	(tenue : )sombre robe rouge pantalon(?= et |[.,]|$)	$1pantalon habillé rouge foncé
+R	(tenue : )clair robe rouge pantalon(?= et |[.,]|$)	$1pantalon habillé rouge clair
+R	(tenue : )brillant robe rouge pantalon(?= et |[.,]|$)	$1pantalon habillé rouge vif
+R	(tenue : )sombre robe orange pantalon(?= et |[.,]|$)	$1pantalon habillé orange foncé
+R	(tenue : )clair robe orange pantalon(?= et |[.,]|$)	$1pantalon habillé orange clair
+R	(tenue : )brillant robe orange pantalon(?= et |[.,]|$)	$1pantalon habillé orange vif
+R	(tenue : )sombre robe rose pantalon(?= et |[.,]|$)	$1pantalon habillé rose foncé
+R	(tenue : )clair robe rose pantalon(?= et |[.,]|$)	$1pantalon habillé rose clair
+R	(tenue : )brillant robe rose pantalon(?= et |[.,]|$)	$1pantalon habillé rose vif
+R	(tenue : )sombre robe jaune pantalon(?= et |[.,]|$)	$1pantalon habillé jaune foncé
+R	(tenue : )clair robe jaune pantalon(?= et |[.,]|$)	$1pantalon habillé jaune clair
+R	(tenue : )brillant robe jaune pantalon(?= et |[.,]|$)	$1pantalon habillé jaune vif
+R	(tenue : )sombre robe marron pantalon(?= et |[.,]|$)	$1pantalon habillé marron foncé
+R	(tenue : )clair robe marron pantalon(?= et |[.,]|$)	$1pantalon habillé marron clair
+R	(tenue : )brillant robe marron pantalon(?= et |[.,]|$)	$1pantalon habillé marron vif
+R	(tenue : )sombre robe beige pantalon(?= et |[.,]|$)	$1pantalon habillé beige foncé
+R	(tenue : )clair robe beige pantalon(?= et |[.,]|$)	$1pantalon habillé beige clair
+R	(tenue : )brillant robe beige pantalon(?= et |[.,]|$)	$1pantalon habillé beige vif
+R	\bun blouse\b	une blouse
+R	(tenue : )sombres? (lunettes de soleil|lunettes|sous-vêtements|collants) bleue?s(?= et |[.,]|$)	$1$2 bleu foncé
+R	(tenue : )claire?s? (lunettes de soleil|lunettes|sous-vêtements|collants) bleue?s(?= et |[.,]|$)	$1$2 bleu clair
+R	(tenue : )brillante?s? (lunettes de soleil|lunettes|sous-vêtements|collants) bleue?s(?= et |[.,]|$)	$1$2 bleu vif
+R	(tenue : )sombres? (lunettes de soleil|lunettes|sous-vêtements|collants) verte?s(?= et |[.,]|$)	$1$2 vert foncé
+R	(tenue : )claire?s? (lunettes de soleil|lunettes|sous-vêtements|collants) verte?s(?= et |[.,]|$)	$1$2 vert clair
+R	(tenue : )brillante?s? (lunettes de soleil|lunettes|sous-vêtements|collants) verte?s(?= et |[.,]|$)	$1$2 vert vif
+R	(tenue : )sombres? (lunettes de soleil|lunettes|sous-vêtements|collants) grise?s?(?= et |[.,]|$)	$1$2 gris foncé
+R	(tenue : )claire?s? (lunettes de soleil|lunettes|sous-vêtements|collants) grise?s?(?= et |[.,]|$)	$1$2 gris clair
+R	(tenue : )brillante?s? (lunettes de soleil|lunettes|sous-vêtements|collants) grise?s?(?= et |[.,]|$)	$1$2 gris vif
+R	(tenue : )sombres? (lunettes de soleil|lunettes|sous-vêtements|collants) violett?e?s(?= et |[.,]|$)	$1$2 violet foncé
+R	(tenue : )claire?s? (lunettes de soleil|lunettes|sous-vêtements|collants) violett?e?s(?= et |[.,]|$)	$1$2 violet clair
+R	(tenue : )brillante?s? (lunettes de soleil|lunettes|sous-vêtements|collants) violett?e?s(?= et |[.,]|$)	$1$2 violet vif
+R	(tenue : )sombres? (lunettes de soleil|lunettes|sous-vêtements|collants) rouges(?= et |[.,]|$)	$1$2 rouge foncé
+R	(tenue : )claire?s? (lunettes de soleil|lunettes|sous-vêtements|collants) rouges(?= et |[.,]|$)	$1$2 rouge clair
+R	(tenue : )brillante?s? (lunettes de soleil|lunettes|sous-vêtements|collants) rouges(?= et |[.,]|$)	$1$2 rouge vif
+R	(tenue : )sombres? (lunettes de soleil|lunettes|sous-vêtements|collants) oranges?(?= et |[.,]|$)	$1$2 orange foncé
+R	(tenue : )claire?s? (lunettes de soleil|lunettes|sous-vêtements|collants) oranges?(?= et |[.,]|$)	$1$2 orange clair
+R	(tenue : )brillante?s? (lunettes de soleil|lunettes|sous-vêtements|collants) oranges?(?= et |[.,]|$)	$1$2 orange vif
+R	(tenue : )sombres? (lunettes de soleil|lunettes|sous-vêtements|collants) roses(?= et |[.,]|$)	$1$2 rose foncé
+R	(tenue : )claire?s? (lunettes de soleil|lunettes|sous-vêtements|collants) roses(?= et |[.,]|$)	$1$2 rose clair
+R	(tenue : )brillante?s? (lunettes de soleil|lunettes|sous-vêtements|collants) roses(?= et |[.,]|$)	$1$2 rose vif
+R	(tenue : )sombres? (lunettes de soleil|lunettes|sous-vêtements|collants) jaunes(?= et |[.,]|$)	$1$2 jaune foncé
+R	(tenue : )claire?s? (lunettes de soleil|lunettes|sous-vêtements|collants) jaunes(?= et |[.,]|$)	$1$2 jaune clair
+R	(tenue : )brillante?s? (lunettes de soleil|lunettes|sous-vêtements|collants) jaunes(?= et |[.,]|$)	$1$2 jaune vif
+R	(tenue : )sombres? (lunettes de soleil|lunettes|sous-vêtements|collants) marrons?(?= et |[.,]|$)	$1$2 marron foncé
+R	(tenue : )claire?s? (lunettes de soleil|lunettes|sous-vêtements|collants) marrons?(?= et |[.,]|$)	$1$2 marron clair
+R	(tenue : )brillante?s? (lunettes de soleil|lunettes|sous-vêtements|collants) marrons?(?= et |[.,]|$)	$1$2 marron vif
+R	(tenue : )sombres? (lunettes de soleil|lunettes|sous-vêtements|collants) beiges(?= et |[.,]|$)	$1$2 beige foncé
+R	(tenue : )claire?s? (lunettes de soleil|lunettes|sous-vêtements|collants) beiges(?= et |[.,]|$)	$1$2 beige clair
+R	(tenue : )brillante?s? (lunettes de soleil|lunettes|sous-vêtements|collants) beiges(?= et |[.,]|$)	$1$2 beige vif
+R	(tenue : (?:lunettes de soleil|lunettes)) (doré|argenté)(?= et |[.,]|$)	$1 $2es
+R	(tenue : (?:sous-vêtements|collants)) (doré|argenté)(?= et |[.,]|$)	$1 $2s
+R	(tenue : (?:veste de motard|casquette militaire|casquette|tenue de bondage|chemise habillée|combinaison de vol|combinaison de plongée|combinaison|salopette|robe d'été|polaire|visière|cravate|blouse médicale|blouse d'hôpital)) doré(?= et |[.,]|$)	$1 dorée
+R	(tenue : (?:veste de motard|casquette militaire|casquette|tenue de bondage|chemise habillée|combinaison de vol|combinaison de plongée|combinaison|salopette|robe d'été|polaire|visière|cravate|blouse médicale|blouse d'hôpital)) argenté(?= et |[.,]|$)	$1 argentée
+R	(tenue : (?:veste de motard|casquette militaire|casquette|tenue de bondage|chemise habillée|combinaison de vol|combinaison de plongée|combinaison|salopette|robe d'été|polaire|visière|cravate|blouse médicale|blouse d'hôpital)) noir(?= et |[.,]|$)	$1 noire
+R	(tenue : (?:veste de motard|casquette militaire|casquette|tenue de bondage|chemise habillée|combinaison de vol|combinaison de plongée|combinaison|salopette|robe d'été|polaire|visière|cravate|blouse médicale|blouse d'hôpital)) blanc(?= et |[.,]|$)	$1 blanche
+R	(tenue : (?:veste de motard|casquette militaire|casquette|tenue de bondage|chemise habillée|combinaison de vol|combinaison de plongée|combinaison|salopette|robe d'été|polaire|visière|cravate|blouse médicale|blouse d'hôpital)) vert(?= et |[.,]|$)	$1 verte
+R	(tenue : (?:veste de motard|casquette militaire|casquette|tenue de bondage|chemise habillée|combinaison de vol|combinaison de plongée|combinaison|salopette|robe d'été|polaire|visière|cravate|blouse médicale|blouse d'hôpital)) gris(?= et |[.,]|$)	$1 grise
+R	(tenue : (?:veste de motard|casquette militaire|casquette|tenue de bondage|chemise habillée|combinaison de vol|combinaison de plongée|combinaison|salopette|robe d'été|polaire|visière|cravate|blouse médicale|blouse d'hôpital)) violet(?= et |[.,]|$)	$1 violette
+R	(tenue : (?:veste de motard|casquette militaire|casquette|tenue de bondage|chemise habillée|combinaison de vol|combinaison de plongée|combinaison|salopette|robe d'été|polaire|visière|cravate|blouse médicale|blouse d'hôpital)) bleu(?= et |[.,]|$)	$1 bleue
+R	(tenue : (?:veste de motard|casquette militaire|casquette|tenue de bondage|chemise habillée|combinaison de vol|combinaison de plongée|combinaison|salopette|robe d'été|polaire|visière|cravate|blouse médicale|blouse d'hôpital|robe[^.,]*?|mini-robe|mini-jupe|jupe[^.,]*?|tunique|chemise[^.,]*?|veste[^.,]*?)) délavé(?= et |[.,]|$)	$1 délavée
+R	(tenue : (?:lunettes de soleil|lunettes)) délavé(?= et |[.,]|$)	$1 délavées
+R	(tenue : (?:sous-vêtements|collants)) délavé(?= et |[.,]|$)	$1 délavés
+R	(tenue : casque de (?:moto|vélo)[^.,]*?) avec covering(?= et |[.,]|$)	$1
+R	\baux couleurs d'un bande de	aux couleurs d'un gang
+R	\bcstume\b	costume
+R	(tenue : )une? cstume	$1costume
