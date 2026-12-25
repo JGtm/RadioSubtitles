@@ -13105,7 +13105,7 @@ T	Search the area, suspect could still be in the vicinity.	Fouillez le secteur, 
 T	Search the area, suspects could still be in the vicinity.	Fouillez le secteur, les suspects pourraient encore être dans les environs.
 T	Security cams picked up our suspect 	Les caméras de sécurité ont capté notre suspect 
 T	Security cams picked up our suspects 	Les caméras de sécurité ont capté nos suspects 
-T	Seems our suspect is laying low, no reported activity.	Il semble que notre suspect est en train de se cacher, aucune activité signalée.
+T	Seems our suspect is laying low, no reported activity.	Il semble que notre suspect soit en train de se cacher, aucune activité signalée.
 T	Seems our suspects are laying low, no reported activity.	Il semble que nos suspects se cachent, aucune activité signalée.
 T	Spike strip successful, suspect losing speed.	Herse efficace, le suspect perd de la vitesse.
 T	Spike strip successful, suspects losing speed.	Herse efficace, les suspects perdent de la vitesse.
@@ -21825,3 +21825,4 @@ R	(tenue : )une? cstume	$1costume
 R	\b((?:femme|fille|suspecte|personne)(?: [^.,:;]*?)? qui a été) (agressé|blessé|touché|renversé|attaqué|poignardé|abattu|menacé|braqué|tué)(?=[ .,;:!?]|$)	$1 $2e
 R	\b((?:suspects|sujets|individus) (?:sont|pourraient être|seraient|semblent être)(?: [^.,:;]*?)?) (armé|considéré|blessé|identifié|repéré|localisé|interpellé|encerclé)(?=[ .,;:!?]|$)	$1 $2s
 R	\bconfirmés( lourdement|) armé(?=[ .,;:!?]|$)	confirmés$1 armés
+R	\b(d'environ \d0 ans), ((?:homme|femme)(?: [^,.:;]*)?)(?=[,.]|$)	$2, $1
