@@ -717,6 +717,61 @@ local function is_radio_audible(): boolean
     return audible
 end
 
+-- Sort by message. A native plugin can read the game's own mark on each police
+-- radio message and send the VISE event "radio_subtitles.message" when it starts:
+--   mine   true: about the player, false: someone else's case, missing: unknown
+-- Without these events, the relevance filter above decides, as before.
+type Mark = { mine: boolean?, at: number }
+type WaitingLine = { text: string, seq: number, key: number, table_id: number, police: boolean, at: number }
+local MARK_LIFE_S = 1.5 -- two messages start more than 4 s apart
+local MARK_WAIT_S = 0.6 -- the line can come a little before its mark
+local marks: { Mark } = {}
+local marks_live = false
+local waiting: { WaitingLine } = {}
+
+local function on_message_mark(p: any)
+    if type(p) ~= "table" then
+        return
+    end
+    if not marks_live then
+        marks_live = true
+        vise.log("radio_subtitles: sorting by message")
+    end
+    table.insert(marks, { mine = if type(p.mine) == "boolean" then p.mine else nil, at = NOW })
+end
+
+local function settle_lines()
+    while #marks > 0 and NOW - marks[1].at > MARK_LIFE_S do
+        table.remove(marks, 1)
+    end
+    while #waiting > 0 do
+        local line = waiting[1]
+        local mark = table.remove(marks, 1)
+        if mark == nil and marks_live and not CONFIG.all_radio then
+            if NOW - line.at < MARK_WAIT_S then
+                return
+            end
+            marks_live = false -- the plugin has stopped: do not wait for it again
+            vise.log("radio_subtitles: sorting by player state")
+        end
+        table.remove(waiting, 1)
+        local show, by = nil, "message"
+        if mark ~= nil and not CONFIG.all_radio then
+            show = mark.mine
+        end
+        if show == nil then
+            show, by = is_radio_audible(), "state"
+        end
+        if show then
+            push_line(line.text, true)
+            vise.log(string.format("radio_subtitles line seq=%d key=%08x table=%04x police=%s by=%s", line.seq, line.key, line.table_id, tostring(line.police), by))
+        elseif by == "state" then
+            -- Strict audible mode: drop lines the player cannot hear.
+            clear_history()
+        end
+    end
+end
+
 local function read_mailbox(): (number?, string?, number?, number?, number?, boolean?)
     for _, addr in ipairs(MAILBOXES) do
         if mailbox_addr == nil or mailbox_addr == addr then
@@ -818,13 +873,7 @@ local function drain_radio_ring()
         if text ~= "" then
             local police = (flags or 0) % 2 == 1
             if not CONFIG.police_only or police then
-                if is_radio_audible() then
-                    push_line(text, true)
-                    vise.log(string.format("radio_subtitles line seq=%d key=%08x table=%04x police=%s", seq, seq, table_id, tostring(police)))
-                else
-                    -- Strict audible mode: drop lines the player cannot hear.
-                    clear_history()
-                end
+                table.insert(waiting, { text = text, seq = seq, key = seq, table_id = table_id, police = police, at = NOW })
             end
         end
     end
@@ -1464,6 +1513,7 @@ end
 
 if vise.events ~= nil and vise.events.on ~= nil and vise.events.emit ~= nil then
     pcall(vise.events.on, "radio_subtitles.set", apply_external)
+    pcall(vise.events.on, "radio_subtitles.message", on_message_mark)
     pcall(vise.events.emit, "radio_subtitles.ready", { version = MOD_VERSION })
 end
 
@@ -1489,7 +1539,8 @@ vise.on_tick(function(dt)
             last_audible_log = audible
             vise.log("radio_subtitles: audible_context=" .. tostring(audible) .. " (" .. reason .. ")")
         end
-        if not audible and (#history > 0 or game_handle ~= nil) then
+        -- Sorted by message, a line already shown stays until its own end.
+        if not audible and not marks_live and (#history > 0 or game_handle ~= nil) then
             clear_history()
         end
     end
@@ -1516,15 +1567,10 @@ vise.on_tick(function()
                 last_seq = seq
                 local police = (flags or 0) % 2 == 1
                 if text ~= nil and text ~= "" and (not CONFIG.police_only or police) then
-                    if is_radio_audible() then
-                        push_line(text, true)
-                        vise.log(string.format("radio_subtitles line seq=%d key=%08x table=%04x police=%s", seq, key, table_id, tostring(police)))
-                    else
-                        -- Suppress ambient scanner lines the player cannot hear.
-                        clear_history()
-                    end
+                    table.insert(waiting, { text = text, seq = seq, key = key or 0, table_id = table_id or 0, police = police, at = NOW })
                 end
             end
+            settle_lines()
         end
         vise.wait(CONFIG.poll_ms)
     end
